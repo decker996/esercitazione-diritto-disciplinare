@@ -1,7 +1,7 @@
 {
  "materia": "Diritto Disciplinare",
- "aggiornata": "2026-11-21",
- "totale": 1772,
+ "aggiornata": "2026-11-27",
+ "totale": 1852,
  "argomenti": [
   {
    "slug": "diritto-disciplinare",
@@ -48221,6 +48221,2100 @@
    ],
    "lezione": 13,
    "data_lezione": "2026-11-21"
+  },
+  {
+   "id": "DD-L14-001",
+   "argomento": "notizia-accertamenti",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 1,
+   "domanda": "La richiesta di chiarimenti al militare potenzialmente incolpato si colloca:",
+   "opzioni": {
+    "A": "nella fase degli accertamenti preliminari, quando il fatto è poco chiaro",
+    "B": "dopo la contestazione, in luogo dell'acquisizione delle giustificazioni",
+    "C": "nella fase della decisione, prima della comunicazione all'interessato",
+    "D": "dopo la conclusione del procedimento, in vista del ricorso gerarchico"
+   },
+   "corretta": "A",
+   "spiegazione": "La richiesta di chiarimenti, come la relazione di servizio, serve a chiarire un fatto nebuloso negli accertamenti preliminari, fase che precede il procedimento: questo comincia con la contestazione degli addebiti (art. 1398, co. 2, lett. a), COM). Le giustificazioni acquisite dopo la contestazione sono un'altra cosa: sono la difesa del militare nel procedimento già aperto.",
+   "riferimenti": [
+    "COM art. 1398, co. 2"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "lezione 13 (21.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-002",
+   "argomento": "notizia-accertamenti",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 1,
+   "domanda": "La convocazione a rapporto del militare, per chiedergli che cosa sia accaduto, costituisce:",
+   "opzioni": {
+    "A": "una contestazione orale degli addebiti, che apre il procedimento",
+    "B": "un'audizione dell'incolpato, che richiede la presenza del difensore",
+    "C": "una richiesta di chiarimenti, che può essere rivolta anche a voce",
+    "D": "un atto vietato prima della notifica di una contestazione scritta"
+   },
+   "corretta": "C",
+   "spiegazione": "I chiarimenti si possono chiedere anche oralmente: la convocazione a rapporto per sapere che cosa è successo è una richiesta di chiarimenti, non una contestazione. La contestazione, anche orale, deve far comprendere al militare che si apre nei suoi confronti un procedimento disciplinare; il difensore è previsto solo nel procedimento per la consegna di rigore (art. 1370, co. 2 e 6, COM).",
+   "riferimenti": [
+    "COM art. 1398, co. 2",
+    "COM art. 1370, co. 6"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-003",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.a",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Nella lettera di richiesta di chiarimenti, l'oggetto deve indicare:",
+   "opzioni": {
+    "A": "l'avviso di avvio del procedimento ai sensi dell'art. 8 della L. 241/1990",
+    "B": "il solo fatto, ad esempio il sinistro avvenuto il … o la pratica n. …",
+    "C": "la dicitura «contestazione degli addebiti», preferibilmente in grassetto",
+    "D": "la disposizione che si ipotizza violata, formulata al condizionale"
+   },
+   "corretta": "B",
+   "spiegazione": "La richiesta di chiarimenti deve essere essenziale e non confondibile con una contestazione: in oggetto il solo fatto, nel corpo una riga («in merito ai fatti accaduti, mi siano forniti chiarimenti»). L'avviso di avvio ex art. 8 L. 241/1990, la dicitura «contestazione degli addebiti» in grassetto e la mancanza ipotizzata al condizionale sono invece gli elementi della contestazione degli addebiti.",
+   "riferimenti": [
+    "L. 241/1990 art. 8",
+    "COM art. 1398, co. 2"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-004",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Una comunicazione che si connota come mera e generica richiesta di chiarimenti, senza lasciar intuire la finalità di avvio di un procedimento sanzionatorio:",
+   "opzioni": {
+    "A": "costituisce contestazione degli addebiti se è notificata a mani",
+    "B": "costituisce contestazione se il militare vi risponde per iscritto",
+    "C": "vale come contestazione se proviene dal comandante di corpo",
+    "D": "non costituisce idonea contestazione degli addebiti"
+   },
+   "corretta": "D",
+   "spiegazione": "La contestazione deve rendere il militare consapevole di trovarsi di fronte al primo atto di un procedimento disciplinare che può concludersi con una sanzione; una mera e generica richiesta di chiarimenti non lo fa e non vale come contestazione, a prescindere dalla notifica, dalla risposta del militare o dall'autorità che la firma. Senza contestazione nessuna sanzione può essere inflitta (art. 1370, co. 1, COM).",
+   "riferimenti": [
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Sinossi p. 255"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-005",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "Secondo il Consiglio di Stato, la richiesta di chiarimenti dalla quale emergano con precisione il fatto addebitato e il suo rilievo disciplinare:",
+   "opzioni": {
+    "A": "non vale mai come contestazione, perché le manca il nomen iuris",
+    "B": "vale come contestazione solo se indica gli articoli violati",
+    "C": "vale come contestazione degli addebiti, al di là dei termini utilizzati",
+    "D": "vale come contestazione solo nel procedimento per la consegna di rigore"
+   },
+   "corretta": "C",
+   "spiegazione": "Cons. Stato, sez. IV, n. 3166/2010 e n. 4349/2019: conta la sostanza; se dalla richiesta emergono il fatto materiale e la prospettazione del suo rilievo disciplinare, sì che le risposte saranno evidentemente valutate in quella sede, l'atto integra la contestazione. Non serve il nomen iuris né l'indicazione degli articoli: basta il fatto, con la volontà di farne derivare una responsabilità disciplinare.",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 19 maggio 2010, n. 3166",
+    "Cons. Stato, sez. IV, 25 giugno 2019, n. 4349"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Sinossi p. 256"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-006",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un comandante scrive al militare: «in data … ha omesso …; la S.V. ha violato …; mi siano forniti chiarimenti», e poi lo punisce senza altro atto. L'eccezione di mancata contestazione:",
+   "opzioni": {
+    "A": "è infondata, se l'atto consentiva di individuare con precisione il fatto e il suo rilievo",
+    "B": "è fondata, perché una richiesta di chiarimenti non vale mai come contestazione",
+    "C": "è fondata, perché l'atto non era intitolato «contestazione degli addebiti»",
+    "D": "è infondata, perché nel procedimento di corpo la contestazione non è necessaria"
+   },
+   "corretta": "A",
+   "spiegazione": "Una richiesta di chiarimenti articolata, che descrive il fatto e ne prospetta il rilievo disciplinare, vale come contestazione al di là del nomen iuris (Cons. Stato, sez. IV, n. 3166/2010). La contestazione resta però indispensabile anche nel procedimento di corpo (art. 1370, co. 1, COM): l'eccezione è infondata non perché la contestazione non serva, ma perché c'è stata.",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 19 maggio 2010, n. 3166",
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-007",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Gli avvisi di avvio, il termine di conclusione e il termine per le memorie:",
+   "opzioni": {
+    "A": "accompagnano anche la richiesta di chiarimenti, che apre la fase preliminare",
+    "B": "sono previsti solo nel procedimento per la consegna di rigore",
+    "C": "sono comunicati al militare soltanto con il provvedimento finale",
+    "D": "accompagnano la contestazione degli addebiti, non la richiesta di chiarimenti"
+   },
+   "corretta": "D",
+   "spiegazione": "La contestazione degli addebiti apre il procedimento e funge da comunicazione di avvio (artt. 7-8 L. 241/1990): con essa il militare conosce il termine di conclusione (90 giorni, art. 1046, co. 1, lett. h), n. 6, TUROM) e quello per le memorie (art. 1029, co. 2, TUROM). La richiesta di chiarimenti non apre alcun procedimento e non porta con sé queste garanzie.",
+   "riferimenti": [
+    "L. 241/1990 art. 8",
+    "TUROM art. 1029, co. 2",
+    "TUROM art. 1046, co. 1, lett. h), n. 6"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-008",
+   "argomento": "notizia-accertamenti",
+   "sinossi": "VIII.2.a",
+   "tipo": "caso_pratico",
+   "difficolta": 2,
+   "domanda": "Un militare, rispondendo a una richiesta di chiarimenti, riferisce un fatto disciplinarmente rilevante che il superiore ignorava. Il superiore:",
+   "opzioni": {
+    "A": "non può utilizzare la risposta, resa fuori dal procedimento",
+    "B": "può aprire il procedimento disciplinare sulla base della risposta",
+    "C": "deve archiviare, perché il militare si è spontaneamente autodenunciato",
+    "D": "può procedere solo dopo il parere della sezione disciplina"
+   },
+   "corretta": "B",
+   "spiegazione": "Il procedimento si può aprire sulla base dell'esito della richiesta di chiarimenti: in tal caso il militare, di fatto, si è autoincolpato. Il procedimento comincia poi con la contestazione degli addebiti, che consente la difesa sul fatto emerso; l'autodenuncia non obbliga ad archiviare e la consultazione della sezione disciplina riguarda, semmai, la scelta della sanzione.",
+   "riferimenti": [
+    "COM art. 1398, co. 1-2"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-009",
+   "argomento": "notizia-accertamenti",
+   "sinossi": "VIII.2.a",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Secondo l'impostazione esposta a lezione, la richiesta di chiarimenti su un'annotazione mancante in un registro può essere indirizzata:",
+   "opzioni": {
+    "A": "al superiore gerarchico del militare interessato",
+    "B": "esclusivamente al militare interessato, a pena di nullità",
+    "C": "al comandante di corpo, unico legittimato a chiedere chiarimenti",
+    "D": "alla sezione disciplina, che la inoltra all'interessato"
+   },
+   "corretta": "A",
+   "spiegazione": "La richiesta può essere rivolta non all'interessato ma al suo superiore gerarchico, anche perché la corrispondenza registrata nel protocollo informatico è consultabile da molti. La formula («nel vistare il registro … ho potuto appurare la mancanza di …; mi siano fornite delucidazioni») registra solo il dato, senza qualificarlo come omissione, perché potrebbe esservi una giustificazione ignota a chi scrive.",
+   "riferimenti": [
+    "COM art. 1398, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-010",
+   "argomento": "notizia-accertamenti",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Quando c'è già materia disciplinare, secondo l'impostazione esposta a lezione, è preferibile:",
+   "opzioni": {
+    "A": "chiedere prima una relazione di servizio dettagliata",
+    "B": "inviare una richiesta di chiarimenti articolata, con gli articoli",
+    "C": "procedere direttamente con la contestazione degli addebiti",
+    "D": "attendere il rapporto disciplinare del superiore diretto"
+   },
+   "corretta": "C",
+   "spiegazione": "Se la materia disciplinare c'è già, la richiesta di chiarimenti è inutile e rischiosa: se articolata può valere come contestazione e alimentare il contenzioso sulla sua natura. Conviene contestare subito gli addebiti, anche perché le difese, oggi, sono molto tecniche. Il rapporto disciplinare serve quando chi rileva la mancanza non è competente a sanzionarla.",
+   "riferimenti": [
+    "COM art. 1370, co. 1",
+    "COM art. 1398, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-011",
+   "argomento": "doveri-condotta",
+   "sinossi": "II.10.f",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Al militare che mente al superiore in sede disciplinare si contesta, secondo l'impostazione esposta a lezione, la violazione:",
+   "opzioni": {
+    "A": "dell'art. 729 TUROM",
+    "B": "degli artt. 717 e 732 TUROM",
+    "C": "degli artt. 748 e 751 TUROM",
+    "D": "degli artt. 722 e 723 TUROM"
+   },
+   "corretta": "B",
+   "spiegazione": "La menzogna è mancanza di lealtà: si contestano il senso di responsabilità (art. 717 TUROM, convinzione di dover adempiere integralmente i doveri del militare) e il contegno del militare (art. 732, co. 1, TUROM: condotta esemplare in ogni circostanza). L'art. 729 riguarda l'esecuzione degli ordini, il 748 le comunicazioni, il 751 l'elenco delle mancanze punibili con la consegna di rigore, i 722-723 il riserbo e la tenuta di armi e materiali.",
+   "riferimenti": [
+    "TUROM art. 717",
+    "TUROM art. 732, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-012",
+   "argomento": "doveri-condotta",
+   "sinossi": "II.10.f",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "L'art. 732, co. 1, TUROM impone al militare di tenere in ogni circostanza:",
+   "opzioni": {
+    "A": "contegno riservato a tutela del segreto d'ufficio e di Stato",
+    "B": "comportamento leale, limitatamente ai rapporti di servizio",
+    "C": "condotta irreprensibile, limitatamente ai luoghi militari",
+    "D": "condotta esemplare a salvaguardia del prestigio delle Forze armate"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 732, co. 1, TUROM (contegno del militare): «Il militare deve in ogni circostanza tenere condotta esemplare a salvaguardia del prestigio delle Forze armate». L'espressione «in ogni circostanza» esclude limiti al servizio o ai luoghi militari; il riserbo è oggetto dell'art. 722 TUROM. È una delle norme che si contestano al militare che mente.",
+   "riferimenti": [
+    "TUROM art. 732, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-013",
+   "argomento": "doveri-generalita",
+   "sinossi": "II.10.f",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Il Codice di comportamento dei dipendenti del Ministero della difesa (D.M. 10 luglio 2024) richiama lealtà, buona fede e correttezza tra gli obblighi generali:",
+   "opzioni": {
+    "A": "all'art. 1",
+    "B": "all'art. 12",
+    "C": "all'art. 2-ter",
+    "D": "all'art. 7"
+   },
+   "corretta": "C",
+   "spiegazione": "L'art. 2-ter, co. 1, del Codice (obblighi generali) elenca, tra gli altri, integrità, buona fede, lealtà, correttezza, obiettività e trasparenza. Per i militari l'art. 2, co. 2, lett. b) e c), lascia obblighi e responsabilità disciplinare al Libro IV, Titolo VIII, di COM e TUROM: la violazione si contesta quindi riconducendola a una norma di quei testi (artt. 717 e 732 TUROM).",
+   "riferimenti": [
+    "Codice di comportamento Difesa (D.M. 10.7.2024), art. 2-ter, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-014",
+   "argomento": "doveri-condotta",
+   "sinossi": "II.10.f",
+   "tipo": "nozione",
+   "difficolta": 1,
+   "domanda": "Nel procedimento disciplinare il militare:",
+   "opzioni": {
+    "A": "ha l'obbligo di dire il vero, ma può non presentare memorie",
+    "B": "ha il diritto di mentire, come l'indagato nel processo penale",
+    "C": "ha l'obbligo di presentare memorie e di dire il vero",
+    "D": "può mentire nelle memorie scritte, ma non a rapporto"
+   },
+   "corretta": "A",
+   "spiegazione": "Il militare non può mentire: ha l'obbligo di dire il vero, a rapporto come nelle memorie. Non è però obbligato a difendersi: presentare memorie è un diritto, e se ciò che dovrebbe dire è compromettente può tacere. Il diritto di non rispondere è proprio dell'indagato nel processo penale; nel rapporto gerarchico non esiste un diritto di mentire (Cons. Stato, sez. IV, n. 4999/2015).",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 3 novembre 2015, n. 4999",
+    "TUROM art. 1029, co. 2"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "A. Dell'Olio, Rassegna dell'Arma dei Carabinieri, 2025, n. 4, p. 117"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-015",
+   "argomento": "doveri-condotta",
+   "sinossi": "II.10.f",
+   "tipo": "giurisprudenza",
+   "difficolta": 2,
+   "domanda": "Secondo Cons. Stato, sez. IV, n. 4999/2015, il principio nemo tenetur se detegere:",
+   "opzioni": {
+    "A": "esclude sia la responsabilità penale sia quella disciplinare",
+    "B": "si applica nel procedimento di stato, non in quello di corpo",
+    "C": "esclude la responsabilità disciplinare per le sole memorie scritte",
+    "D": "esclude la responsabilità penale, non quella disciplinare"
+   },
+   "corretta": "D",
+   "spiegazione": "La sentenza afferma che, nel rapporto di subordinazione gerarchica e a tutela di un particolare interesse pubblico, non esiste per il militare il diritto di mentire; per le stesse ragioni il nemo tenetur se detegere vale a escludere la responsabilità penale, non quella disciplinare, date le particolari esigenze di disciplina dei corpi militari. La regola non distingue tra corpo e stato né tra forme della difesa.",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 3 novembre 2015, n. 4999"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Sinossi p. 110"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-016",
+   "argomento": "doveri-condotta",
+   "sinossi": "II.10.f",
+   "tipo": "giurisprudenza",
+   "difficolta": 2,
+   "domanda": "Nel rapporto di subordinazione gerarchica, secondo il Consiglio di Stato, il diritto di mentire:",
+   "opzioni": {
+    "A": "spetta al militare solo quando è anche indagato per lo stesso fatto",
+    "B": "non esiste per il militare, a tutela di un particolare interesse pubblico",
+    "C": "spetta al militare nelle memorie, non nelle risposte date a rapporto",
+    "D": "spetta al militare nei procedimenti di corpo, non in quelli di stato"
+   },
+   "corretta": "B",
+   "spiegazione": "Cons. Stato, sez. IV, n. 4999/2015: «non esiste per il militare il diritto di mentire», a tutela di un particolare interesse pubblico e alla luce degli specifici doveri del rapporto gerarchico. L'indagato ha la facoltà di non rispondere nel processo penale (art. 64, co. 3, lett. b), c.p.p.), ma ciò non attribuisce un diritto di mentire in sede disciplinare.",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 3 novembre 2015, n. 4999",
+    "c.p.p. art. 64, co. 3"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-017",
+   "argomento": "doveri-generalita",
+   "sinossi": "II.10.f",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Il dovere di adempiere le funzioni pubbliche «con disciplina ed onore» è previsto:",
+   "opzioni": {
+    "A": "dall'art. 54, co. 2, Cost. ed è ripreso nella formula del giuramento",
+    "B": "dall'art. 52, co. 3, Cost. ed è ripreso nell'art. 1346 COM",
+    "C": "dall'art. 98 Cost. ed è ripreso nella formula del giuramento",
+    "D": "dall'art. 97 Cost. ed è ripreso nell'art. 1346 COM"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 54, co. 2, Cost.: i cittadini cui sono affidate funzioni pubbliche hanno il dovere di adempierle con disciplina ed onore, prestando giuramento nei casi stabiliti dalla legge. Il militare giura di «adempiere con disciplina e onore tutti i doveri del mio stato» (art. 575 TUROM). Su questo dovere si fonda anche l'obbligo di dire il vero. L'art. 52, co. 3, Cost. riguarda lo spirito democratico delle Forze armate; l'art. 1346 COM definisce la disciplina.",
+   "riferimenti": [
+    "Cost. art. 54, co. 2",
+    "TUROM art. 575"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-018",
+   "argomento": "doveri-generalita",
+   "sinossi": "II.10.f",
+   "tipo": "normativo",
+   "difficolta": 1,
+   "domanda": "La formula del giuramento dei militari è contenuta:",
+   "opzioni": {
+    "A": "nell'art. 1346 COM",
+    "B": "nell'art. 712 TUROM",
+    "C": "nell'art. 575 TUROM",
+    "D": "nell'art. 621 COM"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 575, co. 1, TUROM: «Giuro di essere fedele alla Repubblica italiana, di osservarne la Costituzione e le leggi e di adempiere con disciplina e onore tutti i doveri del mio stato per la difesa della Patria e la salvaguardia delle libere istituzioni». L'art. 712 TUROM disciplina i doveri attinenti al giuramento, l'art. 1346 COM la disciplina militare, l'art. 621 COM l'acquisto dello stato di militare.",
+   "riferimenti": [
+    "TUROM art. 575, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-019",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un militare è punito con un giorno di consegna per l'omessa tempestiva comunicazione della propria indisponibilità al servizio; il provvedimento aggiunge «Mendace in sede di contestazione», addebito mai contestato. Secondo l'impostazione esposta a lezione:",
+   "opzioni": {
+    "A": "l'aggiunta è legittima, perché il mendacio emerge dalle stesse giustificazioni",
+    "B": "l'aggiunta è errata: per il mendacio occorre aprire un altro procedimento",
+    "C": "l'aggiunta è legittima, se la sanzione non supera un giorno di consegna",
+    "D": "l'aggiunta rende nullo l'intero procedimento, da rifare dalla contestazione"
+   },
+   "corretta": "B",
+   "spiegazione": "La contestazione fissa il thema decidendum: per il principio di corrispondenza non si punisce per un fatto non contestato; la mendacità richiede un nuovo procedimento con una nuova contestazione. Nella valutazione delle giustificazioni si può dare atto che le memorie contengono dichiarazioni non veritiere, senza farne un addebito. Il caso è quello di TAR Liguria, sez. I, n. 549/2010, che però ha respinto la censura perché la menzione non aveva influito sul giudizio (orientamento diverso da quello esposto).",
+   "riferimenti": [
+    "COM art. 1370, co. 1",
+    "TAR Liguria, sez. I, 15 febbraio 2010, n. 549"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Guida tecnica p. 10"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-020",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "Nel caso deciso da TAR Liguria, sez. I, n. 549/2010 (consegna inflitta anche perché «mendace in sede di contestazione»), il TAR:",
+   "opzioni": {
+    "A": "ha annullato la sanzione per violazione del principio di corrispondenza tra contestazione e sanzione",
+    "B": "ha annullato la sanzione per mancata contestazione degli addebiti relativi all'assenza",
+    "C": "ha dichiarato il ricorso inammissibile per mancata proposizione del ricorso gerarchico",
+    "D": "ha respinto la censura: la mendacità derivava dalle giustificazioni e non aveva influito sul giudizio"
+   },
+   "corretta": "D",
+   "spiegazione": "Il TAR ha ritenuto infondata la censura di violazione del contraddittorio: la condotta mendace era successiva alla contestazione, derivava dalle giustificazioni e non risultava aver influenzato il giudizio; ha respinto il ricorso anche perché l'incolpato non aveva provato il malore addotto. La contestazione c'era stata e il ricorso gerarchico era stato proposto. La lezione sostiene la tesi più rigorosa (nuovo procedimento per il mendacio): è un orientamento divergente da conoscere.",
+   "riferimenti": [
+    "TAR Liguria, sez. I, 15 febbraio 2010, n. 549"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-021",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Come si può dare conto, nella decisione, che le memorie difensive contengono dichiarazioni non veritiere, secondo l'impostazione esposta a lezione?",
+   "opzioni": {
+    "A": "aggiungendo «mendace in sede di contestazione» alla motivazione",
+    "B": "aumentando la sanzione per la recidiva nelle mancanze di lealtà",
+    "C": "nella valutazione delle giustificazioni, senza farne un addebito sanzionato",
+    "D": "in nessun modo: il provvedimento non può menzionare le memorie"
+   },
+   "corretta": "C",
+   "spiegazione": "Si può scrivere, nella valutazione delle giustificazioni, che le memorie «a tratti contengono dichiarazioni mendaci»: è valutazione della difesa, non un nuovo addebito. Aggiungere il mendacio alla motivazione come mancanza punita viola il principio di corrispondenza; per punirlo occorre un nuovo procedimento. Le memorie, invece, vanno sempre esaminate e valutate (art. 1398, co. 2, lett. c), COM).",
+   "riferimenti": [
+    "COM art. 1398, co. 2, lett. c)",
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-022",
+   "argomento": "procedimento-generalita",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Il principio di corrispondenza tra contestazione e sanzione è stato accostato, per la sua portata civilistica, al principio:",
+   "opzioni": {
+    "A": "della corrispondenza tra il chiesto e il pronunciato (art. 112 c.p.c.)",
+    "B": "della correlazione tra imputazione e sentenza (art. 521 c.p.p.)",
+    "C": "del divieto di reformatio in peius (art. 597 c.p.p.)",
+    "D": "della disponibilità delle prove (art. 115 c.p.c.)"
+   },
+   "corretta": "A",
+   "spiegazione": "Il principio di corrispondenza è di portata civilistica: come il giudice civile deve pronunciare su tutta la domanda e non oltre i limiti di essa (art. 112 c.p.c.), l'autorità disciplinare punisce per il fatto contestato e non per altro. La correlazione tra imputazione e sentenza è l'analogo penalistico, ma il richiamo fatto è al processo civile; reformatio in peius e disponibilità delle prove riguardano altri temi.",
+   "riferimenti": [
+    "c.p.c. art. 112",
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "lezione 13 (21.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-023",
+   "argomento": "doveri-condotta",
+   "sinossi": "II.10.f",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Secondo l'interpretazione proposta a lezione, al militare indagato per l'uso delle armi con esito letale, cui il superiore chieda subito una relazione di servizio:",
+   "opzioni": {
+    "A": "prevale sempre l'obbligo di redigere la relazione, trattandosi di un ordine del superiore",
+    "B": "la relazione è obbligatoria, ma non può essere acquisita dal pubblico ministero",
+    "C": "la relazione va redatta solo alla presenza del difensore di fiducia nominato",
+    "D": "prevale il diritto dell'indagato al silenzio sull'esigenza gerarchica di conoscere i fatti"
+   },
+   "corretta": "D",
+   "spiegazione": "Il caso contrappone l'esigenza della scala gerarchica di conoscere i fatti e la facoltà dell'indagato di non rispondere (art. 64, co. 3, lett. b), c.p.p.): ciò che si scrive nella relazione è acquisito dal magistrato e non si può ritrattare. Secondo l'interpretazione proposta, l'ordine di redigerla potrebbe essere illegittimo e prevale il diritto al silenzio; nella prassi, tuttavia, la relazione viene redatta quasi sempre. È una tesi proposta alla riflessione, non una regola scritta.",
+   "riferimenti": [
+    "c.p.p. art. 64, co. 3, lett. b)"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-024",
+   "argomento": "doveri-condotta",
+   "sinossi": "II.10.f",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "La facoltà della persona sottoposta alle indagini di non rispondere ad alcuna domanda è prevista:",
+   "opzioni": {
+    "A": "dall'art. 1370, co. 5, COM",
+    "B": "dall'art. 64, co. 3, lett. b), c.p.p.",
+    "C": "dall'art. 1398, co. 2, lett. b), COM",
+    "D": "dall'art. 729, co. 2, TUROM"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 64, co. 3, lett. b), c.p.p.: prima dell'interrogatorio l'indagato è avvertito che ha facoltà di non rispondere ad alcuna domanda, ma il procedimento seguirà il suo corso. Nel procedimento disciplinare il militare non ha un diritto di mentire (Cons. Stato, sez. IV, n. 4999/2015), anche se può non presentare memorie. Gli altri articoli riguardano il differimento per legittimo impedimento, l'acquisizione delle giustificazioni e l'ordine non conforme alle norme.",
+   "riferimenti": [
+    "c.p.p. art. 64, co. 3, lett. b)"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-025",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "caso_pratico",
+   "difficolta": 2,
+   "domanda": "Il comandante convoca il militare dipendente, gli chiede perché quella mattina indossasse l'uniforme sbottonata e, sentite le giustificazioni, gli infligge un giorno di consegna. La contestazione:",
+   "opzioni": {
+    "A": "è valida anche se orale, perché il procedimento si svolge anche oralmente",
+    "B": "è nulla, perché la contestazione degli addebiti deve sempre essere scritta",
+    "C": "è valida solo se il militare ha sottoscritto un verbale della convocazione",
+    "D": "è valida solo per infliggere il richiamo, non per la consegna"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1398, co. 2, COM: il procedimento si svolge, «anche oralmente», attraverso contestazione, giustificazioni, valutazione, decisione e comunicazione. La domanda sul perché dell'uniforme sbottonata è una contestazione orale; deve essere scritta solo la comunicazione del provvedimento che infligge la consegna, con la motivazione (co. 5). Verbalizzare la contestazione orale è opportuno, ma non ne è condizione di validità.",
+   "riferimenti": [
+    "COM art. 1398, co. 2 e 5"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Sinossi p. 256"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-026",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Nel procedimento disciplinare di corpo, deve essere comunicato per iscritto all'interessato:",
+   "opzioni": {
+    "A": "ogni atto del procedimento, a partire dalla contestazione degli addebiti",
+    "B": "il provvedimento sanzionatorio motivato, compreso quello che infligge il richiamo",
+    "C": "il provvedimento sanzionatorio motivato, salvo che sia inflitto il richiamo",
+    "D": "soltanto il provvedimento che infligge la consegna di rigore"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 1398, co. 5, COM: «Al trasgressore è comunicato per iscritto il provvedimento sanzionatorio contenente la motivazione, salvo che sia stata inflitta la sanzione del richiamo». Le altre fasi possono svolgersi oralmente (co. 2). Il richiamo non deve essere comunicato per iscritto, ma può esserlo: ciò che è vietato è la trascrizione nella documentazione personale (art. 1359, co. 3, COM).",
+   "riferimenti": [
+    "COM art. 1398, co. 5",
+    "COM art. 1359, co. 3"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-027",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Quando l'autorità procedente non ritiene di infliggere alcuna sanzione, la decisione:",
+   "opzioni": {
+    "A": "non è comunicata, non essendovi alcun provvedimento afflittivo",
+    "B": "è comunque comunicata verbalmente e senza ritardo all'interessato",
+    "C": "è comunicata per iscritto entro novanta giorni dalla contestazione",
+    "D": "è comunicata al solo compilatore dell'eventuale rapporto"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1398, co. 4, COM: la decisione è comunicata verbalmente senza ritardo all'interessato «anche se l'autorità stessa non ritiene di far luogo all'applicazione di alcuna sanzione». Le decisioni adottate a seguito di rapporto sono rese note anche al compilatore (co. 8), non solo a lui. Il procedimento va comunque concluso in modo espresso (art. 2, co. 1, L. 241/1990).",
+   "riferimenti": [
+    "COM art. 1398, co. 4 e 8",
+    "L. 241/1990 art. 2, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-028",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "La motivazione del provvedimento sanzionatorio di corpo deve, tra l'altro:",
+   "opzioni": {
+    "A": "riportare integralmente le memorie difensive e confutarle una per una",
+    "B": "indicare le sanzioni inflitte nel corpo per fatti analoghi nell'ultimo biennio",
+    "C": "richiamare il parere della sezione disciplina del comando di corpo",
+    "D": "indicare la disposizione violata o la negligenza commessa e le circostanze di tempo e luogo"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1398, co. 6, COM: la motivazione deve essere concisa e chiara e configurare esattamente l'infrazione, indicando la disposizione violata o la negligenza commessa e le circostanze di tempo e di luogo del fatto. Le memorie vanno valutate, non trascritte; la consultazione della sezione disciplina è una prassi che orienta la scelta, non un elemento della motivazione.",
+   "riferimenti": [
+    "COM art. 1398, co. 6"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-029",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "A fronte della richiesta del militare di ottenere termini a difesa più ampi, il superiore:",
+   "opzioni": {
+    "A": "è sempre obbligato a concederli, trattandosi di diritto di difesa",
+    "B": "può concederli solo nel procedimento di stato, non in quello di corpo",
+    "C": "non è obbligato a concederli; se li concede si ha la remissione in termini",
+    "D": "deve chiedere l'autorizzazione al comandante di corpo per concederli"
+   },
+   "corretta": "C",
+   "spiegazione": "Il superiore non è obbligato a concedere i termini a difesa richiesti; se li concede, si parla di remissione in termini. Il diniego, specie quando il termine assegnato è breve, può però essere sollevato come vizio davanti al giudice: per questo, in assenza di urgenza, è opportuno concederli. Le coppie di legge sono 90-60 e 30-10 (art. 1029, co. 2, TUROM).",
+   "riferimenti": [
+    "TUROM art. 1029, co. 2"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "lezione 13 (21.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-030",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 3,
+   "domanda": "Se è contestata una condotta di tipo continuativo, l'enunciazione dell'addebito in termini sintetici, senza specificare ciascun episodio:",
+   "opzioni": {
+    "A": "non pregiudica la difesa se sono indicati elementi idonei a far conoscere le accuse",
+    "B": "rende sempre nulla la contestazione per genericità dell'addebito",
+    "C": "è ammessa soltanto nel procedimento disciplinare di stato",
+    "D": "obbliga a una contestazione separata per ogni singolo episodio"
+   },
+   "corretta": "A",
+   "spiegazione": "Il principio, affermato in tema di responsabilità disciplinare e valido anche nel diritto disciplinare militare, è che l'enunciazione sintetica di una condotta continuativa non produce effetti pregiudizievoli purché non manchi l'indicazione di elementi e circostanze idonei a porre l'incolpato in grado di conoscere con completezza le accuse e di difendersi. Conta che il fatto storico sia individuabile.",
+   "riferimenti": [
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-031",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Per «fatto contestato» si intende:",
+   "opzioni": {
+    "A": "soltanto quanto indicato specificamente nel capo di incolpazione",
+    "B": "soltanto il fatto descritto insieme agli articoli che si assumono violati",
+    "C": "il fatto come qualificato giuridicamente all'avvio del procedimento",
+    "D": "anche quanto risulta dal complesso degli elementi resi noti all'incolpato"
+   },
+   "corretta": "D",
+   "spiegazione": "Il fatto contestato non è solo quello indicato nel capo di incolpazione, ma quanto risulta da tutto il complesso degli elementi resi noti all'incolpato: sono ammessi riferimenti per relationem («con il foglio n. …», «dalla pratica n. … si evince…»). Gli articoli non sono necessari e la qualificazione giuridica iniziale non vincola l'autorità.",
+   "riferimenti": [
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-032",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Nella contestazione degli addebiti, l'indicazione degli articoli violati:",
+   "opzioni": {
+    "A": "è obbligatoria a pena di nullità della contestazione",
+    "B": "non è obbligatoria, ma è preferibile perché agevola la difesa",
+    "C": "è vietata, perché anticiperebbe la decisione dell'autorità",
+    "D": "è obbligatoria solo nel procedimento per la consegna di rigore"
+   },
+   "corretta": "B",
+   "spiegazione": "Basta il fatto: la contestazione che fa riferimento alla sola obiettività dei fatti punibili, senza qualificazione giuridica, è legittima (Cons. Stato, sez. IV, n. 3166/2010). Indicare articoli e circolari è però preferibile, perché consente al militare di difendersi meglio, anche in diritto. Gli articoli violati devono invece comparire nella motivazione del provvedimento (art. 1398, co. 6, COM).",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 19 maggio 2010, n. 3166",
+    "COM art. 1398, co. 6"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-033",
+   "argomento": "procedimento-generalita",
+   "sinossi": "VIII.2.a",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Il principio di corrispondenza tra contestazione e sanzione riguarda:",
+   "opzioni": {
+    "A": "solo il quadro fattuale, non la qualificazione giuridica degli addebiti",
+    "B": "sia il fatto sia la qualificazione giuridica indicata all'avvio",
+    "C": "solo la qualificazione giuridica, non le circostanze di fatto",
+    "D": "solo il procedimento di stato, non quello di corpo"
+   },
+   "corretta": "A",
+   "spiegazione": "Il principio vieta di punire per mancanze non previamente contestate, ma riguarda solo il fatto: l'autorità non è vincolata alla qualificazione giuridica e al rilievo disciplinare indicati all'avvio del procedimento. Vale per ogni procedimento disciplinare, di corpo e di stato.",
+   "riferimenti": [
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Guida tecnica p. 10"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-034",
+   "argomento": "procedimento-generalita",
+   "sinossi": "VIII.2.a",
+   "tipo": "procedura",
+   "difficolta": 3,
+   "domanda": "Se dopo la contestazione l'autorità apprende fatti nuovi prima non conosciuti:",
+   "opzioni": {
+    "A": "può tenerne conto nella decisione, se sono meno gravi di quelli contestati",
+    "B": "deve chiudere il procedimento e trasmettere gli atti al comandante di corpo",
+    "C": "deve notificare un nuovo atto di contestazione degli addebiti",
+    "D": "può inserirli nella motivazione, dandone avviso al militare"
+   },
+   "corretta": "C",
+   "spiegazione": "I fatti nuovi, sconosciuti al momento della contestazione, richiedono un nuovo atto di contestazione: diversamente si punirebbe per un fatto sul quale il militare non ha potuto difendersi. Sono invece ammesse modificazioni dei fatti contestati relative a circostanze che non configurano un illecito diverso e più grave. Avvisare il militare nella motivazione non sostituisce la contestazione.",
+   "riferimenti": [
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Guida tecnica p. 10"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-035",
+   "argomento": "procedimento-generalita",
+   "sinossi": "VIII.2.a",
+   "tipo": "procedura",
+   "difficolta": 3,
+   "domanda": "Le modificazioni dei fatti contestati, nel corso del procedimento, sono ammesse:",
+   "opzioni": {
+    "A": "mai: qualunque modifica dei fatti contestati rende illegittima la sanzione",
+    "B": "se riguardano circostanze che non configurano un illecito diverso e più grave",
+    "C": "se il militare non ha presentato memorie difensive nel termine assegnato",
+    "D": "sempre, purché le modifiche siano esposte nella motivazione del provvedimento"
+   },
+   "corretta": "B",
+   "spiegazione": "Il principio di corrispondenza non esclude modificazioni dei fatti contestati che riguardino circostanze non configuranti una fattispecie diversa e più grave di quella addebitata: si ha difetto di correlazione solo se sono trasformati o sostituiti gli elementi costitutivi dell'addebito. Il silenzio del militare non amplia i poteri dell'autorità; la motivazione non sana un addebito non contestato.",
+   "riferimenti": [
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Guida tecnica p. 10"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-036",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.a",
+   "tipo": "procedura",
+   "difficolta": 1,
+   "domanda": "La contestazione degli addebiti, secondo l'impostazione esposta a lezione, si scrive:",
+   "opzioni": {
+    "A": "in forma sintetica, limitandosi alla norma che si assume violata",
+    "B": "in ordine di gravità dei comportamenti, dal più grave al meno grave",
+    "C": "in forma di elenco di domande rivolte al militare",
+    "D": "in ordine cronologico, senza sintesi, con linguaggio ponderato"
+   },
+   "corretta": "D",
+   "spiegazione": "Ogni fatto ha una genesi cronologica: nasce in un momento e si svolge. Seguire la cronologia evita errori e colloca il fatto nel tempo e nel luogo, come richiede una contestazione efficace (indicazione chiara, precisa e univoca di elementi e circostanze). La contestazione non è sintetica: vi si scrive tutto ciò che si sa, con linguaggio burocratico e ponderato.",
+   "riferimenti": [
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "lezione 13 (21.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-037",
+   "argomento": "potesta-sanzionatoria",
+   "sinossi": "V.1",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Nel determinare la specie e la durata della sanzione si considerano, oltre al tipo e alla gravità della mancanza:",
+   "opzioni": {
+    "A": "i precedenti di servizio, il grado e la valutazione caratteristica dell'ultimo anno",
+    "B": "la sola recidiva nel biennio precedente e il grado rivestito",
+    "C": "i precedenti di servizio e disciplinari, il grado, l'età e l'anzianità di servizio",
+    "D": "l'età, l'anzianità e il parere del comandante di corpo"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 1355 COM: le sanzioni sono commisurate al tipo di mancanza e alla sua gravità (co. 1); nel determinarne specie e durata si considerano i precedenti di servizio disciplinari, il grado, l'età e l'anzianità di servizio (co. 2). Vanno punite con maggior rigore le infrazioni intenzionali, commesse in presenza o in concorso con altri militari, o recidive (co. 3).",
+   "riferimenti": [
+    "COM art. 1355, co. 1-3"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-038",
+   "argomento": "potesta-sanzionatoria",
+   "sinossi": "VIII.2.a",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Prima di decidere, secondo l'impostazione esposta a lezione, il comandante di reparto ai fini disciplinari:",
+   "opzioni": {
+    "A": "consulta la sezione disciplina per conoscere l'orientamento sanzionatorio del corpo",
+    "B": "acquisisce il parere obbligatorio della commissione di disciplina",
+    "C": "chiede l'autorizzazione del comandante di corpo per ogni sanzione",
+    "D": "attende in ogni caso il decorso dell'intero termine di novanta giorni"
+   },
+   "corretta": "A",
+   "spiegazione": "La disciplina è disciplina di corpo: non si può infliggere, per un fatto, una sanzione fuori dall'ambito praticato nel corpo (sette giorni di consegna dove di regola si dà il rimprovero). Per questo il comandante consulta per le vie brevi la sezione disciplina, che indica l'ambito (ad esempio, dal richiamo a un giorno di consegna); la scelta resta sua. La commissione di disciplina interviene solo per la consegna di rigore; il termine di 90 giorni è massimo, non va atteso.",
+   "riferimenti": [
+    "COM art. 1355",
+    "COM art. 1398, co. 2, lett. d)"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-039",
+   "argomento": "richiamo",
+   "sinossi": "V.2.b",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Il richiamo comunicato per iscritto al militare:",
+   "opzioni": {
+    "A": "è illegittimo, perché il richiamo è per definizione solo verbale",
+    "B": "è legittimo solo se preceduto da una contestazione scritta",
+    "C": "si converte in rimprovero, con trascrizione nella documentazione",
+    "D": "è legittimo, purché non sia trascritto nella documentazione personale"
+   },
+   "corretta": "D",
+   "spiegazione": "Il richiamo non deve essere comunicato per iscritto (art. 1398, co. 5, COM), ma può esserlo: l'art. 1359, co. 3, COM vieta soltanto la trascrizione nella documentazione personale. Il procedimento si svolge «anche oralmente», cioè in tutto o in parte: si possono fare contestazione e giustificazioni a voce e poi consegnare il richiamo scritto. La forma scritta non trasforma la sanzione.",
+   "riferimenti": [
+    "COM art. 1359, co. 3",
+    "COM art. 1398, co. 2 e 5"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Sinossi p. 174"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-040",
+   "argomento": "richiamo",
+   "sinossi": "V.2.b",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "L'inciso che escludeva per il richiamo «particolari forme di comunicazione scritta o pubblicazione» (art. 1359, co. 3, COM):",
+   "opzioni": {
+    "A": "è tuttora vigente e vieta il richiamo scritto",
+    "B": "è stato soppresso dal D.Lgs. 27 dicembre 2019, n. 173",
+    "C": "è stato soppresso dal D.Lgs. 26 aprile 2016, n. 91",
+    "D": "è stato dichiarato incostituzionale nel 2018"
+   },
+   "corretta": "B",
+   "spiegazione": "Il comma 3, come sostituito dal D.Lgs. 20/2012, escludeva per il richiamo anche particolari forme di comunicazione scritta o pubblicazione; l'inciso è stato soppresso dal D.Lgs. 173/2019. Oggi la norma vieta solo la trascrizione nella documentazione personale. Il D.Lgs. 91/2016 ha modificato altre norme del procedimento (ad esempio l'art. 1398, co. 1-bis).",
+   "riferimenti": [
+    "COM art. 1359, co. 3",
+    "D.Lgs. 27 dicembre 2019, n. 173"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-041",
+   "argomento": "richiamo",
+   "sinossi": "V.2.b",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Chi chiude il procedimento con il richiamo senza comunicare nulla al militare:",
+   "opzioni": {
+    "A": "sbaglia, perché il procedimento va concluso con un provvedimento espresso",
+    "B": "agisce correttamente, perché il richiamo non richiede alcuna comunicazione",
+    "C": "agisce correttamente, se annota il richiamo nella pratica 1/7",
+    "D": "sbaglia, perché il richiamo deve essere trascritto a matricola"
+   },
+   "corretta": "A",
+   "spiegazione": "Il procedimento va concluso in modo espresso (art. 2, co. 1, L. 241/1990) e la decisione va comunicata all'interessato, almeno verbalmente, anche quando non si infligge alcuna sanzione (art. 1398, co. 4, COM). Annotare il richiamo agli atti non sostituisce la comunicazione; la trascrizione a matricola è anzi vietata (art. 1359, co. 3, COM).",
+   "riferimenti": [
+    "L. 241/1990 art. 2, co. 1",
+    "COM art. 1398, co. 4",
+    "COM art. 1359, co. 3"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-042",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "Il ricorso gerarchico contro il richiamo si propone:",
+   "opzioni": {
+    "A": "al superiore diretto del militare punito, che lo inoltra",
+    "B": "al comandante di corpo del militare punito, in ogni caso",
+    "C": "all'organo gerarchicamente superiore a quello che lo ha inflitto",
+    "D": "alla stessa autorità che lo ha inflitto, entro trenta giorni"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 1363, co. 1, COM: l'organo sovraordinato cui si rivolge il ricorso gerarchico (D.P.R. 1199/1971) è quello gerarchicamente superiore all'autorità che ha emesso il provvedimento; il ricorso si presenta per il tramite di quest'ultima. Alla stessa autorità si rivolge invece l'istanza di riesame (art. 1363, co. 3, COM), fondata su nuove prove.",
+   "riferimenti": [
+    "COM art. 1363, co. 1 e 3",
+    "D.P.R. 24 novembre 1971, n. 1199, art. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-043",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un militare riceve il richiamo da un superiore di altro comando, estraneo alla sua linea gerarchica. Il ricorso gerarchico va rivolto:",
+   "opzioni": {
+    "A": "al proprio comandante di corpo, titolare della potestà su di lui",
+    "B": "all'autorità gerarchicamente superiore a quella che ha inflitto il richiamo",
+    "C": "al proprio superiore diretto, che lo inoltra al comandante di corpo",
+    "D": "alla stessa autorità che ha inflitto il richiamo, trattandosi di altro comando"
+   },
+   "corretta": "B",
+   "spiegazione": "Il richiamo può essere inflitto da qualsiasi superiore (art. 1359, co. 2, COM). Il ricorso gerarchico va all'organo superiore a quello che ha emesso il provvedimento (art. 1363, co. 1, COM), che può dunque non appartenere alla scala gerarchica del militare punito. L'istanza all'autorità che ha punito è il riesame, non il ricorso gerarchico.",
+   "riferimenti": [
+    "COM art. 1359, co. 2",
+    "COM art. 1363, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-044",
+   "argomento": "richiamo",
+   "sinossi": "V.2.b",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "La riservata personale:",
+   "opzioni": {
+    "A": "è stata abolita, in quanto sanzione disciplinare atipica",
+    "B": "è la forma scritta del richiamo, senza trascrizione a matricola",
+    "C": "è ammessa per i fatti di lieve rilievo disciplinare, in luogo del richiamo",
+    "D": "è un'esortazione scritta, che non può riguardare fatti di rilievo disciplinare"
+   },
+   "corretta": "D",
+   "spiegazione": "La riservata personale è espressione dell'azione di comando (esortazione e indirizzo, art. 725, co. 2, lett. b), TUROM): esiste ancora, ma non è una sanzione e non può essere usata per fatti disciplinarmente rilevanti, che vanno trattati con le sanzioni tipiche e le loro procedure (circ. n. 458/211-5-2005 del 28.12.2015). Il richiamo scritto è un'altra cosa: è una sanzione, inflitta dopo un procedimento.",
+   "riferimenti": [
+    "TUROM art. 725, co. 2, lett. b)",
+    "Comando Generale dell'Arma dei Carabinieri, circ. n. 458/211-5-2005 del 28 dicembre 2015"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Sinossi pp. 175-176"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-045",
+   "argomento": "richiamo",
+   "sinossi": "V.2.b",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "Il dovere del superiore di riprendere il militare che ha mancato, se possibile in disparte e con «forma breve ed energica», è previsto:",
+   "opzioni": {
+    "A": "dall'art. 1359, co. 2, COM",
+    "B": "dall'art. 727 TUROM",
+    "C": "dall'art. 725, co. 2, lett. b), TUROM",
+    "D": "dall'art. 1398, co. 4, COM"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 725, co. 2, lett. b), TUROM: il superiore deve evitare, di massima, di richiamare in pubblico il militare che ha mancato; per riprenderlo deve chiamarlo in disparte e usare forma breve ed energica, riferendosi al fatto del momento. È la base dell'azione esortativa (anche scritta: riservata personale), distinta dalla sanzione del richiamo (art. 1359 COM). L'art. 727 riguarda l'emanazione degli ordini.",
+   "riferimenti": [
+    "TUROM art. 725, co. 2, lett. b)"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Sinossi p. 175"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-046",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Le memorie difensive nel procedimento di corpo possono essere presentate:",
+   "opzioni": {
+    "A": "per il tramite del comandante di stazione o direttamente all'autorità procedente",
+    "B": "solo per il tramite del superiore diretto, per via gerarchica",
+    "C": "solo con la posta elettronica certificata, per la data certa",
+    "D": "solo nel corso dell'audizione davanti all'autorità procedente"
+   },
+   "corretta": "A",
+   "spiegazione": "Le memorie si possono consegnare al comandante di stazione per l'inoltro oppure direttamente al comandante che ha aperto il procedimento, anche di persona o con la PEC. Il deposito diretto consente di non far conoscere la linea difensiva ai superiori intermedi e di evitare il filtro del protocollo informatico, consultabile da molti.",
+   "riferimenti": [
+    "TUROM art. 1029, co. 2"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-047",
+   "argomento": "procedimento-generalita",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Un termine del procedimento è perentorio, secondo dottrina e giurisprudenza, quando:",
+   "opzioni": {
+    "A": "è fissato da una legge anziché da un regolamento",
+    "B": "è espresso in giorni anziché con la formula «senza ritardo»",
+    "C": "è stabilito a garanzia del militare interessato",
+    "D": "la norma collega al suo mancato rispetto una sanzione, come la decadenza"
+   },
+   "corretta": "D",
+   "spiegazione": "È perentorio il termine alla cui inosservanza la norma collega una sanzione (decadenza dal potere, estinzione del procedimento): così per il procedimento di stato (art. 1392 COM). Né la fonte, né il fatto che il termine sia espresso in giorni, né la sua finalità di garanzia bastano: i 90 giorni del procedimento di corpo sono in giorni e a garanzia del militare, ma restano ordinatori.",
+   "riferimenti": [
+    "COM art. 1392",
+    "TUROM art. 1046, co. 1, lett. h), n. 6"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-048",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VIII.2.a",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "Il procedimento disciplinare di stato instaurato a seguito di giudizio penale deve concludersi entro:",
+   "opzioni": {
+    "A": "270 giorni dalla contestazione degli addebiti all'incolpato",
+    "B": "270 giorni dalla conoscenza integrale della sentenza irrevocabile",
+    "C": "90 giorni dalla contestazione degli addebiti all'incolpato",
+    "D": "180 giorni dalla conoscenza integrale della sentenza irrevocabile"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1392, co. 3, COM: 270 giorni dalla data in cui l'amministrazione ha avuto conoscenza integrale della sentenza o del decreto penale irrevocabili, o del provvedimento di archiviazione; non dalla contestazione. I 90 giorni dalla conoscenza integrale sono il termine per contestare (co. 1); i 90 giorni dalla contestazione sono il termine del procedimento di corpo (art. 1046 TUROM).",
+   "riferimenti": [
+    "COM art. 1392, co. 1 e 3"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Guida tecnica p. 10"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-049",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "Secondo TAR Puglia, Lecce, sez. III, n. 908/2023, i termini di 90 e 60 giorni del procedimento di corpo:",
+   "opzioni": {
+    "A": "non precludono all'amministrazione di modulare la durata del singolo procedimento",
+    "B": "comportano, se superati, la decadenza dal potere disciplinare",
+    "C": "si applicano soltanto ai procedimenti per la consegna di rigore",
+    "D": "decorrono dalla conoscenza del fatto, non dalla contestazione"
+   },
+   "corretta": "A",
+   "spiegazione": "La sentenza, pur definendoli «in linea di principio termini perentori massimi» a garanzia del militare, afferma che non precludono di modulare la durata del procedimento secondo la semplicità o complessità dei fatti; e ha ritenuto legittimo il superamento dei 90 giorni dovuto alla sospensione per malattia dell'incolpato. Il termine decorre dalla contestazione (art. 1046, co. 1, lett. h), n. 6, TUROM) e vale per tutte le sanzioni di corpo.",
+   "riferimenti": [
+    "TAR Puglia, Lecce, sez. III, 14 luglio 2023, n. 908",
+    "TUROM art. 1046, co. 1, lett. h), n. 6"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-050",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Il procedimento per la consegna di rigore si protrae oltre novanta giorni perché l'incolpato è assente per malattia e il procedimento è stato sospeso. La sanzione:",
+   "opzioni": {
+    "A": "è illegittima, perché il termine di novanta giorni è perentorio",
+    "B": "è illegittima, perché la malattia non sospende il procedimento di corpo",
+    "C": "è legittima, perché il superamento è giustificato dall'esigenza del contraddittorio",
+    "D": "è legittima solo se il militare vi ha acconsentito per iscritto"
+   },
+   "corretta": "C",
+   "spiegazione": "Nel caso deciso da TAR Puglia, Lecce, sez. III, n. 908/2023, la consegna di rigore inflitta dopo una sospensione di 175 giorni per malattia è stata ritenuta legittima: il superamento serviva a consentire la presenza e il contraddittorio dell'incolpato (art. 1370, co. 5, COM). I 90 giorni non producono decadenza e la loro modulazione non richiede l'assenso del militare.",
+   "riferimenti": [
+    "TAR Puglia, Lecce, sez. III, 14 luglio 2023, n. 908",
+    "COM art. 1370, co. 5"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-051",
+   "argomento": "procedimento-generalita",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "I termini del procedimento disciplinare di corpo si qualificano ordinatori perché:",
+   "opzioni": {
+    "A": "sono fissati da una fonte regolamentare e non da una norma di legge",
+    "B": "il loro superamento non comporta la decadenza dal potere disciplinare",
+    "C": "lo stabilisce espressamente l'art. 1046 del TUROM che li prevede",
+    "D": "la Guida tecnica della DGPM li qualifica espressamente come tali"
+   },
+   "corretta": "B",
+   "spiegazione": "La qualificazione deriva dalla mancanza di una sanzione per il superamento: nel COM la decadenza è prevista per il procedimento di stato (art. 1392), non per quello di corpo. L'art. 1046 TUROM fissa il termine senza qualificarlo; la Guida tecnica, anzi, richiama l'art. 1046 tra i «termini perentori»: la natura ordinatoria è affermata dalla dottrina e dalla giurisprudenza prevalente.",
+   "riferimenti": [
+    "TUROM art. 1046, co. 1, lett. h), n. 6",
+    "COM art. 1392"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Guida tecnica p. 10"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-052",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VIII.2.a",
+   "tipo": "confronto",
+   "difficolta": 2,
+   "domanda": "Quale dei seguenti termini NON è perentorio?",
+   "opzioni": {
+    "A": "i 90 giorni dall'ultimo atto senza attività nel procedimento di stato",
+    "B": "i 270 giorni per concludere il procedimento di stato dopo il giudizio penale",
+    "C": "i 60 giorni per riprendere il procedimento dopo l'annullamento",
+    "D": "i 90 giorni per concludere il procedimento di corpo"
+   },
+   "corretta": "D",
+   "spiegazione": "Sono perentori i termini del procedimento di stato: 270 giorni per concludere (art. 1392, co. 3, COM), estinzione dopo 90 giorni dall'ultimo atto senza attività (co. 4); ed è perentorio il termine di 60 giorni per riprendere il procedimento annullato (art. 1373, co. 1, COM), anche di corpo. Il termine di 90 giorni del procedimento di corpo (art. 1046 TUROM) è ordinatorio.",
+   "riferimenti": [
+    "COM art. 1392, co. 3-4",
+    "COM art. 1373, co. 1",
+    "TUROM art. 1046, co. 1, lett. h), n. 6"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-053",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 1,
+   "domanda": "Il limite che, secondo l'impostazione esposta a lezione, impedisce di giudicare con le sanzioni di corpo un fatto a distanza di molti anni è:",
+   "opzioni": {
+    "A": "la prescrizione quinquennale dell'illecito",
+    "B": "la decadenza prevista dall'art. 1392 COM",
+    "C": "il diritto all'oblio",
+    "D": "l'estinzione per inattività di novanta giorni"
+   },
+   "corretta": "C",
+   "spiegazione": "Il procedimento di corpo non si estingue per il superamento dei suoi termini, ordinatori; il limite è il diritto all'oblio: punire con un richiamo o un rimprovero un fatto di molti anni prima non ha più senso. La decadenza e l'estinzione per inattività (art. 1392, co. 3-4, COM) riguardano il procedimento di stato; una prescrizione dell'illecito disciplinare di corpo non è prevista.",
+   "riferimenti": [
+    "COM art. 1392, co. 3-4"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "lezione 11 (18.11.2026)"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-054",
+   "argomento": "procedimento-generalita",
+   "sinossi": "VIII.2.a",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "Annullata in giudizio la sanzione di corpo, il nuovo procedimento riprende:",
+   "opzioni": {
+    "A": "dal primo degli atti annullati, entro sessanta giorni perentori dalla piena conoscenza dell'annullamento",
+    "B": "dalla contestazione, entro novanta giorni dalla notifica della sentenza di annullamento",
+    "C": "dal primo degli atti annullati, senza termine, perché il potere di corpo non decade",
+    "D": "dalla decisione annullata, entro trenta giorni dal passaggio in giudicato della sentenza"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1373, co. 1, COM: il nuovo procedimento riprende, a partire dal primo degli atti annullati, nel termine perentorio di sessanta giorni dalla piena conoscenza dell'annullamento (o dall'adozione dell'atto di autotutela). Il limite degli originari termini perentori già decorsi vale solo per le sanzioni di stato: per il corpo la rinnovazione è possibile anche a 90 giorni scaduti, ma entro i sessanta giorni.",
+   "riferimenti": [
+    "COM art. 1373, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Guida tecnica pp. 15-16"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E001",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "La richiesta di chiarimenti apre il procedimento disciplinare di corpo",
+    "B": "La contestazione degli addebiti deve sempre essere redatta per iscritto",
+    "C": "La contestazione deve indicare a pena di nullità gli articoli violati",
+    "D": "La mera e generica richiesta di chiarimenti non vale come contestazione"
+   },
+   "corretta": "D",
+   "spiegazione": "Una richiesta di chiarimenti generica, che non lascia intuire l'avvio di un procedimento sanzionatorio, non è contestazione. La richiesta di chiarimenti appartiene agli accertamenti preliminari; il procedimento si apre con la contestazione, che può essere anche orale (art. 1398, co. 2, COM) e che non richiede gli articoli (basta il fatto: Cons. Stato, sez. IV, n. 3166/2010).",
+   "riferimenti": [
+    "COM art. 1370, co. 1",
+    "COM art. 1398, co. 2",
+    "Cons. Stato, sez. IV, 19 maggio 2010, n. 3166"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Sinossi p. 255"
+   ],
+   "trappole": [
+    "affermazioni",
+    "assoluti"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E002",
+   "argomento": "notizia-accertamenti",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "La richiesta di chiarimenti apre il procedimento di corpo",
+    "B": "La richiesta di chiarimenti va rivolta solo al manchevole",
+    "C": "La richiesta di chiarimenti precede il procedimento",
+    "D": "La richiesta di chiarimenti sostituisce la contestazione"
+   },
+   "corretta": "C",
+   "spiegazione": "La richiesta di chiarimenti appartiene agli accertamenti preliminari e precede il procedimento, che comincia con la contestazione (art. 1398, co. 2, lett. a), COM). Non apre il procedimento e non sostituisce la contestazione, necessaria per ogni sanzione, richiamo compreso (art. 1370, co. 1, COM); può essere orale e può essere rivolta anche al superiore gerarchico del militare, non solo al manchevole.",
+   "riferimenti": [
+    "COM art. 1398, co. 2",
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "istituto-vicino",
+    "assoluti"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E003",
+   "argomento": "doveri-condotta",
+   "sinossi": "II.10.f",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "Il militare ha il diritto di mentire nelle memorie difensive",
+    "B": "Il militare può non presentare memorie difensive",
+    "C": "Il nemo tenetur se detegere esclude la responsabilità penale",
+    "D": "Il militare mendace può subire un nuovo procedimento disciplinare"
+   },
+   "corretta": "A",
+   "spiegazione": "Per il militare non esiste il diritto di mentire (Cons. Stato, sez. IV, n. 4999/2015): l'affermazione è errata. Sono corrette le altre: presentare memorie è un diritto, non un obbligo; il nemo tenetur esclude la responsabilità penale ma non quella disciplinare; il mendacio può essere contestato con un nuovo procedimento.",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 3 novembre 2015, n. 4999"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "A. Dell'Olio, Rassegna dell'Arma dei Carabinieri, 2025, n. 4, p. 117"
+   ],
+   "trappole": [
+    "negativa",
+    "affermazioni",
+    "posizione-docente"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E004",
+   "argomento": "doveri-condotta",
+   "sinossi": "II.10.f",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "domanda": "Quale pronuncia ha affermato che non esiste per il militare il diritto di mentire?",
+   "opzioni": {
+    "A": "CdS 4999/2022",
+    "B": "CdS 3166/2010",
+    "C": "CdS 4349/2019",
+    "D": "CdS 4999/2015"
+   },
+   "corretta": "D",
+   "spiegazione": "È Cons. Stato, sez. IV, 3 novembre 2015, n. 4999 (il nemo tenetur se detegere esclude la responsabilità penale, non quella disciplinare). Le altre sono vere ma di altro tema: Cons. Stato, sez. II, n. 4999/2022 (stesso numero, altro anno) riguarda la via gerarchica; la 3166/2010 e la 4349/2019 la richiesta di chiarimenti che vale come contestazione.",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 3 novembre 2015, n. 4999"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "estremi",
+    "variante-minima"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E005",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "domanda": "Quale pronuncia ha ritenuto valida come contestazione una richiesta di chiarimenti puntuale, «al di là dei termini utilizzati»?",
+   "opzioni": {
+    "A": "CdS 4999/2015",
+    "B": "CdS 3166/2010",
+    "C": "TAR Liguria 549/2010",
+    "D": "TAR Lecce 908/2023"
+   },
+   "corretta": "B",
+   "spiegazione": "Cons. Stato, sez. IV, 19 maggio 2010, n. 3166: dalla richiesta di chiarimenti, al di là dei termini utilizzati, emergeva con precisione il fatto materiale addebitato, sul quale il militare aveva potuto controdedurre. La 4999/2015 riguarda il diritto di mentire; la TAR Liguria 549/2010 la mendacità menzionata nel provvedimento; la TAR Lecce 908/2023 i termini del procedimento di corpo.",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 19 maggio 2010, n. 3166"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "estremi"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E006",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "domanda": "I termini di 90 e 60 giorni non precludono di modulare la durata del procedimento di corpo:",
+   "opzioni": {
+    "A": "TAR Lecce 908/2023",
+    "B": "CdS 4999/2015",
+    "C": "CdS parere 854/2024",
+    "D": "TAR Liguria 549/2010"
+   },
+   "corretta": "A",
+   "spiegazione": "TAR Puglia, Lecce, sez. III, 14 luglio 2023, n. 908, letta in aula: i termini di 90 e 60 giorni, pur «perentori massimi» in linea di principio, non precludono all'amministrazione di modulare la durata del procedimento. Il parere del Consiglio di Stato n. 854/2024 riguarda i 30 giorni degli accertamenti preliminari; le altre due pronunce il dovere di verità.",
+   "riferimenti": [
+    "TAR Puglia, Lecce, sez. III, 14 luglio 2023, n. 908"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "estremi"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E007",
+   "argomento": "doveri-condotta",
+   "sinossi": "II.10.f",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "Al militare che mente al superiore si contestano i doveri relativi a:",
+   "opzioni": {
+    "A": "obbedienza e rispetto della via gerarchica",
+    "B": "riserbo e tutela del segreto militare",
+    "C": "senso di responsabilità e contegno del militare",
+    "D": "doveri attinenti al grado e alla dipendenza"
+   },
+   "corretta": "C",
+   "spiegazione": "La menzogna è mancanza di lealtà: si contestano gli artt. 717 (senso di responsabilità) e 732 (contegno del militare: condotta esemplare) TUROM, in raccordo con l'art. 2-ter del Codice di comportamento (lealtà, buona fede, correttezza). Obbedienza, riserbo e doveri del grado riguardano altre mancanze.",
+   "riferimenti": [
+    "TUROM art. 717",
+    "TUROM art. 732"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "posizione-docente"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E008",
+   "argomento": "doveri-generalita",
+   "sinossi": "II.10.f",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "Il dovere di adempiere le funzioni pubbliche «con disciplina ed onore» è:",
+   "opzioni": {
+    "A": "nell'art. 52 Cost. e nel giuramento",
+    "B": "nell'art. 54 Cost. e nel giuramento",
+    "C": "nell'art. 54 Cost. e nell'art. 1346 COM",
+    "D": "nell'art. 98 Cost. e nell'art. 1346 COM"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 54, co. 2, Cost. e formula del giuramento (art. 575 TUROM: «adempiere con disciplina e onore tutti i doveri del mio stato»). L'art. 52 Cost. riguarda la difesa della Patria e l'ordinamento delle Forze armate; l'art. 1346 COM definisce la disciplina militare; l'art. 98 Cost. i pubblici impiegati al servizio della Nazione.",
+   "riferimenti": [
+    "Cost. art. 54, co. 2",
+    "TUROM art. 575"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "rinvio"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E009",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "caso_pratico",
+   "difficolta": 4,
+   "domanda": "Consegna inflitta anche perché «mendace in sede di contestazione», addebito mai contestato. Il comandante doveva:",
+   "opzioni": {
+    "A": "aggravare la sanzione per la recidiva nella mendacità",
+    "B": "integrare la motivazione in sede di ricorso gerarchico",
+    "C": "trasmettere gli atti al Comandante di Corpo competente",
+    "D": "aprire un nuovo procedimento per il mendacio"
+   },
+   "corretta": "D",
+   "spiegazione": "Per il principio di corrispondenza si punisce solo il fatto contestato: il mendacio nelle giustificazioni va contestato con un nuovo procedimento. La recidiva non c'entra; la motivazione non si integra dopo il provvedimento; la competenza resta del Comandante di Reparto ai fini disciplinari. Il TAR Liguria (n. 549/2010) ha però ritenuto irrilevante la menzione che non abbia influito sul giudizio: la soluzione esposta è la più corretta.",
+   "riferimenti": [
+    "COM art. 1370, co. 1",
+    "TAR Liguria, sez. I, 15 febbraio 2010, n. 549"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "posizione-docente",
+    "istituto-vicino"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E010",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "La concessione di nuovi termini a difesa, su istanza del manchevole, è:",
+   "opzioni": {
+    "A": "la proroga del procedimento",
+    "B": "il differimento del procedimento",
+    "C": "la remissione in termini",
+    "D": "la sospensione del procedimento"
+   },
+   "corretta": "C",
+   "spiegazione": "Si chiama remissione (o rimessione) in termini: il superiore non è obbligato a concederla. Il differimento è previsto per il legittimo impedimento dell'inquisito (art. 1370, co. 5, COM); la sospensione per ragioni di salute o per il giudizio penale; la proroga riguarda il termine del procedimento, non quello a difesa.",
+   "riferimenti": [
+    "TUROM art. 1029, co. 2",
+    "COM art. 1370, co. 5"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "lezione 13 (21.11.2026)"
+   ],
+   "trappole": [
+    "nome-esatto"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E011",
+   "argomento": "richiamo",
+   "sinossi": "V.2.b",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Il richiamo può essere comunicato per iscritto",
+    "B": "Il richiamo è trascritto nella documentazione personale",
+    "C": "Il richiamo è inflitto solo dalla linea gerarchica",
+    "D": "Il richiamo non è impugnabile con ricorso gerarchico"
+   },
+   "corretta": "A",
+   "spiegazione": "Il richiamo può essere comunicato anche per iscritto: è vietata solo la trascrizione nella documentazione personale (art. 1359, co. 3, COM). Può essere inflitto da qualsiasi superiore (co. 2) ed è impugnabile, come ogni sanzione di corpo, con ricorso gerarchico (art. 1363 COM).",
+   "riferimenti": [
+    "COM art. 1359, co. 2-3",
+    "COM art. 1363"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "affermazioni",
+    "assoluti"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E012",
+   "argomento": "richiamo",
+   "sinossi": "V.2.b",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "Il richiamo non dà luogo:",
+   "opzioni": {
+    "A": "a comunicazione verbale o scritta all'interessato",
+    "B": "a ricorso gerarchico all'autorità sovraordinata",
+    "C": "a valutazione ai fini della recidiva nel biennio",
+    "D": "in nessun caso a trascrizione nella documentazione personale"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1359, co. 3, COM: il richiamo non dà luogo a trascrizione nella documentazione personale. È comunicato all'interessato (verbalmente o per iscritto), è impugnabile con ricorso gerarchico e se ne tiene conto, nel biennio successivo, ai fini della recidiva nelle mancanze punibili con il rimprovero (co. 4).",
+   "riferimenti": [
+    "COM art. 1359, co. 3-4"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "variante-minima"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E013",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2",
+   "tipo": "competenza",
+   "difficolta": 4,
+   "domanda": "Il ricorso contro il richiamo si rivolge:",
+   "opzioni": {
+    "A": "alla stessa autorità che lo ha inflitto, per il riesame",
+    "B": "sempre all'organo superiore a quello che lo ha inflitto",
+    "C": "al Comandante di Corpo del manchevole, in ogni caso",
+    "D": "al superiore diretto del manchevole, per via gerarchica"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1363, co. 1, COM: ricorso gerarchico all'organo gerarchicamente superiore a quello che ha emesso il provvedimento, che può non appartenere alla linea gerarchica del militare. All'autorità che ha punito si rivolge l'istanza di riesame (co. 3), che è un rimedio diverso.",
+   "riferimenti": [
+    "COM art. 1363, co. 1 e 3"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "istituto-vicino",
+    "variante-minima"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E014",
+   "argomento": "richiamo",
+   "sinossi": "V.2.b",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "La riservata personale può sanzionare fatti di lieve rilievo disciplinare",
+    "B": "La riservata personale è espressione dell'azione di comando",
+    "C": "La riservata personale non è una sanzione disciplinare",
+    "D": "Le sanzioni disciplinari di corpo previste dal COM sono quattro"
+   },
+   "corretta": "A",
+   "spiegazione": "La riservata personale è un'esortazione scritta, espressione dell'azione di comando (art. 725, co. 2, lett. b), TUROM), non una sanzione: non può essere usata per fatti disciplinarmente rilevanti, nemmeno lievi, che vanno trattati con le quattro sanzioni di corpo (richiamo, rimprovero, consegna, consegna di rigore) e le loro procedure (circ. n. 458/211-5-2005 del 28.12.2015).",
+   "riferimenti": [
+    "TUROM art. 725, co. 2, lett. b)",
+    "COM art. 1358"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "negativa",
+    "affermazioni"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E015",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "Nel procedimento per il rimprovero e la consegna deve essere necessariamente scritto:",
+   "opzioni": {
+    "A": "ogni atto, dalla contestazione alla comunicazione",
+    "B": "solo la contestazione degli addebiti",
+    "C": "solo il provvedimento sanzionatorio motivato",
+    "D": "anche il verbale delle giustificazioni orali"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 1398, co. 2 e 5, COM: il procedimento si svolge anche oralmente; al trasgressore è comunicato per iscritto solo il provvedimento sanzionatorio motivato (salvo il richiamo). Contestazione e giustificazioni possono essere orali: la loro verbalizzazione è opportuna, non necessaria.",
+   "riferimenti": [
+    "COM art. 1398, co. 2 e 5"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "distinzione",
+    "assoluti"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E016",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "La contestazione orale è ammessa soltanto per il richiamo",
+    "B": "La contestazione degli addebiti può essere anche orale",
+    "C": "La contestazione degli addebiti è un atto non recettizio",
+    "D": "La contestazione deve indicare la sanzione che si propone"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1398, co. 2, COM: il procedimento si svolge «anche oralmente», a partire dalla contestazione, per tutte le sanzioni del procedimento ordinario, non solo per il richiamo. La contestazione è un atto recettizio: produce effetti, e fa decorrere i termini, quando giunge al destinatario. Non propone alcuna sanzione: indica il fatto e la mancanza ipotizzata, mentre la sanzione si decide dopo le giustificazioni.",
+   "riferimenti": [
+    "COM art. 1398, co. 2"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "premessa-vera",
+    "istituto-vicino"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E017",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Nella contestazione, gli articoli violati:",
+   "opzioni": {
+    "A": "sono obbligatori a pena di nullità",
+    "B": "non vanno mai indicati",
+    "C": "sono obbligatori per la sola consegna",
+    "D": "non sono mai obbligatori"
+   },
+   "corretta": "D",
+   "spiegazione": "Basta il fatto: è legittima la contestazione che fa riferimento all'obiettività dei fatti punibili senza qualificazione giuridica (Cons. Stato, sez. IV, n. 3166/2010). Gli articoli sono comunque opportuni, perché agevolano la difesa in diritto; devono invece comparire nella motivazione del provvedimento (art. 1398, co. 6, COM).",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 19 maggio 2010, n. 3166",
+    "COM art. 1398, co. 6"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "assoluti",
+    "variante-minima"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E018",
+   "argomento": "procedimento-generalita",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Il principio di corrispondenza tra contestazione e sanzione riguarda:",
+   "opzioni": {
+    "A": "solo la qualificazione giuridica, non il fatto",
+    "B": "il fatto e la sua qualificazione giuridica",
+    "C": "solo il fatto, non la sua qualificazione giuridica",
+    "D": "il fatto e la sanzione proposta nella contestazione"
+   },
+   "corretta": "C",
+   "spiegazione": "Il principio vieta di punire per fatti non contestati, ma riguarda solo il quadro fattuale: l'autorità non è vincolata alla qualificazione giuridica indicata all'avvio. La contestazione non propone alcuna sanzione: la sanzione si decide dopo la valutazione delle giustificazioni.",
+   "riferimenti": [
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Guida tecnica p. 10"
+   ],
+   "trappole": [
+    "variante-minima",
+    "distinzione"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E019",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VIII.2.a",
+   "tipo": "termini",
+   "difficolta": 4,
+   "domanda": "Il procedimento di stato a seguito di giudizio penale si conclude entro 270 giorni:",
+   "opzioni": {
+    "A": "dalla conoscenza integrale della sentenza",
+    "B": "dalla contestazione degli addebiti",
+    "C": "dal passaggio in giudicato della sentenza",
+    "D": "dalla notifica della sentenza al militare"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1392, co. 3, COM: 270 giorni dalla data in cui l'amministrazione ha avuto conoscenza integrale della sentenza o del decreto penale irrevocabili (o dell'archiviazione). Non dalla contestazione, come una lettura affrettata del passo della Guida tecnica («decorrenti dalla contestazione iniziale») potrebbe far credere; non dal giudicato in sé né dalla notifica al militare.",
+   "riferimenti": [
+    "COM art. 1392, co. 3"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Guida tecnica p. 10"
+   ],
+   "trappole": [
+    "variante-minima",
+    "posizione-docente"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E020",
+   "argomento": "procedimento-generalita",
+   "sinossi": "VIII.2.a",
+   "tipo": "termini",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "I 270 giorni del procedimento di stato sono ordinatori",
+    "B": "I 60 giorni per le memorie sono perentori",
+    "C": "I 90 giorni dall'ultimo atto di stato sono ordinatori",
+    "D": "I 90 giorni del procedimento di corpo sono ordinatori"
+   },
+   "corretta": "D",
+   "spiegazione": "Il termine del procedimento di corpo (art. 1046, co. 1, lett. h), n. 6, TUROM) è ordinatorio: il superamento non fa decadere il potere. Sono perentori i termini del procedimento di stato (art. 1392, co. 3 e 4, COM). I 60 giorni per le memorie sono sollecitatori: il militare non decade dal diritto di presentarle finché il procedimento non è concluso.",
+   "riferimenti": [
+    "TUROM art. 1046, co. 1, lett. h), n. 6",
+    "COM art. 1392, co. 3-4",
+    "TUROM art. 1029, co. 2"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "affermazioni",
+    "qualifica"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E021",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "Superati i 90 giorni, il potere disciplinare di corpo non decade",
+    "B": "Superati i 90 giorni, il procedimento di corpo si estingue",
+    "C": "I 270 giorni del procedimento di stato sono perentori",
+    "D": "Il procedimento di stato si estingue dopo 90 giorni di inattività"
+   },
+   "corretta": "B",
+   "spiegazione": "È errato dire che, superati i 90 giorni, il procedimento di corpo si estingua: il termine è ordinatorio e il potere non decade, anche se l'autorità deve darne ragione (TAR Puglia, Lecce, sez. III, n. 908/2023: superamento giustificato dalla sospensione per malattia). Sono invece corrette le altre: i 270 giorni del procedimento di stato sono perentori (art. 1392, co. 3, COM) e il procedimento di stato si estingue dopo 90 giorni senza attività (co. 4).",
+   "riferimenti": [
+    "TUROM art. 1046, co. 1, lett. h), n. 6",
+    "TAR Puglia, Lecce, sez. III, 14 luglio 2023, n. 908"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "negativa",
+    "affermazioni",
+    "variante-minima"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E022",
+   "argomento": "potesta-sanzionatoria",
+   "sinossi": "VIII.2.a",
+   "tipo": "procedura",
+   "difficolta": 4,
+   "domanda": "Il Comandante di Reparto ai fini disciplinari, prima di decidere, sente la sezione disciplina. L'indicazione ricevuta:",
+   "opzioni": {
+    "A": "orienta, ma la scelta della sanzione resta del comandante",
+    "B": "vincola, e la scelta della sanzione spetta alla sezione",
+    "C": "orienta, ma la scelta della sanzione spetta al Comandante di Corpo",
+    "D": "vincola, salvo che si tratti della consegna di rigore"
+   },
+   "corretta": "A",
+   "spiegazione": "La consultazione serve a conoscere quali sanzioni si danno nel corpo per quel fatto (la disciplina è di corpo): l'interlocutore indica un ambito, ad esempio dal richiamo a un giorno di consegna, e la decisione resta personale del comandante, dopo l'esame delle memorie. L'indicazione non vincola e non trasferisce la decisione né alla sezione né al Comandante di Corpo: per la consegna di rigore interviene semmai la commissione di disciplina, con un parere.",
+   "riferimenti": [
+    "COM art. 1355",
+    "COM art. 1398, co. 2, lett. c)-d)"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "posizione-docente",
+    "variante-minima"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E023",
+   "argomento": "doveri-condotta",
+   "sinossi": "II.10.f",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "La facoltà di non rispondere della persona sottoposta alle indagini è prevista:",
+   "opzioni": {
+    "A": "dal COM",
+    "B": "dal TUROM",
+    "C": "solo dal c.p.p.",
+    "D": "dal Codice di comportamento della Difesa"
+   },
+   "corretta": "C",
+   "spiegazione": "La facoltà di non rispondere è dell'indagato nel processo penale (art. 64, co. 3, lett. b), c.p.p.). Né il COM né il TUROM la riconoscono al militare nel procedimento disciplinare, dove non esiste un diritto di mentire (Cons. Stato, sez. IV, n. 4999/2015), fermo il diritto di non presentare memorie. Il Codice di comportamento richiama anzi lealtà e correttezza.",
+   "riferimenti": [
+    "c.p.p. art. 64, co. 3, lett. b)",
+    "Cons. Stato, sez. IV, 3 novembre 2015, n. 4999"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "rinvio",
+    "distinzione"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E024",
+   "argomento": "doveri-condotta",
+   "sinossi": "II.10.f",
+   "tipo": "caso_pratico",
+   "difficolta": 4,
+   "domanda": "Al militare indagato per l'uso delle armi, cui si chiede subito una relazione di servizio, secondo la tesi proposta a lezione:",
+   "opzioni": {
+    "A": "prevale l'obbligo di relazione, perché non può mentire",
+    "B": "prevale il diritto al silenzio sull'esigenza gerarchica",
+    "C": "la relazione è dovuta, ma il PM non può acquisirla",
+    "D": "la relazione è dovuta solo con il difensore presente"
+   },
+   "corretta": "B",
+   "spiegazione": "La tesi proposta: l'indagato ha facoltà di non rispondere (art. 64 c.p.p.); ciò che scrive nella relazione è acquisito dal magistrato; l'ordine di redigerla subito potrebbe essere illegittimo e il diritto al silenzio prevale. Il dovere di non mentire non è un obbligo di parlare: è questa la trappola. Nella prassi la relazione è redatta quasi sempre.",
+   "riferimenti": [
+    "c.p.p. art. 64, co. 3, lett. b)"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "premessa-vera",
+    "posizione-docente"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E025",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "domanda": "La mendacità menzionata nel provvedimento, ma mai contestata, è stata ritenuta irrilevante perché non aveva influito sul giudizio da:",
+   "opzioni": {
+    "A": "CdS 4999/2015",
+    "B": "CdS 3166/2010",
+    "C": "TAR Lecce 908/2023",
+    "D": "TAR Liguria 549/2010"
+   },
+   "corretta": "D",
+   "spiegazione": "TAR Liguria, sez. I, 15 febbraio 2010, n. 549: la condotta mendace, successiva alla contestazione e desunta dalle giustificazioni, non aveva influito sul giudizio; censura respinta. È il caso commentato in aula, dove si sostiene la tesi opposta (nuovo procedimento per il mendacio). Le altre pronunce sono vere ma di altro tema.",
+   "riferimenti": [
+    "TAR Liguria, sez. I, 15 febbraio 2010, n. 549"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)"
+   ],
+   "trappole": [
+    "estremi",
+    "posizione-docente"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L14-E026",
+   "argomento": "richiamo",
+   "sinossi": "V.2.b",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "L'azione esortativa del superiore (riservata personale) trova fondamento:",
+   "opzioni": {
+    "A": "nell'art. 1359 COM",
+    "B": "nell'art. 1358 COM",
+    "C": "nell'art. 725 TUROM",
+    "D": "nell'art. 732 TUROM"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 725, co. 2, lett. b), TUROM (doveri propri dei superiori): riprendere il militare in disparte, con forma breve ed energica. È azione di comando, non sanzione. L'art. 1359 COM disciplina la sanzione del richiamo, l'art. 1358 COM le sanzioni di corpo, l'art. 732 TUROM il contegno del militare.",
+   "riferimenti": [
+    "TUROM art. 725, co. 2, lett. b)"
+   ],
+   "fonti": [
+    "lezione 14 (27.11.2026)",
+    "Sinossi p. 175"
+   ],
+   "trappole": [
+    "istituto-vicino",
+    "rinvio"
+   ],
+   "lezione": 14,
+   "data_lezione": "2026-11-27"
   }
  ]
 }
