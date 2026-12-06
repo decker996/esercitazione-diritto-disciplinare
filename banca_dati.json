@@ -1,7 +1,7 @@
 {
  "materia": "Diritto Disciplinare",
  "aggiornata": "2026-12-06",
- "totale": 2005,
+ "totale": 2123,
  "argomenti": [
   {
    "slug": "diritto-disciplinare",
@@ -265,6 +265,18 @@
    "slug": "ricorsi",
    "titolo": "I ricorsi",
    "descrizione": "ricorso gerarchico, ricorso straordinario al Presidente della Repubblica, ricorso al TAR (IX.2)",
+   "parte": "IX – I procedimenti di secondo grado"
+  },
+  {
+   "slug": "riesame",
+   "titolo": "L'istanza di riesame",
+   "descrizione": "istanza di riesame (art. 1365 COM) (IX.3)",
+   "parte": "IX – I procedimenti di secondo grado"
+  },
+  {
+   "slug": "sospensione-condono",
+   "titolo": "Sospensione e condono",
+   "descrizione": "sospensione e condono delle sanzioni di corpo (art. 1368 COM) (IX.4)",
    "parte": "IX – I procedimenti di secondo grado"
   },
   {
@@ -54307,6 +54319,3150 @@
    ],
    "lezione": 15,
    "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L16-001",
+   "argomento": "riesame",
+   "sinossi": "IX.3.a",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Tra i rimedi contro le sanzioni disciplinari di corpo, ha natura esclusivamente rinnovatoria:",
+   "opzioni": {
+    "A": "il ricorso gerarchico, perché consente la riforma dell'atto",
+    "B": "l'istanza di riesame, perché la stessa autorità riesamina la propria decisione",
+    "C": "il ricorso straordinario, perché è deciso in unico grado",
+    "D": "il ricorso al TAR, perché l'annullamento impone di rinnovare il procedimento"
+   },
+   "corretta": "B",
+   "spiegazione": "L'istanza di riesame è il rimedio rinnovatorio: l'autorità che ha punito riesamina, alla luce di nuove prove, ciò che ha già deciso. I ricorsi sono rimedi eliminatori, che tendono a eliminare l'atto viziato; il ricorso gerarchico, potendo riformare l'atto per motivi di merito, è anche rinnovatorio, ma non esclusivamente. Che dopo l'annullamento giurisdizionale il procedimento si possa rinnovare (art. 1373 COM) non rende rinnovatorio il ricorso al TAR.",
+   "riferimenti": [
+    "COM art. 1365",
+    "COM art. 1363, co. 3",
+    "D.P.R. 1199/1971 art. 5"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 320"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-002",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Dal 20 febbraio 2026 il ricorso straordinario contro una sanzione disciplinare:",
+   "opzioni": {
+    "A": "è deciso con decreto del Ministro della difesa, sentito il Consiglio di Stato",
+    "B": "è deciso con decreto del Presidente della Repubblica, su proposta del Ministro della difesa",
+    "C": "è deciso dal Consiglio di Stato in sede giurisdizionale, con sentenza appellabile",
+    "D": "è deciso con decreto del Presidente del Consiglio di Stato, conforme al parere del Consiglio di Stato"
+   },
+   "corretta": "D",
+   "spiegazione": "Il D.L. 19 febbraio 2026, n. 19 (conv. L. 50/2026) ha mutato il «ricorso straordinario al Presidente della Repubblica» in «ricorso straordinario»: la decisione è adottata con decreto del Presidente del Consiglio di Stato, conforme al parere del Consiglio di Stato (art. 14 D.P.R. 1199/1971). Il decreto del Presidente della Repubblica su proposta del Ministro era la regola previgente; il ricorso straordinario resta un rimedio amministrativo, non una causa in sede giurisdizionale.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 14",
+    "D.L. 19 febbraio 2026, n. 19, art. 6"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. pp. 19-20"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-003",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "Il richiamo al «ricorso straordinario al Presidente della Repubblica» contenuto nell'art. 1363, co. 2, COM:",
+   "opzioni": {
+    "A": "si intende oggi riferito al ricorso straordinario disciplinato dal capo III del D.P.R. 1199/1971",
+    "B": "è stato abrogato, sicché contro le sanzioni di corpo il ricorso straordinario non è più ammesso",
+    "C": "vale solo per i ricorsi proposti prima del 2026 contro sanzioni di stato",
+    "D": "è stato sostituito dal ricorso al Consiglio di Stato in unico grado"
+   },
+   "corretta": "A",
+   "spiegazione": "Il D.L. 19/2026 ha cambiato la denominazione del rimedio e ha stabilito che ogni richiamo alla vecchia formula, presente in leggi e regolamenti, si intende riferito al ricorso straordinario del capo III del D.P.R. 1199/1971. La lettera dell'art. 1363, co. 2, COM non è stata riscritta, ma il ricorso straordinario resta ammesso contro le sanzioni di corpo, dopo il ricorso gerarchico.",
+   "riferimenti": [
+    "COM art. 1363, co. 2",
+    "D.L. 19 febbraio 2026, n. 19, art. 6"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 19"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-004",
+   "argomento": "autotutela",
+   "sinossi": "IX.7",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Annullata una sanzione di corpo in sede giurisdizionale per un vizio del procedimento, l'amministrazione:",
+   "opzioni": {
+    "A": "può rinnovare il procedimento dal primo atto annullato, entro sessanta giorni perentori",
+    "B": "può procedere solo con il procedimento di stato",
+    "C": "non può più procedere, perché il potere disciplinare si è consumato",
+    "D": "deve archiviare, salvo che la sentenza disponga diversamente entro novanta giorni"
+   },
+   "corretta": "A",
+   "spiegazione": "L'annullamento non equivale all'archiviazione: se la facoltà di rinnovare non è esclusa, il nuovo procedimento riprende dal primo degli atti annullati nel termine perentorio di sessanta giorni dalla piena conoscenza dell'annullamento (art. 1373 COM). La rinnovazione non viola il ne bis in idem e può portare anche a una sanzione identica. Il limite degli originari termini perentori vale solo per le sanzioni di stato.",
+   "riferimenti": [
+    "COM art. 1373"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. pp. 17-18",
+    "Sinossi p. 316"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-005",
+   "argomento": "esecuzione-sanzioni",
+   "sinossi": "V.5",
+   "tipo": "normativo",
+   "difficolta": 1,
+   "domanda": "Ultimata la punizione, il militare:",
+   "opzioni": {
+    "A": "è presentato al comandante di corpo, che ne cura la trascrizione",
+    "B": "si presenta al superiore che l'ha inflitta soltanto se lo chiede per iscritto",
+    "C": "è presentato al superiore che l'ha inflitta, se non ne è espressamente dispensato",
+    "D": "è presentato all'autorità competente a decidere l'eventuale ricorso gerarchico"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 1367, co. 1, COM: tutti i militari, ultimata la punizione, sono presentati al superiore che l'ha inflitta, se non ne sono espressamente dispensati. È un obbligo, non una facoltà del punito; la dispensa deve essere espressa, e per questo va scritta nel provvedimento. La presentazione ha il valore di un consuntivo etico.",
+   "riferimenti": [
+    "COM art. 1367, co. 1"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 195"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-006",
+   "argomento": "esecuzione-sanzioni",
+   "sinossi": "V.5",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "Il giorno e l'ora della presentazione del militare punito sono stabiliti:",
+   "opzioni": {
+    "A": "dal comandante di corpo, con l'ordine del giorno",
+    "B": "dal militare punito, d'intesa con il superiore",
+    "C": "dall'autorità che ha deciso il ricorso gerarchico",
+    "D": "dalla stessa autorità che ha inflitto la punizione"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1367, co. 2, COM: il giorno e l'ora di presentazione sono stabiliti dalla «predetta autorità», cioè dal superiore che ha inflitto la punizione. Poiché il militare di regola ignora l'obbligo, è il comandante che deve fissarli, nel provvedimento o con un invito.",
+   "riferimenti": [
+    "COM art. 1367, co. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-007",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.1",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Il procedimento disciplinare di corpo si estingue:",
+   "opzioni": {
+    "A": "se sono decorsi novanta giorni dall'ultimo atto senza alcuna attività",
+    "B": "con il decesso dell'incolpato",
+    "C": "con la cessazione dal servizio dell'incolpato",
+    "D": "con il condono disposto per la festa d'Arma"
+   },
+   "corretta": "B",
+   "spiegazione": "L'unica causa di estinzione è il decesso dell'incolpato (art. 1374 COM): il procedimento di corpo deve concludersi con la punizione o con l'archiviazione, perché la sua funzione è lo ius corrigendi. L'estinzione per novanta giorni di inattività è prevista dall'art. 1392, co. 4, COM, che disciplina i termini del procedimento di stato; il condono riguarda l'esecuzione di sanzioni già inflitte, non il procedimento.",
+   "riferimenti": [
+    "COM art. 1374",
+    "COM art. 1392, co. 4"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 18"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-008",
+   "argomento": "sospensione-condono",
+   "sinossi": "IX.4.b",
+   "tipo": "normativo",
+   "difficolta": 1,
+   "domanda": "La sospensione dell'esecuzione prevista dall'art. 1368 COM riguarda:",
+   "opzioni": {
+    "A": "la consegna e la consegna di rigore",
+    "B": "tutte le sanzioni di corpo e di stato",
+    "C": "il richiamo e il rimprovero",
+    "D": "la sola consegna di rigore"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1368, co. 1, COM: l'autorità che ha inflitto la consegna o la consegna di rigore può sospenderne l'esecuzione. Sono le sole sanzioni che hanno una durata; richiamo e rimprovero si esauriscono con l'inflizione, e le sanzioni di stato non sono né sospendibili né condonabili.",
+   "riferimenti": [
+    "COM art. 1368, co. 1"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 323"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-009",
+   "argomento": "sospensione-condono",
+   "sinossi": "IX.4.b",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "Può sospendere l'esecuzione della consegna già inflitta:",
+   "opzioni": {
+    "A": "il Ministro della difesa, in occasione di particolari ricorrenze",
+    "B": "soltanto il comandante di corpo",
+    "C": "il superiore cui andrebbe proposto il ricorso gerarchico",
+    "D": "l'autorità che l'ha inflitta"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1368, co. 1, COM: la sospensione spetta all'autorità che ha inflitto la sanzione. Il Ministro, in occasione di particolari ricorrenze, ha invece la facoltà di condonare collettivamente (co. 2); l'autorità del ricorso gerarchico può sospendere l'esecuzione solo per gravi motivi, nell'ambito del ricorso (art. 3 D.P.R. 1199/1971).",
+   "riferimenti": [
+    "COM art. 1368, co. 1-2",
+    "D.P.R. 1199/1971 art. 3"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-010",
+   "argomento": "sospensione-condono",
+   "sinossi": "IX.4.b",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "La sospensione dell'esecuzione della consegna di rigore può essere disposta:",
+   "opzioni": {
+    "A": "per motivi di servizio o per concrete e motivate esigenze di carattere privato del punito",
+    "B": "solo d'ufficio, per motivi di servizio indicati dal comandante di corpo",
+    "C": "solo a domanda del punito, per gravi motivi di famiglia documentati",
+    "D": "per motivi di servizio, previo parere della commissione di disciplina"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1368, co. 1, COM: la sospensione è ammessa sia per concrete e motivate esigenze di carattere privato del militare punito (a domanda, per via gerarchica), sia per motivi di servizio (d'ufficio). La commissione di disciplina interviene nel procedimento per la consegna di rigore, non nella sua esecuzione.",
+   "riferimenti": [
+    "COM art. 1368, co. 1"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 323"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-011",
+   "argomento": "sospensione-condono",
+   "sinossi": "IX.4.b",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "La sospensione dell'esecuzione della consegna è disposta:",
+   "opzioni": {
+    "A": "per il tempo strettamente necessario",
+    "B": "fino alla decisione dell'eventuale ricorso gerarchico",
+    "C": "per un massimo di sette giorni",
+    "D": "per non più di quarantotto ore"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1368, co. 1, COM: la sospensione è disposta «per il tempo strettamente necessario». Non vi è un limite fisso; le quarantotto ore sono la durata massima dei provvedimenti provvisori del comandante di corpo (art. 1401 COM), i sette giorni la durata massima della consegna.",
+   "riferimenti": [
+    "COM art. 1368, co. 1",
+    "COM art. 1401"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-012",
+   "argomento": "sospensione-condono",
+   "sinossi": "IX.4.b",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un carabiniere al quale sono stati inflitti tre giorni di consegna viene comandato di servizio, nel primo giorno, dalle 18 alle 24. Si tratta di:",
+   "opzioni": {
+    "A": "un annullamento implicito della consegna, divenuta incompatibile con l'impiego in servizio",
+    "B": "un condono implicito delle ore non scontate, che si considerano espiate in servizio",
+    "C": "una violazione della consegna, che dà luogo a una nuova sanzione",
+    "D": "una sospensione per motivi di servizio, anche tacita: la sanzione resta da scontare per intero"
+   },
+   "corretta": "D",
+   "spiegazione": "Il militare consegnato che lavora nella fascia in cui sarebbe stato in libera uscita fruisce di una sospensione per motivi di servizio, che può risultare anche solo dalla programmazione del servizio. La sospensione è un differimento: la sanzione va comunque scontata per intero. Il condono è collettivo e spetta a determinate autorità in determinate ricorrenze; nessun annullamento deriva dall'impiego in servizio.",
+   "riferimenti": [
+    "COM art. 1368, co. 1"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 323"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-013",
+   "argomento": "sospensione-condono",
+   "sinossi": "IX.4.a",
+   "tipo": "confronto",
+   "difficolta": 2,
+   "domanda": "Le sanzioni disciplinari di stato:",
+   "opzioni": {
+    "A": "possono essere sospese per motivi di servizio dall'autorità che le ha inflitte",
+    "B": "possono essere condonate collettivamente dal Ministro della difesa",
+    "C": "non sono né sospendibili né condonabili",
+    "D": "sono condonabili solo dal Comandante Generale per la festa d'Arma"
+   },
+   "corretta": "C",
+   "spiegazione": "Sospensione e condono (art. 1368 COM) riguardano esclusivamente la disciplina di corpo, e in essa la consegna e la consegna di rigore. Nulla è previsto per la sospensione disciplinare e per la perdita del grado per rimozione.",
+   "riferimenti": [
+    "COM art. 1368"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 323"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-014",
+   "argomento": "sospensione-condono",
+   "sinossi": "IX.4.c",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "In occasione della festa del corpo, il condono collettivo delle sanzioni in corso di esecuzione può essere disposto dal:",
+   "opzioni": {
+    "A": "Ministro della difesa",
+    "B": "comandante del corpo",
+    "C": "Comandante Generale",
+    "D": "Capo di Stato Maggiore della Difesa"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1368, co. 2, COM: il Ministro condona in occasione di particolari ricorrenze; il Capo di stato maggiore di Forza armata o il Comandante generale per la festa d'Arma; il comandante del corpo in occasione della festa del corpo stesso. Il Capo di Stato Maggiore della Difesa non è tra le autorità indicate.",
+   "riferimenti": [
+    "COM art. 1368, co. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi pp. 323-324"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-015",
+   "argomento": "sospensione-condono",
+   "sinossi": "IX.4.c",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "Il Comandante Generale dell'Arma può condonare collettivamente le sanzioni della consegna e della consegna di rigore:",
+   "opzioni": {
+    "A": "in occasione di particolari ricorrenze, con la stessa ampiezza del Ministro",
+    "B": "in occasione della festa d'Arma, con atto collettivo",
+    "C": "per la festa del corpo, come i comandanti di corpo",
+    "D": "in qualunque momento, su proposta dei comandanti di corpo"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1368, co. 2, COM: al Capo di stato maggiore di Forza armata o al Comandante generale è concessa la facoltà di condono «per la festa d'Arma». Le «particolari ricorrenze» sono l'occasione del condono del Ministro, la festa del corpo quella del comandante di corpo.",
+   "riferimenti": [
+    "COM art. 1368, co. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-016",
+   "argomento": "sospensione-condono",
+   "sinossi": "IX.4.c",
+   "tipo": "normativo",
+   "difficolta": 1,
+   "domanda": "Il condono delle sanzioni disciplinari di corpo:",
+   "opzioni": {
+    "A": "comporta la cessazione di ogni effetto della sanzione",
+    "B": "estingue l'esecuzione, ma non comporta la cancellazione della trascrizione",
+    "C": "elimina la trascrizione della sanzione dagli atti matricolari",
+    "D": "si applica anche al rimprovero già comunicato"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1368, co. 3, COM: il condono non comporta la cancellazione della trascrizione dagli atti matricolari o personali. Estingue l'esecuzione, in tutto o per la parte residua; la sanzione resta e produce i suoi effetti. Per eliminare le annotazioni occorre la cessazione degli effetti (art. 1369) o l'annullamento. Il rimprovero non ha esecuzione da condonare.",
+   "riferimenti": [
+    "COM art. 1368, co. 3",
+    "COM art. 1369"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 324"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-017",
+   "argomento": "sospensione-condono",
+   "sinossi": "IX.4.c",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Il condono delle sanzioni disciplinari di corpo:",
+   "opzioni": {
+    "A": "è individuale e presuppone il parere del comandante di corpo",
+    "B": "può essere chiesto dal singolo militare con istanza motivata per via gerarchica",
+    "C": "è collettivo ed è rimesso al libero apprezzamento dell'autorità che lo concede",
+    "D": "è disposto d'ufficio a favore dei militari che non abbiano precedenti"
+   },
+   "corretta": "C",
+   "spiegazione": "Il condono è previsto solo in forma collettiva (art. 1368, co. 2, COM: «condonare collettivamente») ed è un atto lasciato al libero apprezzamento dell'autorità titolare, senza che si possano avanzare proposte o richieste. Le istanze individuali con pareri della linea di comando caratterizzano la cessazione degli effetti, non il condono.",
+   "riferimenti": [
+    "COM art. 1368, co. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 324"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-018",
+   "argomento": "sospensione-condono",
+   "sinossi": "IX.4.c",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "Il condono previsto dall'art. 1368 COM riguarda le sanzioni della consegna e della consegna di rigore:",
+   "opzioni": {
+    "A": "già scontate negli ultimi due anni",
+    "B": "in corso di esecuzione",
+    "C": "inflitte nell'anno solare in corso",
+    "D": "inflitte ma non ancora notificate"
+   },
+   "corretta": "B",
+   "spiegazione": "Il co. 2 parla di sanzioni «in corso di esecuzione»: il condono opera sulla parte che deve ancora essere scontata. Per le sanzioni già scontate non vi è esecuzione da estinguere, e i loro effetti si eliminano solo con la cessazione degli effetti (art. 1369) dopo due anni di servizio.",
+   "riferimenti": [
+    "COM art. 1368, co. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-019",
+   "argomento": "sospensione-condono",
+   "sinossi": "IX.4.c",
+   "tipo": "caso_pratico",
+   "difficolta": 2,
+   "domanda": "A un militare sono stati inflitti tre giorni di consegna; il primo giorno il Comandante Generale condona collettivamente le sanzioni per la festa d'Arma. Ne consegue che il militare:",
+   "opzioni": {
+    "A": "non sconta i giorni residui, ma la sanzione resta trascritta e ne conserva gli effetti",
+    "B": "non sconta i giorni residui e la sanzione è eliminata dalla documentazione personale",
+    "C": "sconta comunque i tre giorni, perché il condono opera solo per le sanzioni future",
+    "D": "può chiedere subito la cessazione degli effetti, senza attendere due anni"
+   },
+   "corretta": "A",
+   "spiegazione": "Il condono estingue l'esecuzione residua ma non la trascrizione (art. 1368, co. 3, COM): la sanzione rimane a matricola con tutti i suoi effetti, ad esempio ai fini di interpellanze, trasferimenti e documentazione caratteristica. La cessazione degli effetti richiede comunque due anni di servizio dalla comunicazione della punizione (art. 1369).",
+   "riferimenti": [
+    "COM art. 1368, co. 2-3",
+    "COM art. 1369, co. 1"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-020",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.a",
+   "tipo": "nozione",
+   "difficolta": 1,
+   "domanda": "L'istituto comunemente chiamato «cancellazione» delle sanzioni di corpo è, tecnicamente:",
+   "opzioni": {
+    "A": "la cessazione degli effetti della sanzione",
+    "B": "l'annullamento d'ufficio della sanzione",
+    "C": "il condono della sanzione",
+    "D": "la riabilitazione prevista dal codice penale militare di pace"
+   },
+   "corretta": "A",
+   "spiegazione": "Il termine corretto è cessazione degli effetti delle sanzioni disciplinari di corpo (art. 1369 COM): «cancellazione» è improprio. Il condono estingue solo l'esecuzione; l'annullamento elimina l'atto illegittimo anche per il passato; la cessazione degli effetti è una forma di riabilitazione disciplinare, con effetto ex nunc.",
+   "riferimenti": [
+    "COM art. 1369"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 324"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-021",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.a",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "La cessazione degli effetti prevista dall'art. 1369 COM può essere chiesta per:",
+   "opzioni": {
+    "A": "richiamo, rimprovero e consegna",
+    "B": "la sola consegna di rigore",
+    "C": "tutte le sanzioni trascritte, di corpo e di stato",
+    "D": "rimprovero, consegna e consegna di rigore"
+   },
+   "corretta": "D",
+   "spiegazione": "L'istituto riguarda le sanzioni di corpo trascritte nella documentazione personale: rimprovero, consegna e consegna di rigore. Il richiamo non è trascritto (art. 1359, co. 3, COM); le sanzioni di stato non si eliminano: la rubrica dell'art. 1369 parla di «sanzioni disciplinari di corpo».",
+   "riferimenti": [
+    "COM art. 1369",
+    "COM art. 1359, co. 3"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 114"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-022",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.a",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Non si può chiedere la cessazione degli effetti del richiamo perché:",
+   "opzioni": {
+    "A": "il richiamo è escluso perché non comporta una durata",
+    "B": "il richiamo si cancella automaticamente dopo un anno",
+    "C": "il richiamo è inflitto anche oralmente e non è impugnabile",
+    "D": "il richiamo non è trascritto nella documentazione personale"
+   },
+   "corretta": "D",
+   "spiegazione": "La cessazione degli effetti rimuove le annotazioni nella documentazione personale; il richiamo non è trascritto (art. 1359, co. 3, COM), quindi non vi è nulla da eliminare. La trascrizione di un richiamo, che talora si riscontra, è un errore. Il richiamo è comunque impugnabile con il ricorso gerarchico.",
+   "riferimenti": [
+    "COM art. 1359, co. 3",
+    "COM art. 1369"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-023",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.a",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "L'istanza di cessazione degli effetti può essere presentata dopo almeno:",
+   "opzioni": {
+    "A": "due anni di servizio dalla comunicazione della punizione",
+    "B": "un anno di servizio dalla comunicazione della punizione",
+    "C": "due anni solari dall'inflizione della sanzione",
+    "D": "tre anni dalla notifica dell'ultima sanzione di corpo"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1369, co. 1, COM: dopo almeno due anni di servizio dalla data della comunicazione della punizione, se nel periodo il militare non ha riportato sanzioni diverse dal richiamo. Contano gli anni di servizio, non quelli solari, e la decorrenza è la comunicazione, non l'inflizione.",
+   "riferimenti": [
+    "COM art. 1369, co. 1"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 324"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-024",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.a",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un maresciallo, punito con la consegna, nei due anni successivi trascorre otto mesi in licenza di convalescenza e presenta l'istanza allo scadere del biennio solare. L'istanza:",
+   "opzioni": {
+    "A": "è prematura, perché i due anni devono essere di servizio effettivamente prestato",
+    "B": "è ammissibile, purché i pareri della linea gerarchica siano favorevoli",
+    "C": "è ammissibile solo se la convalescenza deriva da causa di servizio",
+    "D": "è ammissibile, perché la licenza di convalescenza è servizio a tutti gli effetti"
+   },
+   "corretta": "A",
+   "spiegazione": "I due anni devono essere di servizio effettivamente prestato: non si computano i periodi senza servizio (licenza di convalescenza, ricovero, aspettativa, forza assente), secondo la circolare applicativa della DGPM del 5.12.2022 (par. 4). Gran parte del contenzioso nasce dal computo a «due anni solari»: l'istanza prematura non è accoglibile, a prescindere dai pareri.",
+   "riferimenti": [
+    "COM art. 1369, co. 1",
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022, par. 4"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 114"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-025",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.a",
+   "tipo": "caso_pratico",
+   "difficolta": 2,
+   "domanda": "Nei due anni successivi alla comunicazione di un rimprovero, il militare riporta un richiamo. Ai fini dell'art. 1369 COM il richiamo:",
+   "opzioni": {
+    "A": "non impedisce la presentazione dell'istanza",
+    "B": "fa ripartire da capo il biennio",
+    "C": "rende l'istanza inammissibile per due anni dalla sua inflizione",
+    "D": "obbliga a chiedere insieme la cessazione degli effetti anche del richiamo"
+   },
+   "corretta": "A",
+   "spiegazione": "L'art. 1369, co. 1, esclude l'istanza solo se nel periodo il militare ha riportato «sanzioni disciplinari diverse dal richiamo». Il richiamo non interrompe il biennio, anche se, come ogni elemento della condotta, può essere considerato nei pareri.",
+   "riferimenti": [
+    "COM art. 1369, co. 1"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-026",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.a",
+   "tipo": "termini",
+   "difficolta": 3,
+   "domanda": "Secondo la circolare applicativa dell'art. 1369 COM, il biennio decorre:",
+   "opzioni": {
+    "A": "dall'inflizione della sanzione di cui si chiede la cessazione degli effetti",
+    "B": "dalla comunicazione dell'ultima sanzione, anche di stato, escluso il giorno iniziale",
+    "C": "dalla comunicazione dell'ultima sanzione di corpo, incluso il giorno iniziale",
+    "D": "dalla trascrizione dell'ultima sanzione nella documentazione personale"
+   },
+   "corretta": "B",
+   "spiegazione": "Par. 4 della circolare DGPM del 5.12.2022: l'istanza si presenta dopo due anni di buona condotta dalla comunicazione all'interessato dell'ultima sanzione, comprese eventuali sanzioni di stato; il giorno della comunicazione è il dies a quo ed è escluso dal computo.",
+   "riferimenti": [
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022, par. 4",
+    "COM art. 1369, co. 1"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 114"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-027",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.b",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "L'istanza di cessazione degli effetti di un appuntato scelto dei Carabinieri è decisa:",
+   "opzioni": {
+    "A": "dalla Direzione generale per il personale militare",
+    "B": "dal comandante di legione",
+    "C": "dal Comando Generale dell'Arma",
+    "D": "dal comandante di corpo, sentito il comandante di compagnia"
+   },
+   "corretta": "C",
+   "spiegazione": "La circolare DGPM del 5.12.2022 (par. 2) si applica a tutto il personale in servizio, salvo gli appartenenti al ruolo degli appuntati e carabinieri, per i quali è competente il Comando Generale dell'Arma (art. 1040 TUROM). Per ufficiali e ispettori decide la Direzione generale per il personale militare.",
+   "riferimenti": [
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022, par. 2",
+    "TUROM art. 1040"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 114"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-028",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.b",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "L'istanza di cessazione degli effetti di un maresciallo dei Carabinieri è indirizzata:",
+   "opzioni": {
+    "A": "al Comando Generale dell'Arma, per il tramite del comando di legione",
+    "B": "al comandante di corpo, che decide sentita la linea gerarchica",
+    "C": "al Direttore generale per il personale militare, per via gerarchica",
+    "D": "al Ministro della difesa, che decide personalmente"
+   },
+   "corretta": "C",
+   "spiegazione": "L'art. 1369 indirizza l'istanza al Ministro, «ovvero l'autorità militare da lui delegata»; la circolare applicativa la fa indirizzare al Direttore generale per il personale militare, con inoltro per via gerarchica. La competenza del Comando Generale riguarda solo appuntati e carabinieri.",
+   "riferimenti": [
+    "COM art. 1369, co. 1-2",
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022, par. 5"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-029",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.c",
+   "tipo": "termini",
+   "difficolta": 1,
+   "domanda": "Sull'istanza di cessazione degli effetti l'amministrazione decide entro:",
+   "opzioni": {
+    "A": "novanta giorni dalla presentazione",
+    "B": "un anno dalla presentazione",
+    "C": "quarantacinque giorni dalla presentazione",
+    "D": "sei mesi dalla presentazione"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1369, co. 2, COM: si decide entro sei mesi dalla presentazione dell'istanza (180 giorni). I quarantacinque giorni sono il termine entro il quale, secondo la circolare, la pratica deve pervenire alla Direzione generale; novanta giorni è il termine del riesame e del ricorso gerarchico.",
+   "riferimenti": [
+    "COM art. 1369, co. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 327"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-030",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.b",
+   "tipo": "termini",
+   "difficolta": 3,
+   "domanda": "Secondo la circolare applicativa dell'art. 1369 COM, la pratica istruita, con i pareri, deve pervenire alla Direzione generale entro:",
+   "opzioni": {
+    "A": "sei mesi dalla presentazione dell'istanza",
+    "B": "quarantacinque giorni dalla presentazione dell'istanza",
+    "C": "trenta giorni dalla presentazione dell'istanza",
+    "D": "novanta giorni dalla presentazione dell'istanza"
+   },
+   "corretta": "B",
+   "spiegazione": "Par. 6 della circolare DGPM del 5.12.2022: per consentire la decisione entro sei mesi, l'istanza corredata della documentazione e dei pareri deve pervenire entro 45 giorni dalla presentazione. I sei mesi sono il termine della decisione (art. 1369, co. 2).",
+   "riferimenti": [
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022, par. 6"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 326"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-031",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.b",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "I pareri della linea gerarchica sull'istanza di cessazione degli effetti sono:",
+   "opzioni": {
+    "A": "facoltativi e non vincolanti",
+    "B": "obbligatori e vincolanti se concordi",
+    "C": "obbligatori ma non vincolanti",
+    "D": "vincolanti solo se contrari all'accoglimento"
+   },
+   "corretta": "C",
+   "spiegazione": "La decisione tiene conto dei pareri dei superiori gerarchici (art. 1369, co. 2): sono obbligatori ma non vincolanti. Se l'autorità decide in modo difforme o se i pareri sono contrastanti, la motivazione deve dar conto delle ragioni.",
+   "riferimenti": [
+    "COM art. 1369, co. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 326"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-032",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.b",
+   "tipo": "procedura",
+   "difficolta": 3,
+   "domanda": "Secondo la circolare applicativa dell'art. 1369 COM, sull'istanza esprimono il parere:",
+   "opzioni": {
+    "A": "il solo comandante di corpo, che trasmette la pratica senza commenti",
+    "B": "il comandante di corpo e l'autorità gerarchica a lui sovraordinata, persone distinte",
+    "C": "il comandante di reparto e il comandante di corpo, anche nella stessa persona",
+    "D": "tutti i superiori del militare, compresi quelli di altra amministrazione"
+   },
+   "corretta": "B",
+   "spiegazione": "Par. 7 della circolare DGPM del 5.12.2022: i pareri sono espressi dal comandante di corpo e dall'autorità gerarchica immediatamente sovraordinata, e devono essere formulati da persone distinte; si esprimono soltanto autorità militari. Il parere del comandante di corpo tiene conto anche dei pareri dei diretti superiori. L'inoltro «senza pareri o commenti» è la regola del ricorso gerarchico (art. 1366 COM).",
+   "riferimenti": [
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022, parr. 7-8"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-033",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.b",
+   "tipo": "procedura",
+   "difficolta": 3,
+   "domanda": "L'autorità sovraordinata al comandante di corpo che non condivide il parere di questi sull'istanza ex art. 1369 COM:",
+   "opzioni": {
+    "A": "si limita a trasmettere la pratica, perché decide la Direzione generale",
+    "B": "appone la propria concordanza in calce, con riserva",
+    "C": "restituisce la pratica al comandante di corpo perché modifichi il parere",
+    "D": "indica chiaramente le ragioni della difformità, allegando i documenti su cui la fonda"
+   },
+   "corretta": "D",
+   "spiegazione": "Par. 8.b della circolare: se il parere è conforme basta la concordanza in calce a quello del comandante di corpo; se è difforme, in senso favorevole o contrario, vanno indicate chiaramente le motivazioni, previo esame della documentazione personale, e i documenti si allegano per sostenere la decisione in caso di contenzioso.",
+   "riferimenti": [
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022, par. 8.b"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-034",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.c",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "In caso di accoglimento dell'istanza ex art. 1369 COM:",
+   "opzioni": {
+    "A": "la sanzione è annullata con effetto retroattivo",
+    "B": "la sanzione si considera condonata e resta trascritta",
+    "C": "le annotazioni restano ma sono barrate e non più valutabili",
+    "D": "le annotazioni sono eliminate, esclusa ogni efficacia retroattiva"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1369, co. 3, COM: le annotazioni relative alla sanzione sono eliminate dalla documentazione personale, esclusa peraltro ogni efficacia retroattiva (effetto ex nunc): gli effetti già prodotti restano validi. In passato le sanzioni erano solo barrate in rosso; la circolare del 2022 dispone la distruzione dei documenti e la cancellazione di ogni traccia informatica.",
+   "riferimenti": [
+    "COM art. 1369, co. 3",
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022, par. 9"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-035",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.c",
+   "tipo": "confronto",
+   "difficolta": 3,
+   "domanda": "Rispetto all'annullamento della sanzione, la cessazione degli effetti:",
+   "opzioni": {
+    "A": "è disposta dall'autorità che ha inflitto la sanzione",
+    "B": "opera ex tunc, come l'annullamento d'ufficio",
+    "C": "presuppone l'illegittimità della sanzione",
+    "D": "opera ex nunc, lasciando validi gli effetti già prodotti"
+   },
+   "corretta": "D",
+   "spiegazione": "La cessazione degli effetti presuppone una sanzione legittima e ne elimina gli effetti ulteriori, senza efficacia retroattiva (art. 1369, co. 3). L'annullamento, d'ufficio o in sede di ricorso, colpisce l'atto illegittimo e opera ex tunc, privando di efficacia anche gli effetti passati. Sulla cessazione degli effetti decide la Direzione generale (o il Comando Generale), non l'autorità che ha punito.",
+   "riferimenti": [
+    "COM art. 1369, co. 3",
+    "COM art. 1372"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 328"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-036",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.b",
+   "tipo": "nozione",
+   "difficolta": 3,
+   "domanda": "Secondo la circolare applicativa dell'art. 1369 COM, una qualifica caratteristica «nella media» nel periodo considerato:",
+   "opzioni": {
+    "A": "è sufficiente a fondare un parere favorevole",
+    "B": "è irrilevante, perché conta solo l'assenza di sanzioni",
+    "C": "non può essere considerata espressione di un apprezzamento positivo",
+    "D": "impedisce di per sé l'accoglimento dell'istanza"
+   },
+   "corretta": "C",
+   "spiegazione": "La circolare (par. 8.c), richiamando la giurisprudenza, sottolinea il carattere premiale dell'istituto, che non discende automaticamente da un comportamento «normale»: la valutazione «nella media» non è un apprezzamento positivo, per l'appiattimento verso l'alto delle qualifiche. Non è però di per sé ostativa: la valutazione è globale.",
+   "riferimenti": [
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022, par. 8.c"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-037",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.c",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "Ricevuto il preavviso di rigetto dell'istanza di cessazione degli effetti, il militare può presentare osservazioni entro:",
+   "opzioni": {
+    "A": "trenta giorni",
+    "B": "dieci giorni",
+    "C": "cinque giorni",
+    "D": "quarantacinque giorni"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 10-bis L. 241/1990 e par. 10 della circolare DGPM del 5.12.2022: l'interessato può presentare per iscritto osservazioni entro il termine perentorio di dieci giorni; la comunicazione dei motivi ostativi sospende il termine di conclusione del procedimento.",
+   "riferimenti": [
+    "L. 241/1990 art. 10-bis",
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022, par. 10"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 114"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-038",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.c",
+   "tipo": "termini",
+   "difficolta": 3,
+   "domanda": "Se l'istanza di cessazione degli effetti è respinta per motivi di merito, una nuova istanza può essere presentata:",
+   "opzioni": {
+    "A": "in qualunque momento, purché siano sopravvenuti nuovi elementi favorevoli",
+    "B": "dopo sei mesi di servizio effettivo dalla comunicazione del rigetto",
+    "C": "dopo altri due anni di servizio effettivo dalla presentazione della precedente",
+    "D": "dopo due anni solari dalla comunicazione del provvedimento di rigetto"
+   },
+   "corretta": "C",
+   "spiegazione": "Par. 11 della circolare: in caso di mancato accoglimento, la nuova domanda si presenta dopo un ulteriore periodo di due anni di servizio effettivamente prestato dalla presentazione della precedente istanza, purché nel frattempo non siano intervenute altre sanzioni, anche di stato. Se l'unico ostacolo era una pendenza (penale, disciplinare, amministrativa o un ricorso) poi definita favorevolmente, la nuova istanza è ammessa anche prima.",
+   "riferimenti": [
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022, par. 11"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-039",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.c",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "Nel procedimento di cessazione degli effetti, se i pareri della linea gerarchica sono contrastanti, la decisione di rigetto:",
+   "opzioni": {
+    "A": "è legittima se richiama i pareri contrari, che prevalgono per prudenza",
+    "B": "è legittima se il parere contrario è quello dell'autorità più elevata",
+    "C": "deve spiegare perché l'amministrazione si conforma agli uni anziché agli altri",
+    "D": "deve essere preceduta da un nuovo parere del comandante di corpo"
+   },
+   "corretta": "C",
+   "spiegazione": "TAR Calabria, sez. staccata di Reggio Calabria, 12 gennaio 2026, n. 11: l'amministrazione che ha davanti pareri contrastanti, obbligatori o facoltativi, deve esternare le ragioni per cui si conforma agli uni anziché agli altri; è illegittimo il diniego che richiama e fa propri solo i pareri contrari senza menzionare quelli favorevoli. Nessuna prevalenza automatica deriva dal grado dell'autorità.",
+   "riferimenti": [
+    "TAR Calabria-Reggio Calabria, 12 gennaio 2026, n. 11",
+    "COM art. 1369, co. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-040",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.b",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un comandante di corpo sa, per ragioni d'ufficio, che a carico di un militare pende un procedimento penale ancora coperto dal segreto; il militare presenta l'istanza ex art. 1369 COM. La soluzione indicata in aula è:",
+   "opzioni": {
+    "A": "rigettare subito l'istanza motivando con la pendenza del procedimento",
+    "B": "informare il militare del procedimento perché possa ritirare l'istanza",
+    "C": "dichiarare l'istanza irricevibile senza motivazione",
+    "D": "trasmettere l'istanza e attendere la conclusione del procedimento penale"
+   },
+   "corretta": "D",
+   "spiegazione": "La pendenza di un procedimento penale è di regola ostativa all'accoglimento. Ma il comandante non può rivelarla al militare in violazione del segreto delle indagini, e un rigetto motivato con la pendenza ne svelerebbe l'esistenza: la soluzione è trasmettere l'istanza e attendere la conclusione del procedimento. Un rigetto immotivato sarebbe illegittimo.",
+   "riferimenti": [
+    "COM art. 1369",
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022, parr. 8 e 11"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-041",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Contro le sanzioni disciplinari di stato non è ammesso ricorso gerarchico perché:",
+   "opzioni": {
+    "A": "sono impugnabili solo con l'istanza di riesame",
+    "B": "sono adottate su parere vincolante della commissione di disciplina",
+    "C": "il D.P.R. 1199/1971 non si applica al personale militare",
+    "D": "sono atti definitivi, adottati da un dirigente generale"
+   },
+   "corretta": "D",
+   "spiegazione": "Le sanzioni di stato sono adottate dal Direttore generale per il personale militare: gli atti dei dirigenti di uffici dirigenziali generali non sono suscettibili di ricorso gerarchico (art. 16, co. 4, D.Lgs. 165/2001). Sono atti definitivi, impugnabili solo con il ricorso al TAR o con il ricorso straordinario. L'istanza di riesame è un rimedio della sola disciplina di corpo.",
+   "riferimenti": [
+    "D.Lgs. 165/2001 art. 16, co. 4",
+    "D.P.R. 1199/1971 art. 1"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 111"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-042",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Contro una sanzione disciplinare di stato l'interessato può proporre:",
+   "opzioni": {
+    "A": "ricorso al TAR o, in alternativa, ricorso straordinario",
+    "B": "istanza di riesame e poi ricorso gerarchico",
+    "C": "ricorso gerarchico al Ministro, entro trenta giorni",
+    "D": "ricorso straordinario solo dopo il ricorso gerarchico"
+   },
+   "corretta": "A",
+   "spiegazione": "Le sanzioni di stato sono atti definitivi: non vi è ricorso gerarchico né istanza di riesame (art. 1365 COM, sanzioni di corpo). Sono ammessi direttamente il ricorso giurisdizionale (60 giorni) o il ricorso straordinario (120 giorni), tra loro alternativi. La condizione del previo ricorso gerarchico (art. 1363, co. 2) vale solo per le sanzioni di corpo.",
+   "riferimenti": [
+    "D.Lgs. 165/2001 art. 16, co. 4",
+    "D.P.R. 1199/1971 artt. 8-9",
+    "COM art. 1363, co. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 317"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-043",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Il Capo di stato maggiore di una Forza armata è punito con una sanzione di corpo dal Capo di Stato Maggiore della Difesa. Contro la sanzione può:",
+   "opzioni": {
+    "A": "proporre ricorso gerarchico al Ministro della difesa",
+    "B": "solo chiedere la cessazione degli effetti dopo due anni",
+    "C": "proporre ricorso gerarchico al Presidente della Repubblica",
+    "D": "chiedere l'annullamento in autotutela o proporre istanza di riesame"
+   },
+   "corretta": "D",
+   "spiegazione": "Nella disciplina di corpo, sopra il Capo di Stato Maggiore della Difesa non vi è un'autorità gerarchica cui ricorrere: il punito può chiedere l'annullamento in autotutela o proporre istanza di riesame. Resta aperta la questione se possa ricorrere direttamente al giudice, non potendo soddisfare la condizione dell'art. 1363, co. 2, COM: l'ipotesi non si è mai presentata.",
+   "riferimenti": [
+    "COM art. 1363",
+    "COM art. 1365"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-044",
+   "argomento": "riesame",
+   "sinossi": "IX.3.c",
+   "tipo": "competenza",
+   "difficolta": 1,
+   "domanda": "L'istanza di riesame di una sanzione di corpo è diretta:",
+   "opzioni": {
+    "A": "alla stessa autorità che ha emesso il provvedimento, in via gerarchica",
+    "B": "al comandante di corpo, in ogni caso",
+    "C": "all'autorità immediatamente superiore a quella che ha punito",
+    "D": "alla Direzione generale per il personale militare"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1365, co. 3, COM: l'istanza deve essere diretta, in via gerarchica, alla stessa autorità che ha emesso il provvedimento. All'autorità immediatamente superiore si propone invece il ricorso gerarchico (art. 1366).",
+   "riferimenti": [
+    "COM art. 1365, co. 3",
+    "COM art. 1366"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 322"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-045",
+   "argomento": "riesame",
+   "sinossi": "IX.3.c",
+   "tipo": "caso_pratico",
+   "difficolta": 2,
+   "domanda": "Un militare è stato punito dal comandante della compagnia X, poi trasferito ad altro incarico. L'istanza di riesame va indirizzata:",
+   "opzioni": {
+    "A": "all'ufficiale che ha inflitto la sanzione, presso il nuovo incarico",
+    "B": "al comandante pro tempore della compagnia X",
+    "C": "al comandante di corpo, perché l'autorità originaria non esiste più",
+    "D": "al superiore dell'ufficiale trasferito, come ricorso gerarchico"
+   },
+   "corretta": "B",
+   "spiegazione": "L'identità dell'autorità si riferisce all'organo, non alla persona fisica: l'istanza va al comandante pro tempore della compagnia X (art. 1365, co. 3, COM).",
+   "riferimenti": [
+    "COM art. 1365, co. 3"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 113",
+    "Sinossi p. 322"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-046",
+   "argomento": "riesame",
+   "sinossi": "IX.3.b",
+   "tipo": "termini",
+   "difficolta": 1,
+   "domanda": "L'istanza di riesame di una sanzione di corpo può essere presentata:",
+   "opzioni": {
+    "A": "entro trenta giorni dalla notificazione della sanzione",
+    "B": "entro novanta giorni dalla comunicazione della sanzione",
+    "C": "solo dopo la decisione del ricorso gerarchico",
+    "D": "in qualunque tempo, se sopravvengono nuove prove"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1365, co. 1, COM: ogni militare può presentare l'istanza «in qualunque tempo», se sopravvengono nuove prove. I trenta giorni sono il termine del ricorso gerarchico; novanta giorni è il termine entro il quale l'autorità decide l'istanza (art. 1046 TUROM).",
+   "riferimenti": [
+    "COM art. 1365, co. 1"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 321"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-047",
+   "argomento": "riesame",
+   "sinossi": "IX.3.b",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Il presupposto dell'istanza di riesame è che sopravvengano nuove prove tali da far:",
+   "opzioni": {
+    "A": "ritenere illegittimo il provvedimento per difetto di motivazione",
+    "B": "dubitare della ricostruzione dei fatti compiuta dal superiore",
+    "C": "ritenere applicabile una sanzione minore o dichiarare il proscioglimento dall'addebito",
+    "D": "ritenere applicabile una diversa qualificazione giuridica del fatto"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 1365, co. 1, COM: le nuove prove devono essere tali da far ritenere applicabile una sanzione minore o dichiarare il proscioglimento dall'addebito. I vizi di legittimità si fanno valere con il ricorso gerarchico; la diversa prospettazione giuridica del fatto non è un quid novi.",
+   "riferimenti": [
+    "COM art. 1365, co. 1"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 321"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-048",
+   "argomento": "riesame",
+   "sinossi": "IX.3.b",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "La presentazione dell'istanza di riesame:",
+   "opzioni": {
+    "A": "sospende l'esecuzione della sanzione fino alla decisione",
+    "B": "sospende i termini per proporre ricorso gerarchico",
+    "C": "sospende l'esecuzione solo per la consegna di rigore",
+    "D": "non sospende né l'esecuzione né i termini dei ricorsi"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1365, co. 2, COM: l'istanza di riesame non sospende l'esecuzione della sanzione né i termini per la proposizione dei ricorsi previsti dall'art. 1366. Chi intende contestare la sanzione deve quindi proporre comunque il ricorso gerarchico entro trenta giorni.",
+   "riferimenti": [
+    "COM art. 1365, co. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-049",
+   "argomento": "riesame",
+   "sinossi": "IX.3.b",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un militare, ottenuta la cessazione degli effetti di un rimprovero, presenta istanza di riesame dello stesso rimprovero sulla base di un nuovo documento. L'istanza è:",
+   "opzioni": {
+    "A": "inammissibile per difetto di interesse",
+    "B": "ammissibile, perché il riesame si può chiedere in qualunque tempo",
+    "C": "ammissibile, ma solo per ottenere il proscioglimento",
+    "D": "da trasmettere alla Direzione generale che ha disposto la cessazione degli effetti"
+   },
+   "corretta": "A",
+   "spiegazione": "Il riesame si chiede «in qualunque tempo», ma presuppone un interesse attuale e concreto: non vi è interesse quando della sanzione sono già cessati gli effetti ai sensi dell'art. 1369 COM o la sanzione è stata annullata. Il limite temporale «di fatto» dell'istanza di riesame è la cessazione degli effetti.",
+   "riferimenti": [
+    "COM art. 1365, co. 1",
+    "COM art. 1369"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 321"
+   ],
+   "test_vernice": true,
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-050",
+   "argomento": "riesame",
+   "sinossi": "IX.3.b",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Ai fini dell'istanza di riesame NON costituisce nuova prova:",
+   "opzioni": {
+    "A": "una diversa valutazione dei fatti già acquisiti, proposta dal militare",
+    "B": "un video dell'episodio venuto alla luce successivamente",
+    "C": "un testimone dell'episodio emerso dopo la conclusione del procedimento",
+    "D": "un documento decisivo che il militare non aveva mai potuto visionare"
+   },
+   "corretta": "A",
+   "spiegazione": "La nuova prova è un elemento non acquisito al procedimento e venuto in evidenza dopo la sua conclusione: un testimone, un video, un documento. Non lo sono la nuova valutazione dei fatti, una nuova linea difensiva o una diversa prospettazione giuridica: l'istanza di riesame non serve a rimettere in discussione la punizione, compito dei ricorsi (Cons. Stato, sez. I, parere 22 gennaio 2024, n. 50).",
+   "riferimenti": [
+    "COM art. 1365, co. 1",
+    "Cons. Stato, sez. I, parere 22 gennaio 2024, n. 50"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 321"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-051",
+   "argomento": "riesame",
+   "sinossi": "IX.3.b",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "Secondo Cons. Stato, sez. II, 24 ottobre 2022, n. 9051, la testimonianza che l'incolpato avrebbe potuto chiedere di acquisire nel procedimento disciplinare:",
+   "opzioni": {
+    "A": "è sempre una nuova prova, se non è stata assunta",
+    "B": "è una nuova prova se prodotta entro trenta giorni dalla sanzione",
+    "C": "è una nuova prova solo se proveniente da un superiore",
+    "D": "non è una nuova prova che consenta il riesame della sanzione"
+   },
+   "corretta": "D",
+   "spiegazione": "Per Cons. Stato, sez. II, n. 9051/2022 l'acquisizione tardiva di prove che avrebbero potuto essere formate nel corso del procedimento, al quale la parte si sia sottratta o al cui esito abbia prestato acquiescenza, non consente di riaprirlo, per l'esigenza di fissare in modo certo la posizione del dipendente (nel caso, la testimonianza di un superiore e una registrazione audio). In aula si è sostenuto che il comandante, presa conoscenza di prove decisive, debba comunque valutarle: resta salvo il suo potere di annullare d'ufficio la sanzione illegittima.",
+   "riferimenti": [
+    "Cons. Stato, sez. II, 24 ottobre 2022, n. 9051",
+    "COM art. 1365",
+    "COM art. 1372"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-052",
+   "argomento": "riesame",
+   "sinossi": "IX.3.c",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "Il procedimento aperto dall'istanza di riesame si conclude entro:",
+   "opzioni": {
+    "A": "trenta giorni dalla ricezione",
+    "B": "sessanta giorni dalla ricezione",
+    "C": "sei mesi dalla ricezione",
+    "D": "novanta giorni dalla ricezione"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1046, co. 1, lett. h), n. 7, TUROM: istanza di riesame delle sanzioni disciplinari di corpo, 90 giorni. È un procedimento autonomo, con lo stesso termine del procedimento di corpo (n. 6) e del ricorso gerarchico (n. 8).",
+   "riferimenti": [
+    "TUROM art. 1046, co. 1, lett. h), n. 7"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 113"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-053",
+   "argomento": "riesame",
+   "sinossi": "IX.3.c",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Contro la decisione che respinge l'istanza di riesame il militare può proporre:",
+   "opzioni": {
+    "A": "una nuova istanza di riesame alla stessa autorità",
+    "B": "ricorso gerarchico all'autorità immediatamente superiore",
+    "C": "direttamente ricorso al TAR, senza ricorso gerarchico",
+    "D": "soltanto ricorso straordinario"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1365, co. 4, COM: avverso la decisione sull'istanza di riesame il militare può proporre ricorso gerarchico ai sensi dell'art. 1366; poi, eventualmente, ricorso al TAR o ricorso straordinario. Anche qui il previo ricorso gerarchico è condizione per l'accesso al giudice.",
+   "riferimenti": [
+    "COM art. 1365, co. 4",
+    "COM art. 1363, co. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-054",
+   "argomento": "riesame",
+   "sinossi": "IX.3.c",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un militare punito con cinque giorni di consegna presenta istanza di riesame chiedendo la sostituzione con il richiamo. Esaminate le nuove prove, l'autorità ritiene il fatto più grave. Può:",
+   "opzioni": {
+    "A": "infliggere sette giorni di consegna, motivando la maggiore gravità",
+    "B": "infliggere la consegna di rigore, previo procedimento davanti alla commissione",
+    "C": "respingere l'istanza o accoglierla, ma non aggravare la sanzione",
+    "D": "annullare la consegna e contestare di nuovo il fatto per una sanzione maggiore"
+   },
+   "corretta": "C",
+   "spiegazione": "Chi decide il riesame, come chi decide il ricorso gerarchico, non può andare ultra petita né riformare in peggio: l'art. 1365 consente solo una sanzione minore o il proscioglimento, e l'art. 1371 COM vieta di punire lo stesso fatto più volte con sanzioni di specie diversa, salvo quanto previsto dagli artt. 1365 e 1366.",
+   "riferimenti": [
+    "COM art. 1365, co. 1",
+    "COM art. 1371"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 315"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-055",
+   "argomento": "riesame",
+   "sinossi": "IX.3.c",
+   "tipo": "procedura",
+   "difficolta": 3,
+   "domanda": "L'istanza di riesame che si limita a riproporre una diversa lettura dei fatti già esaminati va:",
+   "opzioni": {
+    "A": "dichiarata inammissibile",
+    "B": "dichiarata improcedibile",
+    "C": "trasmessa all'autorità superiore come ricorso gerarchico",
+    "D": "respinta nel merito, con puntuale confutazione"
+   },
+   "corretta": "A",
+   "spiegazione": "In mancanza di nuove prove l'istanza è inammissibile e non va decisa nel merito, così che l'eventuale impugnazione resti limitata alla questione della proponibilità; l'improcedibilità riguarda la mancata sanatoria di un'irregolarità o la sopravvenuta carenza di interesse. L'istanza non si converte in ricorso gerarchico.",
+   "riferimenti": [
+    "COM art. 1365",
+    "Cons. Stato, sez. I, parere 22 gennaio 2024, n. 50"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 113",
+    "Sinossi p. 322"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-056",
+   "argomento": "autotutela",
+   "sinossi": "IX.7",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "L'annullamento d'ufficio degli atti del procedimento disciplinare riconosciuti illegittimi è consentito:",
+   "opzioni": {
+    "A": "solo all'autorità che decide il ricorso gerarchico",
+    "B": "solo entro trenta giorni dall'adozione dell'atto",
+    "C": "nei limiti della disciplina generale dell'annullamento d'ufficio",
+    "D": "solo su istanza del militare punito"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 1372 COM: l'annullamento d'ufficio è consentito nei limiti dell'art. 21-nonies della L. 241/1990: ragioni di interesse pubblico, termine ragionevole, considerazione degli interessi del destinatario. Vi provvede l'autorità che ha emanato l'atto o un'autorità sovraordinata; il militare può sollecitarlo, ma il potere è d'ufficio.",
+   "riferimenti": [
+    "COM art. 1372",
+    "L. 241/1990 art. 21-nonies"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. pp. 16-17"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-057",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "competenza",
+   "difficolta": 1,
+   "domanda": "Contro la sanzione inflitta dal comandante di stazione, il ricorso gerarchico si propone:",
+   "opzioni": {
+    "A": "al comandante di stazione stesso",
+    "B": "al comandante provinciale",
+    "C": "al comandante di compagnia",
+    "D": "al comandante di legione"
+   },
+   "corretta": "C",
+   "spiegazione": "Il ricorso gerarchico va all'autorità gerarchica immediatamente superiore a quella che ha inflitto la sanzione (art. 1366 COM; art. 1363, co. 1: l'organo sovraordinato è quello gerarchicamente superiore). All'autorità che ha punito si rivolge invece l'istanza di riesame.",
+   "riferimenti": [
+    "COM art. 1366",
+    "COM art. 1363, co. 1"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-058",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Il superiore per il cui tramite è proposto il ricorso gerarchico:",
+   "opzioni": {
+    "A": "ne verifica la ricevibilità e lo inoltra solo se è stato presentato nei termini",
+    "B": "lo inoltra all'autorità superiore con un proprio parere motivato sulla fondatezza",
+    "C": "lo inoltra sollecitamente, senza pareri o commenti, all'autorità immediatamente superiore",
+    "D": "lo inoltra al comandante di corpo per il controllo di legittimità"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 1366 COM: il superiore deve inoltrare il ricorso sollecitamente, senza pareri o commenti, all'autorità gerarchica immediatamente superiore a quella che ha inflitto la sanzione. Sulle questioni di rito decide l'autorità adita (art. 5 D.P.R. 1199/1971).",
+   "riferimenti": [
+    "COM art. 1366"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 112"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-059",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "termini",
+   "difficolta": 1,
+   "domanda": "Il ricorso gerarchico contro una sanzione disciplinare di corpo si propone entro:",
+   "opzioni": {
+    "A": "sessanta giorni dalla notificazione",
+    "B": "trenta giorni dalla comunicazione verbale",
+    "C": "novanta giorni dalla notificazione",
+    "D": "trenta giorni dalla notificazione, a pena di decadenza"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 2 D.P.R. 1199/1971: trenta giorni dalla notificazione o comunicazione in via amministrativa dell'atto o dalla piena conoscenza; il termine è perentorio. Decorre dalla comunicazione scritta, non da quella verbale immediata. Sessanta giorni è il termine del ricorso al TAR; novanta quello della decisione.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 2",
+    "COM art. 1366"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 311"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-060",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "Se l'autorità adita non decide il ricorso gerarchico entro novanta giorni dalla presentazione:",
+   "opzioni": {
+    "A": "il ricorso si intende accolto e la sanzione perde efficacia dalla notificazione",
+    "B": "l'autorità perde il potere di decidere e il ricorso si estingue per inerzia",
+    "C": "il militare deve diffidare l'autorità a provvedere entro trenta giorni",
+    "D": "il ricorso si intende respinto e si può ricorrere al TAR o proporre ricorso straordinario"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 6 D.P.R. 1199/1971 e art. 1363, co. 2, COM: decorsi novanta giorni senza decisione il ricorso si intende respinto (silenzio-rigetto) e si apre l'accesso al giudice o al ricorso straordinario. Il silenzio non è un provvedimento tacito: l'autorità conserva il potere di decidere anche dopo.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 6",
+    "COM art. 1363, co. 2",
+    "TUROM art. 1046, co. 1, lett. h), n. 8"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 113"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-061",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "Respinto il ricorso gerarchico, il ricorso al TAR e il ricorso straordinario si propongono rispettivamente entro:",
+   "opzioni": {
+    "A": "30 e 60 giorni",
+    "B": "60 e 120 giorni",
+    "C": "60 e 90 giorni",
+    "D": "90 e 120 giorni"
+   },
+   "corretta": "B",
+   "spiegazione": "Ricorso al TAR: 60 giorni (art. 29 c.p.a.); ricorso straordinario: 120 giorni (art. 9 D.P.R. 1199/1971), dalla comunicazione della decisione o dalla formazione del silenzio. Trenta giorni è il termine del ricorso gerarchico, novanta quello della sua decisione.",
+   "riferimenti": [
+    "D.Lgs. 104/2010 art. 29",
+    "D.P.R. 1199/1971 art. 9"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. pp. 19-21"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-062",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 2,
+   "domanda": "Il ricorso al TAR proposto direttamente contro una sanzione di corpo, senza previo ricorso gerarchico, secondo Cons. Stato, sez. IV, 12 febbraio 2018, n. 880, è:",
+   "opzioni": {
+    "A": "ammissibile, perché il ricorso gerarchico è facoltativo",
+    "B": "ammissibile, ma il militare è punibile per violazione dei doveri di dipendenza gerarchica",
+    "C": "irricevibile, salvo che siano trascorsi trenta giorni dalla notificazione",
+    "D": "inammissibile, perché il previo ricorso gerarchico è condizione di proponibilità"
+   },
+   "corretta": "D",
+   "spiegazione": "Cons. Stato, sez. IV, n. 880/2018: l'art. 1363, co. 2, COM configura una condizione di proponibilità, costituzionalmente legittima (Corte cost. n. 113/1997), e il ricorso proposto in via immediata è inammissibile (art. 35, co. 1, lett. b), c.p.a.). Supera l'orientamento che vedeva nell'obbligo solo un dovere del militare, rilevante sul piano disciplinare.",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 12 febbraio 2018, n. 880",
+    "COM art. 1363, co. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 318"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-063",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "Il militare che non propone ricorso gerarchico e ricorre direttamente al TAR:",
+   "opzioni": {
+    "A": "commette un illecito disciplinare per violazione dei doveri di dipendenza gerarchica",
+    "B": "commette un illecito disciplinare e il suo ricorso è improcedibile",
+    "C": "non commette un illecito disciplinare, ma il suo ricorso è inammissibile",
+    "D": "non commette illecito e il suo ricorso è ammissibile se notificato all'amministrazione"
+   },
+   "corretta": "C",
+   "spiegazione": "Per Cons. Stato, sez. IV, n. 880/2018 non vi sono basi normative per qualificare come illecito disciplinare il mancato previo ricorso gerarchico: la norma pone una condizione di proponibilità, e il ricorso diretto è inammissibile. In passato si sosteneva il contrario, e il militare veniva punito per violazione dell'art. 715 TUROM.",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 12 febbraio 2018, n. 880",
+    "TUROM art. 715"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-064",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "Nel ricorso al TAR contro la decisione che ha respinto il ricorso gerarchico, i motivi non proposti in sede gerarchica:",
+   "opzioni": {
+    "A": "sono sempre ammissibili, perché il giudizio davanti al TAR è autonomo dalla sede gerarchica",
+    "B": "sono ammissibili se riguardano vizi di legittimità e non di merito della sanzione",
+    "C": "sono inammissibili, salvo che non sia ancora decorso il termine per impugnare l'atto originario",
+    "D": "sono ammissibili solo se proposti con motivi aggiunti entro sessanta giorni"
+   },
+   "corretta": "C",
+   "spiegazione": "Orientamento consolidato (Cons. Stato, sez. II, 23 giugno 2025, n. 5457, e precedenti ivi citati): sono inammissibili i motivi nuovi non proposti nella sede gerarchica, a meno che il termine contro l'originario provvedimento non sia ancora decorso; si evita che l'impugnazione per saltum eluda il termine decadenziale. Per questo il ricorso gerarchico va redatto in modo completo.",
+   "riferimenti": [
+    "Cons. Stato, sez. II, 23 giugno 2025, n. 5457"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-065",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "La comunicazione del provvedimento di punizione soggetto a ricorso gerarchico deve indicare:",
+   "opzioni": {
+    "A": "le norme violate e la possibilità di chiedere la cessazione degli effetti",
+    "B": "solo il diritto di accedere agli atti",
+    "C": "il termine e l'organo cui il ricorso va presentato",
+    "D": "il nominativo del difensore d'ufficio"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 1, co. 3, D.P.R. 1199/1971: la comunicazione degli atti soggetti a ricorso deve recare l'indicazione del termine e dell'organo cui il ricorso deve essere presentato (clausola enunciativa, punto 2 del modello 4.F della Guida tecnica). Se mancano, il ricorso tardivo non può essere dichiarato irricevibile.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 1, co. 3"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 112"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-066",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "procedura",
+   "difficolta": 3,
+   "domanda": "L'autorità che accoglie il ricorso gerarchico per incompetenza dell'autorità che ha punito:",
+   "opzioni": {
+    "A": "riforma direttamente la sanzione",
+    "B": "dichiara il ricorso inammissibile",
+    "C": "annulla l'atto e rimette l'affare all'organo competente",
+    "D": "trasmette gli atti alla Direzione generale"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 5 D.P.R. 1199/1971: se il ricorso è accolto per incompetenza, l'organo decidente annulla l'atto e rimette l'affare all'organo competente; se è accolto per altri motivi di legittimità o di merito, annulla o riforma l'atto, salvo il rinvio all'organo che lo ha emanato. Inammissibile è il ricorso che non poteva essere proposto.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 112"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-067",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Il ricorso gerarchico presentato nei termini a un comando diverso da quello competente, ma della stessa amministrazione:",
+   "opzioni": {
+    "A": "è irricevibile",
+    "B": "è trasmesso d'ufficio all'organo competente",
+    "C": "è inammissibile",
+    "D": "è restituito al ricorrente perché lo ripresenti"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 2, co. 3, D.P.R. 1199/1971: i ricorsi rivolti nel termine a organi diversi da quello competente, ma della medesima amministrazione, non sono soggetti a dichiarazione di irricevibilità e sono trasmessi d'ufficio all'organo competente.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 2, co. 3"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 312"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-068",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.a",
+   "tipo": "confronto",
+   "difficolta": 2,
+   "domanda": "Quanto ai motivi deducibili:",
+   "opzioni": {
+    "A": "il ricorso gerarchico e il ricorso straordinario ammettono entrambi motivi di merito",
+    "B": "il ricorso gerarchico ammette motivi di legittimità e di merito; il ricorso straordinario solo di legittimità",
+    "C": "il ricorso gerarchico ammette solo motivi di legittimità, come il ricorso al TAR",
+    "D": "il ricorso straordinario ammette motivi di merito, il ricorso al TAR solo di legittimità"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1 D.P.R. 1199/1971: il ricorso gerarchico è ammesso per motivi di legittimità e di merito; art. 8: il ricorso straordinario solo per motivi di legittimità. Anche il ricorso al TAR è di legittimità (violazione di legge, incompetenza, eccesso di potere). La via gerarchica consente quindi un riesame più penetrante del fatto.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 artt. 1 e 8",
+    "D.Lgs. 104/2010 art. 29"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 310"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-069",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "Quando l'atto è stato impugnato dallo stesso interessato con ricorso giurisdizionale, il ricorso straordinario:",
+   "opzioni": {
+    "A": "non è più ammesso da parte dello stesso interessato",
+    "B": "è ammesso, se proposto entro centoventi giorni",
+    "C": "è ammesso solo per motivi diversi da quelli dedotti al TAR",
+    "D": "sospende il giudizio davanti al TAR"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 8, co. 2, D.P.R. 1199/1971: quando l'atto sia stato impugnato con ricorso giurisdizionale, non è ammesso il ricorso straordinario da parte dello stesso interessato. I due rimedi sono alternativi.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 8, co. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-070",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "confronto",
+   "difficolta": 2,
+   "domanda": "Contro il decreto che decide il ricorso straordinario:",
+   "opzioni": {
+    "A": "è ammesso appello al Consiglio di Stato entro sessanta giorni",
+    "B": "è ammesso ricorso al TAR entro sessanta giorni",
+    "C": "non vi è un ulteriore grado, salva la revocazione in casi tassativi",
+    "D": "è ammesso ricorso gerarchico al Ministro"
+   },
+   "corretta": "C",
+   "spiegazione": "Il ricorso straordinario si conclude con il decreto del Presidente del Consiglio di Stato conforme al parere; non vi è appello, ma solo la revocazione nei casi dell'art. 395 c.p.c. (art. 15 D.P.R. 1199/1971). Con il ricorso al TAR, invece, vi è il secondo grado davanti al Consiglio di Stato.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 artt. 14-15"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-071",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "Il ricorso al TAR contro una sanzione disciplinare si propone al tribunale:",
+   "opzioni": {
+    "A": "del luogo in cui è stato commesso il fatto",
+    "B": "nella cui circoscrizione è situata la sede di servizio del militare",
+    "C": "del Lazio, essendo l'amministrazione centrale",
+    "D": "nella cui circoscrizione ha sede il comando che ha inflitto la sanzione"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 13, co. 2, c.p.a.: per le controversie riguardanti i pubblici dipendenti è inderogabilmente competente il tribunale nella cui circoscrizione è situata la sede di servizio.",
+   "riferimenti": [
+    "D.Lgs. 104/2010 art. 13, co. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 21"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-072",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "nozione",
+   "difficolta": 3,
+   "domanda": "La decisione con cui è stato definito il ricorso gerarchico:",
+   "opzioni": {
+    "A": "non può essere annullata né revocata d'ufficio dall'autorità decidente",
+    "B": "può essere revocata d'ufficio dall'autorità che l'ha adottata",
+    "C": "può essere riformata dal comandante di corpo in sede di controllo",
+    "D": "diventa definitiva solo dopo novanta giorni, se non è impugnata"
+   },
+   "corretta": "A",
+   "spiegazione": "La decisione sul ricorso gerarchico è irretrattabile: per la funzione giustiziale svolta in contraddittorio e in posizione di imparzialità, l'autorità decidente consuma il proprio potere e non può annullarla o revocarla d'ufficio. Può essere solo impugnata.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi pp. 313, 316"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-073",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Prima di proporre ricorso gerarchico, il militare punito:",
+   "opzioni": {
+    "A": "può accedere agli atti del procedimento e anche alla nota esplicativa",
+    "B": "può accedere agli atti del procedimento, ma non alla nota esplicativa, atto interno",
+    "C": "non può accedere agli atti dopo la conclusione del procedimento",
+    "D": "può accedere alla sola contestazione e al provvedimento"
+   },
+   "corretta": "A",
+   "spiegazione": "Il militare ha diritto di acquisire tutti gli atti che hanno portato alla sanzione, compresa la nota esplicativa con cui il comandante di reparto ha comunicato la sanzione al comandante di corpo; chiederla non è un atto di insubordinazione e il comando di corpo è tenuto a consegnarla. Ogni atto, prima o poi, è accessibile: va scritto pensando al lettore.",
+   "riferimenti": [
+    "TUROM art. 726",
+    "L. 241/1990 art. 22"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-074",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Nella pratica, il ricorso straordinario è spesso preferito al ricorso al TAR perché:",
+   "opzioni": {
+    "A": "consente di dedurre anche motivi di merito, preclusi davanti al TAR",
+    "B": "lascia più tempo per proporlo e costa meno, non richiedendo il patrocinio di un avvocato",
+    "C": "è deciso in tempi certi, entro novanta giorni dalla presentazione",
+    "D": "sospende automaticamente l'esecuzione della sanzione fino alla decisione"
+   },
+   "corretta": "B",
+   "spiegazione": "Il ricorso straordinario si propone in 120 giorni (contro i 60 del TAR) e non richiede il patrocinio obbligatorio di un avvocato, con costi molto inferiori; in cambio non vi è un secondo grado. È solo di legittimità (art. 8 D.P.R. 1199/1971) e non sospende di per sé l'esecuzione.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 artt. 8-9"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 20"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E001",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Il ricorso straordinario è oggi deciso con decreto del Presidente del Consiglio di Stato",
+    "B": "L'istanza di riesame sospende i termini per il ricorso gerarchico",
+    "C": "Contro le sanzioni di stato è ammesso il ricorso gerarchico al Ministro",
+    "D": "Il ricorso gerarchico è ammesso per soli motivi di legittimità"
+   },
+   "corretta": "A",
+   "spiegazione": "Dal D.L. 19/2026 il ricorso straordinario è deciso con decreto del Presidente del Consiglio di Stato conforme al parere (art. 14 D.P.R. 1199/1971). Le sanzioni di stato sono atti definitivi, non soggetti a ricorso gerarchico (art. 16, co. 4, D.Lgs. 165/2001); l'istanza di riesame non sospende né l'esecuzione né i termini dei ricorsi (art. 1365, co. 2, COM); il ricorso gerarchico è ammesso per legittimità e merito (art. 1 D.P.R. 1199/1971).",
+   "riferimenti": [
+    "D.P.R. 1199/1971 artt. 1 e 14",
+    "COM art. 1365, co. 2",
+    "D.Lgs. 165/2001 art. 16, co. 4"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "affermazioni",
+    "regola-superata"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E002",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Avverso le sanzioni disciplinari di corpo il ricorso al TAR:",
+   "opzioni": {
+    "A": "è ammesso in alternativa al ricorso gerarchico, a scelta del militare",
+    "B": "è ammesso solo dopo il ricorso gerarchico o il decorso di novanta giorni dalla sua presentazione",
+    "C": "è ammesso solo dopo il ricorso gerarchico o il decorso di trenta giorni dalla sua presentazione",
+    "D": "è ammesso direttamente, ma il militare risponde disciplinarmente della mancata via gerarchica"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1363, co. 2, COM: non è ammesso ricorso giurisdizionale o straordinario se prima non è stato esperito ricorso gerarchico o non sono trascorsi novanta giorni dalla sua presentazione. Trenta giorni è il termine per proporre il ricorso gerarchico, non per deciderlo. La tesi della rilevanza solo disciplinare è superata da Cons. Stato, sez. IV, n. 880/2018: il ricorso diretto è inammissibile.",
+   "riferimenti": [
+    "COM art. 1363, co. 2",
+    "Cons. Stato, sez. IV, 12 febbraio 2018, n. 880"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "regola-superata"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E003",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "domanda": "Il ricorso al TAR contro una consegna, senza previo ricorso gerarchico, è:",
+   "opzioni": {
+    "A": "improcedibile",
+    "B": "inammissibile",
+    "C": "irricevibile",
+    "D": "ammissibile, ma disciplinarmente rilevante"
+   },
+   "corretta": "B",
+   "spiegazione": "Cons. Stato, sez. IV, n. 880/2018: il previo ricorso gerarchico è condizione di proponibilità, e il ricorso proposto in via immediata va dichiarato inammissibile ex art. 35, co. 1, lett. b), c.p.a. L'improcedibilità riguarda vicende sopravvenute; l'irricevibilità la tardività; l'idea di un dovere solo disciplinare è l'orientamento superato.",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 12 febbraio 2018, n. 880",
+    "COM art. 1363, co. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 318"
+   ],
+   "trappole": [
+    "nome-esatto",
+    "regola-superata"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E004",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "domanda": "Sull'obbligo del previo ricorso gerarchico, la sentenza che ha posto un punto fermo è:",
+   "opzioni": {
+    "A": "CdS 3201/2026",
+    "B": "CdS 9051/2022",
+    "C": "CdS 5457/2025",
+    "D": "CdS 880/2018"
+   },
+   "corretta": "D",
+   "spiegazione": "Cons. Stato, sez. IV, 12 febbraio 2018, n. 880 ha qualificato il previo ricorso gerarchico come condizione di proponibilità. Le altre sono pronunce vere di temi vicini: la n. 9051/2022 sulle nuove prove nel riesame, la n. 5457/2025 sul divieto di motivi nuovi dopo il ricorso gerarchico, la n. 3201/2026 sull'improcedibilità del gravame contro il rigetto del ricorso gerarchico.",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 12 febbraio 2018, n. 880"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "estremi",
+    "posizione-docente"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E005",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "termini",
+   "difficolta": 4,
+   "domanda": "Il ricorso gerarchico contro la consegna decorre:",
+   "opzioni": {
+    "A": "dalla comunicazione verbale della sanzione",
+    "B": "dalla presa d'atto del comandante di corpo",
+    "C": "dalla notificazione della sanzione",
+    "D": "dal termine dell'esecuzione della sanzione"
+   },
+   "corretta": "C",
+   "spiegazione": "Il termine di trenta giorni (art. 2 D.P.R. 1199/1971) decorre dalla notificazione o comunicazione in via amministrativa, cioè scritta, o dalla piena conoscenza; non dalla comunicazione verbale immediata, che rende esecutiva la sanzione. Per il richiamo le due possono coincidere.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 311"
+   ],
+   "trappole": [
+    "variante-minima",
+    "distinzione"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E006",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2",
+   "tipo": "termini",
+   "difficolta": 4,
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "Il ricorso gerarchico si propone entro 30 giorni",
+    "B": "Il ricorso gerarchico si decide entro 90 giorni",
+    "C": "Il ricorso al TAR si propone entro 90 giorni",
+    "D": "Il ricorso straordinario si propone entro 120 giorni"
+   },
+   "corretta": "C",
+   "spiegazione": "Il ricorso al TAR si propone entro 60 giorni (art. 29 c.p.a.); novanta giorni è il termine di decisione del ricorso gerarchico (art. 1046, co. 1, lett. h), n. 8, TUROM; art. 6 D.P.R. 1199/1971). Corretti i 30 giorni del ricorso gerarchico (art. 2) e i 120 del ricorso straordinario (art. 9).",
+   "riferimenti": [
+    "D.Lgs. 104/2010 art. 29",
+    "D.P.R. 1199/1971 artt. 2, 6, 9",
+    "TUROM art. 1046, co. 1, lett. h), n. 8"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "negativa",
+    "affermazioni"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E007",
+   "argomento": "riesame",
+   "sinossi": "IX.3",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "L'istanza di riesame di una sanzione di corpo:",
+   "opzioni": {
+    "A": "si propone all'autorità superiore entro 30 giorni",
+    "B": "si propone alla stessa autorità in qualunque tempo",
+    "C": "si propone alla stessa autorità entro 30 giorni",
+    "D": "si propone all'autorità superiore in qualunque tempo"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1365 COM: in qualunque tempo, alla stessa autorità che ha emesso il provvedimento, in via gerarchica, se sopravvengono nuove prove. All'autorità superiore, entro trenta giorni, si propone il ricorso gerarchico: le opzioni combinano gli elementi dei due istituti.",
+   "riferimenti": [
+    "COM art. 1365, co. 1 e 3",
+    "D.P.R. 1199/1971 art. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "istituto-vicino"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E008",
+   "argomento": "riesame",
+   "sinossi": "IX.3.b",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Il limite temporale all'istanza di riesame è dato:",
+   "opzioni": {
+    "A": "dalla cessazione degli effetti della sanzione",
+    "B": "dalla decisione del ricorso gerarchico",
+    "C": "dalla decorrenza di trenta giorni dalla notificazione",
+    "D": "dall'esecuzione completa della sanzione"
+   },
+   "corretta": "A",
+   "spiegazione": "L'istanza si propone «in qualunque tempo» (art. 1365, co. 1, COM), ma presuppone un interesse attuale: non vi è più interesse quando della sanzione sono cessati gli effetti (art. 1369) o la sanzione è stata annullata. Né la decisione del ricorso gerarchico né l'esecuzione completa la precludono.",
+   "riferimenti": [
+    "COM art. 1365, co. 1",
+    "COM art. 1369"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Sinossi p. 321"
+   ],
+   "trappole": [
+    "istituto-vicino",
+    "posizione-docente"
+   ],
+   "test_vernice": true,
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E009",
+   "argomento": "riesame",
+   "sinossi": "IX.3.b",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "Le nuove prove dell'istanza di riesame devono essere tali da far ritenere applicabile:",
+   "opzioni": {
+    "A": "una sanzione minore o annullare il provvedimento per illegittimità",
+    "B": "una sanzione diversa o dichiarare il proscioglimento dall'addebito",
+    "C": "una sanzione minore o dichiarare il proscioglimento dall'addebito",
+    "D": "una sanzione minore, mai il proscioglimento"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 1365, co. 1, COM: sanzione «minore» o proscioglimento dall'addebito. «Diversa» aprirebbe alla riforma in peggio, vietata (art. 1371 COM); i vizi di legittimità si fanno valere con il ricorso gerarchico o, d'ufficio, con l'annullamento ex art. 1372.",
+   "riferimenti": [
+    "COM art. 1365, co. 1",
+    "COM art. 1371"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "nome-esatto"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E010",
+   "argomento": "riesame",
+   "sinossi": "IX.3.b",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Contro la decisione sul riesame è ammesso ricorso gerarchico",
+    "B": "La nuova linea difensiva è una nuova prova ai fini del riesame",
+    "C": "L'istanza di riesame sospende l'esecuzione della consegna",
+    "D": "L'istanza di riesame si rivolge al superiore di chi ha punito"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1365, co. 4, COM: contro la decisione sull'istanza il militare può proporre ricorso gerarchico ai sensi dell'art. 1366. L'istanza non sospende l'esecuzione (co. 2); la nuova linea difensiva o la nuova valutazione dei fatti non è una nuova prova; l'istanza va alla stessa autorità che ha punito (co. 3).",
+   "riferimenti": [
+    "COM art. 1365"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "affermazioni",
+    "istituto-vicino"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E011",
+   "argomento": "riesame",
+   "sinossi": "IX.3.b",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "domanda": "Secondo il Consiglio di Stato, la prova che l'incolpato poteva far acquisire nel procedimento:",
+   "opzioni": {
+    "A": "è sempre nuova prova, se non fu acquisita",
+    "B": "è nuova prova solo se decisiva",
+    "C": "è nuova prova se prodotta entro novanta giorni",
+    "D": "non è nuova prova ai fini del riesame"
+   },
+   "corretta": "D",
+   "spiegazione": "Cons. Stato, sez. II, n. 9051/2022 (e sez. I, parere n. 50/2024): l'acquisizione tardiva di prove che si potevano formare nel procedimento, al quale la parte si sia sottratta o al cui esito abbia prestato acquiescenza, non consente di riaprirlo. La nuova prova deve anche essere dirimente, ma prima ancora sopravvenuta. In aula si è sostenuto che il comandante, preso atto di una prova decisiva, debba comunque valutarla (ed eventualmente annullare in autotutela).",
+   "riferimenti": [
+    "Cons. Stato, sez. II, 24 ottobre 2022, n. 9051",
+    "Cons. Stato, sez. I, parere 22 gennaio 2024, n. 50"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "premessa-vera",
+    "posizione-docente"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E012",
+   "argomento": "riesame",
+   "sinossi": "IX.3.c",
+   "tipo": "termini",
+   "difficolta": 4,
+   "domanda": "L'istanza di riesame deve essere decisa entro:",
+   "opzioni": {
+    "A": "30 giorni",
+    "B": "60 giorni",
+    "C": "6 mesi",
+    "D": "90 giorni"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1046, co. 1, lett. h), n. 7, TUROM: 90 giorni. Sei mesi è il termine della decisione sulla cessazione degli effetti (art. 1369, co. 2, COM); trenta giorni il termine per proporre il ricorso gerarchico.",
+   "riferimenti": [
+    "TUROM art. 1046, co. 1, lett. h), n. 7"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "istituto-vicino"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E013",
+   "argomento": "riesame",
+   "sinossi": "IX.3.c",
+   "tipo": "caso_pratico",
+   "difficolta": 4,
+   "domanda": "Punito con 5 giorni di consegna, il militare chiede il riesame. L'autorità:",
+   "opzioni": {
+    "A": "può infliggere 7 giorni se le nuove prove aggravano il fatto",
+    "B": "deve sentire la commissione prima di decidere",
+    "C": "può solo confermare, ridurre o prosciogliere",
+    "D": "può infliggere la consegna di rigore con nuova contestazione"
+   },
+   "corretta": "C",
+   "spiegazione": "Divieto di ultra petita e di riforma in peius: l'art. 1365 consente soltanto una sanzione minore o il proscioglimento e l'art. 1371 COM vieta di punire lo stesso fatto con sanzioni di specie diversa, salvo quanto previsto dagli artt. 1365 e 1366. La commissione di disciplina interviene solo nel procedimento per la consegna di rigore.",
+   "riferimenti": [
+    "COM art. 1365, co. 1",
+    "COM art. 1371"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "premessa-vera",
+    "assoluti"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E014",
+   "argomento": "riesame",
+   "sinossi": "IX.3.c",
+   "tipo": "competenza",
+   "difficolta": 4,
+   "domanda": "Il comandante che ha punito è stato trasferito. L'istanza di riesame va:",
+   "opzioni": {
+    "A": "sempre al comandante pro tempore dello stesso comando",
+    "B": "all'ufficiale che ha punito, presso la nuova sede di servizio",
+    "C": "al comandante di corpo, per incompetenza sopravvenuta",
+    "D": "al superiore del comando, come ricorso gerarchico"
+   },
+   "corretta": "A",
+   "spiegazione": "L'autorità dell'art. 1365, co. 3, COM è l'organo, non la persona fisica: l'istanza va al comandante pro tempore. Non vi è incompetenza sopravvenuta né conversione in ricorso gerarchico.",
+   "riferimenti": [
+    "COM art. 1365, co. 3"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 113"
+   ],
+   "trappole": [
+    "distinzione"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E015",
+   "argomento": "sospensione-condono",
+   "sinossi": "IX.4",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Il condono cancella la trascrizione della sanzione",
+    "B": "Il condono può essere chiesto dal singolo militare",
+    "C": "La sospensione si applica anche alle sanzioni di stato",
+    "D": "Il condono estingue solo l'esecuzione della sanzione"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1368, co. 3, COM: il condono non comporta la cancellazione della trascrizione; estingue l'esecuzione residua. È collettivo e rimesso al libero apprezzamento dell'autorità; sospensione e condono riguardano solo consegna e consegna di rigore, non le sanzioni di stato.",
+   "riferimenti": [
+    "COM art. 1368"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "affermazioni",
+    "assoluti"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E016",
+   "argomento": "sospensione-condono",
+   "sinossi": "IX.4.c",
+   "tipo": "competenza",
+   "difficolta": 4,
+   "domanda": "Il condono per la festa d'Arma spetta al:",
+   "opzioni": {
+    "A": "Comandante Generale",
+    "B": "Ministro della difesa",
+    "C": "comandante di corpo",
+    "D": "Capo di Stato Maggiore della Difesa"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1368, co. 2, COM: per la festa d'Arma il Capo di stato maggiore di Forza armata o il Comandante generale; il Ministro per particolari ricorrenze; il comandante di corpo per la festa del corpo. Il Capo di Stato Maggiore della Difesa non è previsto.",
+   "riferimenti": [
+    "COM art. 1368, co. 2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "istituto-vicino",
+    "nome-esatto"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E017",
+   "argomento": "sospensione-condono",
+   "sinossi": "IX.4.b",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "La sospensione dell'esecuzione della consegna è disposta:",
+   "opzioni": {
+    "A": "dal comandante di corpo, per motivi di servizio",
+    "B": "dall'autorità che l'ha inflitta, anche per esigenze private",
+    "C": "dall'autorità che l'ha inflitta, solo per motivi di servizio",
+    "D": "dal Ministro, in occasione di particolari ricorrenze"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1368, co. 1, COM: l'autorità che ha inflitto la consegna o la consegna di rigore può sospenderne l'esecuzione, per il tempo strettamente necessario, sia per concrete e motivate esigenze private, sia per motivi di servizio. Le «particolari ricorrenze» sono l'occasione del condono del Ministro.",
+   "riferimenti": [
+    "COM art. 1368, co. 1-2"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "assoluti",
+    "istituto-vicino"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E018",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.1",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Il procedimento disciplinare di corpo si estingue:",
+   "opzioni": {
+    "A": "per inerzia di 90 giorni",
+    "B": "solo per il decesso dell'incolpato",
+    "C": "per la cessazione dal servizio",
+    "D": "per il condono"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1374 COM: il decesso dell'incolpato estingue il procedimento disciplinare. L'estinzione per 90 giorni senza attività è dell'art. 1392, co. 4, COM, che regola il procedimento di stato. Il procedimento di corpo deve concludersi con la punizione o con l'archiviazione.",
+   "riferimenti": [
+    "COM art. 1374",
+    "COM art. 1392, co. 4"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "istituto-vicino",
+    "posizione-docente"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E019",
+   "argomento": "esecuzione-sanzioni",
+   "sinossi": "V.5",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Il militare punito che non sia stato espressamente dispensato:",
+   "opzioni": {
+    "A": "si presenta al superiore che lo ha punito, prima di iniziarla",
+    "B": "si presenta al comandante di corpo, ultimata la punizione, per il consuntivo",
+    "C": "si presenta sempre al superiore che lo ha punito, ultimata la punizione",
+    "D": "non ha alcun obbligo di presentarsi, salvo ordine scritto del superiore"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 1367 COM: tutti i militari, ultimata la punizione, sono presentati al superiore che l'ha inflitta, se non ne sono espressamente dispensati; il giorno e l'ora sono stabiliti da quell'autorità. È un consuntivo etico, non un adempimento verso il comandante di corpo.",
+   "riferimenti": [
+    "COM art. 1367"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "assoluti"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E020",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "La «cancellazione» delle sanzioni di corpo si chiama correttamente:",
+   "opzioni": {
+    "A": "condono",
+    "B": "estinzione della sanzione",
+    "C": "riabilitazione militare",
+    "D": "cessazione degli effetti"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1369 COM: cessazione degli effetti delle sanzioni disciplinari di corpo; «cancellazione» è improprio. Il condono estingue l'esecuzione (art. 1368); la riabilitazione militare è istituto del diritto penale militare; «estinzione della sanzione» non è il nome dell'istituto.",
+   "riferimenti": [
+    "COM art. 1369",
+    "COM art. 1368"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "nome-esatto",
+    "posizione-docente"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E021",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "La cessazione degli effetti si chiede dopo due anni solari",
+    "B": "La cessazione degli effetti opera ex nunc",
+    "C": "La cessazione degli effetti non riguarda il richiamo",
+    "D": "I pareri della linea gerarchica non sono vincolanti"
+   },
+   "corretta": "A",
+   "spiegazione": "Occorrono almeno due anni di servizio dalla comunicazione della punizione, di servizio effettivamente prestato (art. 1369, co. 1, COM; circolare DGPM del 5.12.2022, par. 4), non due anni solari: è la causa più frequente del contenzioso. Le altre affermazioni sono corrette: il richiamo non è trascritto, l'efficacia è esclusa per il passato (co. 3), i pareri sono obbligatori ma non vincolanti.",
+   "riferimenti": [
+    "COM art. 1369",
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022, par. 4"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "negativa",
+    "variante-minima",
+    "posizione-docente"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E022",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5",
+   "tipo": "termini",
+   "difficolta": 4,
+   "domanda": "Sull'istanza di cessazione degli effetti si decide entro:",
+   "opzioni": {
+    "A": "90 giorni",
+    "B": "45 giorni",
+    "C": "6 mesi",
+    "D": "2 anni"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 1369, co. 2, COM: sei mesi dalla presentazione (180 giorni nel TUROM). Quarantacinque giorni è il termine entro cui, per la circolare, la pratica istruita deve giungere alla Direzione generale; novanta giorni il termine del riesame; due anni il periodo di servizio richiesto per presentare l'istanza.",
+   "riferimenti": [
+    "COM art. 1369, co. 2",
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022, par. 6"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "istituto-vicino"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E023",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.b",
+   "tipo": "competenza",
+   "difficolta": 4,
+   "domanda": "L'istanza di cessazione degli effetti di un carabiniere scelto è decisa:",
+   "opzioni": {
+    "A": "dal CGA",
+    "B": "dalla DGPM",
+    "C": "dal Comandante di Legione",
+    "D": "dal Comandante di Corpo"
+   },
+   "corretta": "A",
+   "spiegazione": "La circolare DGPM del 5.12.2022 (par. 2) esclude dal proprio ambito gli appartenenti al ruolo degli appuntati e carabinieri, per i quali è competente il Comando Generale dell'Arma (art. 1040 TUROM). Per ufficiali e ispettori decide la Direzione generale per il personale militare; i comandanti di corpo e di legione esprimono pareri.",
+   "riferimenti": [
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022, par. 2",
+    "TUROM art. 1040"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "distinzione",
+    "nome-esatto"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E024",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.c",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "In caso di accoglimento dell'istanza di cessazione degli effetti:",
+   "opzioni": {
+    "A": "le annotazioni sono eliminate con effetto ex nunc",
+    "B": "la sanzione è annullata con effetto ex tunc",
+    "C": "le annotazioni restano, barrate e non valutabili",
+    "D": "la sanzione si considera condonata"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1369, co. 3, COM: le annotazioni sono eliminate dalla documentazione personale, esclusa ogni efficacia retroattiva. La barratura in rosso era la prassi superata; oggi la circolare impone la distruzione dei documenti e la cancellazione delle tracce informatiche. L'effetto ex tunc è proprio dell'annullamento.",
+   "riferimenti": [
+    "COM art. 1369, co. 3",
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022, par. 9"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "regola-superata",
+    "variante-minima"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E025",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.c",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "domanda": "Davanti a pareri contrastanti sulla cessazione degli effetti, l'amministrazione:",
+   "opzioni": {
+    "A": "segue il parere dell'autorità più elevata in grado",
+    "B": "deve chiedere un nuovo parere al comandante di corpo",
+    "C": "segue i pareri contrari, per prudenza",
+    "D": "deve motivare perché si conforma agli uni e non agli altri"
+   },
+   "corretta": "D",
+   "spiegazione": "TAR Calabria, sez. staccata di Reggio Calabria, 12 gennaio 2026, n. 11: l'amministrazione che si trova di fronte a pareri contrastanti deve esternare le ragioni della scelta; è illegittimo il diniego che richiama solo i pareri contrari. In aula: in caso di pareri discordanti vi è un obbligo di motivazione rafforzata.",
+   "riferimenti": [
+    "TAR Calabria-Reggio Calabria, 12 gennaio 2026, n. 11"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "posizione-docente",
+    "premessa-vera"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E026",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Contro le sanzioni disciplinari di stato non è ammesso ricorso gerarchico perché:",
+   "opzioni": {
+    "A": "sono adottate su parere vincolante della commissione",
+    "B": "sono atti definitivi di un dirigente generale",
+    "C": "il D.P.R. 1199/1971 esclude i militari",
+    "D": "sono impugnabili con l'istanza di riesame"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 16, co. 4, D.Lgs. 165/2001: gli atti dei dirigenti di uffici dirigenziali generali non sono suscettibili di ricorso gerarchico; le sanzioni di stato, adottate dal Direttore generale per il personale militare, sono atti definitivi. Il ricorso gerarchico è ammesso contro atti non definitivi (art. 1 D.P.R. 1199/1971); l'istanza di riesame riguarda solo le sanzioni di corpo.",
+   "riferimenti": [
+    "D.Lgs. 165/2001 art. 16, co. 4",
+    "D.P.R. 1199/1971 art. 1"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "rinvio",
+    "premessa-vera"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E027",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "domanda": "Al TAR, contro il rigetto del ricorso gerarchico, i motivi non dedotti in sede gerarchica sono:",
+   "opzioni": {
+    "A": "sempre ammissibili, perché il giudizio è autonomo",
+    "B": "ammissibili, se riguardano vizi di sola legittimità",
+    "C": "inammissibili, se il termine contro l'atto originario è scaduto",
+    "D": "ammissibili, se proposti con motivi aggiunti"
+   },
+   "corretta": "C",
+   "spiegazione": "Orientamento consolidato (Cons. Stato, sez. II, 23 giugno 2025, n. 5457): sono inammissibili i motivi nuovi non proposti nella sede gerarchica, a meno che il termine per impugnare l'originario provvedimento non sia ancora decorso. È il «divieto di nova» richiamato in aula: il ricorso gerarchico va scritto completo.",
+   "riferimenti": [
+    "Cons. Stato, sez. II, 23 giugno 2025, n. 5457"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "posizione-docente",
+    "assoluti"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E028",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "procedura",
+   "difficolta": 4,
+   "domanda": "Il superiore per il cui tramite è proposto il ricorso gerarchico lo inoltra:",
+   "opzioni": {
+    "A": "con parere motivato",
+    "B": "al comandante di corpo",
+    "C": "previo esame di ricevibilità",
+    "D": "senza pareri o commenti"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1366 COM: lo inoltra sollecitamente, senza pareri o commenti, all'autorità gerarchica immediatamente superiore a quella che ha inflitto la sanzione. I pareri motivati caratterizzano invece l'istanza di cessazione degli effetti.",
+   "riferimenti": [
+    "COM art. 1366"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "istituto-vicino",
+    "nome-esatto"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E029",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "confronto",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Il ricorso straordinario ammette motivi di merito",
+    "B": "Il ricorso straordinario richiede il patrocinio di un avvocato",
+    "C": "Il ricorso straordinario è sempre alternativo al ricorso al TAR",
+    "D": "Il ricorso straordinario è appellabile al Consiglio di Stato"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 8 D.P.R. 1199/1971: il ricorso straordinario è ammesso per soli motivi di legittimità e non è ammesso se lo stesso interessato ha impugnato l'atto davanti al giudice: i due rimedi sono alternativi. Non richiede il patrocinio obbligatorio di un avvocato e non è appellabile (salva la revocazione).",
+   "riferimenti": [
+    "D.P.R. 1199/1971 artt. 8, 14, 15"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "affermazioni",
+    "istituto-vicino"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E030",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Il militare punito che chiede l'accesso alla nota esplicativa:",
+   "opzioni": {
+    "A": "esercita un diritto, e il comando di corpo deve consegnarla",
+    "B": "può ottenerla solo con il ricorso al TAR",
+    "C": "commette un atto di insubordinazione",
+    "D": "non può ottenerla, trattandosi di atto interno"
+   },
+   "corretta": "A",
+   "spiegazione": "La nota esplicativa, pur non facendo parte del procedimento disciplinare, è accessibile ai fini della difesa: chiederla non è insubordinazione e il comando di corpo è tenuto a consegnarla. Per questo va redatta pensando che prima o poi la leggerà l'interessato.",
+   "riferimenti": [
+    "TUROM art. 726",
+    "L. 241/1990 art. 22"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "posizione-docente",
+    "premessa-vera"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E031",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.a",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "Il ricorso gerarchico è disciplinato, in via generale, dal:",
+   "opzioni": {
+    "A": "D.P.R. 1199/1971",
+    "B": "D.Lgs. 104/2010",
+    "C": "D.P.R. 90/2010",
+    "D": "L. 1034/1971"
+   },
+   "corretta": "A",
+   "spiegazione": "Il ricorso gerarchico è rimedio a carattere generale disciplinato dal D.P.R. 24 novembre 1971, n. 1199 (artt. 1-6); per le sanzioni di corpo integrano gli artt. 1363, 1364 e 1366 COM. Il D.Lgs. 104/2010 è il codice del processo amministrativo; il D.P.R. 90/2010 è il TUROM; la L. 1034/1971 ha istituito i TAR.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 artt. 1-6",
+    "COM artt. 1363-1366"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "estremi",
+    "nome-esatto"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E032",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "Il «ricorso straordinario al Presidente della Repubblica» ha mutato denominazione con il:",
+   "opzioni": {
+    "A": "D.Lgs. 104/2010",
+    "B": "L. 69/2009",
+    "C": "D.L. 19/2026",
+    "D": "D.P.R. 1199/1971"
+   },
+   "corretta": "C",
+   "spiegazione": "Il D.L. 19 febbraio 2026, n. 19 (conv. L. 50/2026) ha introdotto il «ricorso straordinario», deciso con decreto del Presidente del Consiglio di Stato. La L. 69/2009 aveva reso vincolante il parere del Consiglio di Stato; il D.P.R. 1199/1971 è il testo che disciplina l'istituto; il D.Lgs. 104/2010 è il codice del processo amministrativo.",
+   "riferimenti": [
+    "D.L. 19 febbraio 2026, n. 19, art. 6",
+    "D.P.R. 1199/1971 art. 14"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "estremi",
+    "regola-superata"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E033",
+   "argomento": "riesame",
+   "sinossi": "IX.3.b",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "domanda": "Ha escluso dal riesame le prove acquisibili già nel procedimento:",
+   "opzioni": {
+    "A": "TAR Reggio Calabria 11/2026",
+    "B": "CdS 880/2018",
+    "C": "CdS 5457/2025",
+    "D": "CdS 9051/2022"
+   },
+   "corretta": "D",
+   "spiegazione": "Cons. Stato, sez. II, 24 ottobre 2022, n. 9051: l'acquisizione tardiva di prove che si potevano formare nel procedimento non consente di riaprirlo. Le altre sono pronunce vere su temi vicini: n. 880/2018 (previo ricorso gerarchico), n. 5457/2025 (motivi nuovi dopo il ricorso gerarchico), TAR Reggio Calabria n. 11/2026 (pareri contrastanti sulla cessazione degli effetti).",
+   "riferimenti": [
+    "Cons. Stato, sez. II, 24 ottobre 2022, n. 9051"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "estremi",
+    "istituto-vicino"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E034",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "Che gli atti dei dirigenti generali non siano soggetti a ricorso gerarchico è stabilito dal:",
+   "opzioni": {
+    "A": "D.Lgs. 66/2010",
+    "B": "D.Lgs. 165/2001",
+    "C": "L. 241/1990",
+    "D": "D.P.R. 90/2010"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 16, co. 4, D.Lgs. 30 marzo 2001, n. 165: gli atti dei dirigenti preposti al vertice dell'amministrazione e dei dirigenti di uffici dirigenziali generali non sono suscettibili di ricorso gerarchico. Per questo le sanzioni di stato, adottate dal Direttore generale per il personale militare, si impugnano solo davanti al TAR o con ricorso straordinario.",
+   "riferimenti": [
+    "D.Lgs. 165/2001 art. 16, co. 4"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "estremi",
+    "rinvio"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E035",
+   "argomento": "sospensione-condono",
+   "sinossi": "IX.4",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "La sospensione riguarda la consegna e la consegna di rigore",
+    "B": "Il condono riguarda la consegna e la consegna di rigore in esecuzione",
+    "C": "Il condono riguarda tutte le sanzioni di corpo trascritte",
+    "D": "Le sanzioni di stato non sono condonabili"
+   },
+   "corretta": "C",
+   "spiegazione": "Il condono (art. 1368, co. 2, COM) riguarda solo la consegna e la consegna di rigore in corso di esecuzione, non tutte le sanzioni trascritte: le annotazioni si eliminano con la cessazione degli effetti (art. 1369). Corrette le altre: la sospensione riguarda le stesse due sanzioni (co. 1), e sospensione e condono non operano per le sanzioni di stato.",
+   "riferimenti": [
+    "COM art. 1368",
+    "COM art. 1369"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "negativa",
+    "variante-minima",
+    "istituto-vicino"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E036",
+   "argomento": "riesame",
+   "sinossi": "IX.3.a",
+   "tipo": "confronto",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Riesame e ricorso gerarchico vanno entrambi alla stessa autorità",
+    "B": "Il riesame va all'autorità superiore, il ricorso gerarchico alla stessa",
+    "C": "Riesame e ricorso gerarchico vanno entrambi all'autorità superiore",
+    "D": "Il riesame va alla stessa autorità, il ricorso gerarchico a quella superiore"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1365, co. 3, COM: l'istanza di riesame va alla stessa autorità che ha emesso il provvedimento. Art. 1366 COM: il ricorso gerarchico va all'autorità immediatamente superiore, per il tramite di quella che ha punito.",
+   "riferimenti": [
+    "COM art. 1365, co. 3",
+    "COM art. 1366"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "affermazioni"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E037",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5.c",
+   "tipo": "confronto",
+   "difficolta": 4,
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "Il condono non cancella la trascrizione della sanzione",
+    "B": "La cessazione degli effetti ha efficacia retroattiva",
+    "C": "La cessazione degli effetti elimina le annotazioni della sanzione",
+    "D": "L'annullamento elimina anche gli effetti passati della sanzione"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1369, co. 3, COM: le annotazioni sono eliminate, «esclusa peraltro ogni efficacia retroattiva». L'efficacia retroattiva è propria dell'annullamento; il condono lascia la trascrizione (art. 1368, co. 3).",
+   "riferimenti": [
+    "COM art. 1369, co. 3",
+    "COM art. 1368, co. 3"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "negativa",
+    "variante-minima",
+    "distinzione"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E038",
+   "argomento": "cessazione-effetti",
+   "sinossi": "IX.5",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "La circolare applicativa sulla cessazione degli effetti oggi vigente è del:",
+   "opzioni": {
+    "A": "22 aprile 2021",
+    "B": "26 settembre 2014",
+    "C": "5 dicembre 2022",
+    "D": "18 novembre 2026"
+   },
+   "corretta": "C",
+   "spiegazione": "La circolare della Direzione generale per il personale militare prot. M_D AB05933 REG2022 0725054 del 5 dicembre 2022, in vigore dal 1° gennaio 2023, ha abrogato la circolare del 26 settembre 2014 e l'Appendice II della Guida tecnica 7ª ed. (circolare del 22 aprile 2021). Il 18 novembre 2026 è stata approvata la 9ª ed. della Guida tecnica, che la riproduce in Appendice II. In aula era stata datata, con riserva, al 2023.",
+   "riferimenti": [
+    "circ. DGPM M_D AB05933 REG2022 0725054 del 5.12.2022"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "estremi",
+    "regola-superata"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E039",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2",
+   "tipo": "termini",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Il ricorso gerarchico si propone entro 60 giorni dalla notificazione",
+    "B": "Il ricorso gerarchico si decide entro 90 giorni",
+    "C": "Il ricorso al TAR si propone entro 120 giorni dal rigetto",
+    "D": "Il ricorso straordinario si propone entro 60 giorni dal silenzio-rigetto"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1046, co. 1, lett. h), n. 8, TUROM e art. 6 D.P.R. 1199/1971: il ricorso gerarchico si decide entro 90 giorni. Si propone entro 30 giorni (art. 2); il ricorso al TAR entro 60 (art. 29 c.p.a.); il ricorso straordinario entro 120 (art. 9): i distrattori scambiano i termini.",
+   "riferimenti": [
+    "TUROM art. 1046, co. 1, lett. h), n. 8",
+    "D.P.R. 1199/1971 artt. 2, 6, 9",
+    "D.Lgs. 104/2010 art. 29"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "affermazioni",
+    "variante-minima"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E040",
+   "argomento": "esecuzione-sanzioni",
+   "sinossi": "V.5",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Il condono può essere concesso individualmente per meriti di servizio",
+    "B": "La presentazione del punito è dovuta solo se ordinata dal comandante di corpo",
+    "C": "La sospensione della consegna è sempre disposta su istanza del punito",
+    "D": "La presentazione del punito è dovuta, salvo dispensa espressa"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1367 COM: il punito è presentato al superiore che ha inflitto la sanzione, se non ne è espressamente dispensato. La sospensione può essere anche d'ufficio, per motivi di servizio (art. 1368, co. 1); il condono è solo collettivo (co. 2).",
+   "riferimenti": [
+    "COM artt. 1367-1368"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "affermazioni",
+    "assoluti"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E041",
+   "argomento": "riesame",
+   "sinossi": "IX.3.c",
+   "tipo": "procedura",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "L'istanza di riesame priva di nuove prove va respinta nel merito",
+    "B": "L'istanza di riesame priva di nuove prove è inammissibile",
+    "C": "L'istanza di riesame priva di nuove prove vale come ricorso gerarchico",
+    "D": "L'istanza di riesame priva di nuove prove è improcedibile"
+   },
+   "corretta": "B",
+   "spiegazione": "In mancanza di nuove prove l'istanza non poteva essere proposta: è inammissibile e non va decisa nel merito, così che l'impugnazione resti limitata alla proponibilità. L'improcedibilità riguarda la mancata sanatoria di un'irregolarità o la sopravvenuta carenza di interesse; l'istanza non si converte in ricorso gerarchico.",
+   "riferimenti": [
+    "COM art. 1365",
+    "Cons. Stato, sez. I, parere 22 gennaio 2024, n. 50"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)",
+    "Guida tecnica 9ª ed. p. 113"
+   ],
+   "trappole": [
+    "variante-minima",
+    "nome-esatto",
+    "affermazioni"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E042",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "Il D.P.R. 1199/1971 disciplina il ricorso gerarchico",
+    "B": "Il D.P.R. 90/2010 disciplina il ricorso straordinario",
+    "C": "Il D.Lgs. 165/2001 esclude il ricorso gerarchico contro gli atti dei dirigenti generali",
+    "D": "Il D.Lgs. 104/2010 disciplina il ricorso al TAR"
+   },
+   "corretta": "B",
+   "spiegazione": "Il ricorso straordinario è disciplinato dal capo III del D.P.R. 1199/1971 (artt. 8-15), come novellato dal D.L. 19/2026; il D.P.R. 90/2010 è il TUROM, che per i ricorsi fissa solo i termini di decisione (art. 1046). Corrette le altre: D.P.R. 1199/1971 per il ricorso gerarchico (capo I), D.Lgs. 104/2010 (codice del processo amministrativo), art. 16, co. 4, D.Lgs. 165/2001.",
+   "riferimenti": [
+    "D.P.R. 1199/1971",
+    "D.Lgs. 104/2010",
+    "D.Lgs. 165/2001 art. 16, co. 4"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "negativa",
+    "estremi",
+    "affermazioni"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E043",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "CdS 880/2018 riguarda il previo ricorso gerarchico",
+    "B": "CdS 880/2018 riguarda le nuove prove del riesame",
+    "C": "CdS 9051/2022 riguarda il previo ricorso gerarchico",
+    "D": "CdS 5457/2025 riguarda la cessazione degli effetti"
+   },
+   "corretta": "A",
+   "spiegazione": "Cons. Stato, sez. IV, n. 880/2018: il previo ricorso gerarchico è condizione di proponibilità del ricorso al giudice. La n. 9051/2022 (sez. II) riguarda le nuove prove dell'istanza di riesame; la n. 5457/2025 (sez. II) i motivi nuovi non dedotti in sede gerarchica. Sulla cessazione degli effetti v. TAR Reggio Calabria n. 11/2026.",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 12 febbraio 2018, n. 880",
+    "Cons. Stato, sez. II, 24 ottobre 2022, n. 9051",
+    "Cons. Stato, sez. II, 23 giugno 2025, n. 5457"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "estremi",
+    "variante-minima",
+    "affermazioni"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L16-E044",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "termini",
+   "difficolta": 4,
+   "domanda": "Il ricorso gerarchico contro la sanzione di corpo si propone:",
+   "opzioni": {
+    "A": "entro 90 giorni all'autorità immediatamente superiore",
+    "B": "entro 30 giorni alla stessa autorità che ha punito",
+    "C": "entro 60 giorni all'autorità immediatamente superiore",
+    "D": "entro 30 giorni all'autorità immediatamente superiore"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 2 D.P.R. 1199/1971 e art. 1366 COM: trenta giorni, perentori, all'autorità immediatamente superiore a quella che ha punito (per il tramite di questa). Alla stessa autorità si rivolge l'istanza di riesame; sessanta giorni è il termine del ricorso al TAR, novanta quello della decisione del ricorso gerarchico.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 2",
+    "COM art. 1366"
+   ],
+   "fonti": [
+    "lezione 16 (5.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "istituto-vicino"
+   ],
+   "lezione": 16,
+   "data_lezione": "2026-12-05"
   }
  ]
 }
