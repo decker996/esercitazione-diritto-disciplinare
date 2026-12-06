@@ -1,7 +1,7 @@
 {
  "materia": "Diritto Disciplinare",
- "aggiornata": "2026-11-27",
- "totale": 1852,
+ "aggiornata": "2026-12-06",
+ "totale": 2005,
  "argomenti": [
   {
    "slug": "diritto-disciplinare",
@@ -139,6 +139,18 @@
    "slug": "illecito-nozione",
    "titolo": "L'illecito disciplinare",
    "descrizione": "natura, illecito penale militare e disciplinare, fonti, classificazione (IV.1)",
+   "parte": "IV – L'illecito disciplinare"
+  },
+  {
+   "slug": "illecito-circostanze",
+   "titolo": "Circostanze dell'illecito",
+   "descrizione": "circostanze dell'illecito disciplinare (IV.5)",
+   "parte": "IV – L'illecito disciplinare"
+  },
+  {
+   "slug": "illecito-concorso",
+   "titolo": "Concorso di illeciti e di persone",
+   "descrizione": "concorso di illeciti e concorso di persone (IV.6-7)",
    "parte": "IV – L'illecito disciplinare"
   },
   {
@@ -50315,6 +50327,3986 @@
    ],
    "lezione": 14,
    "data_lezione": "2026-11-27"
+  },
+  {
+   "id": "DD-L15-001",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "normativo",
+   "difficolta": 1,
+   "domanda": "Secondo l'art. 1355, co. 1, COM, le sanzioni disciplinari sono commisurate:",
+   "opzioni": {
+    "A": "al tipo di mancanza commessa e alla gravità della stessa",
+    "B": "al grado del manchevole e al danno arrecato all'amministrazione",
+    "C": "alla durata del procedimento e al numero dei precedenti disciplinari",
+    "D": "all'eco esterna del fatto e alla qualifica dell'autorità che punisce"
+   },
+   "corretta": "A",
+   "spiegazione": "L'art. 1355, co. 1, COM fonda i principi di proporzionalità e di gravità: la sanzione è commisurata al tipo di mancanza e alla sua gravità. Grado, età, anzianità e precedenti sono gli indici del co. 2, che servono a determinare specie e durata; il danno al servizio è un criterio dell'art. 751, co. 2, TUROM per la sola consegna di rigore.",
+   "riferimenti": [
+    "COM art. 1355, co. 1-2",
+    "TUROM art. 751, co. 2"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi p. 263"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-002",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Quale dei seguenti elementi NON è tra quelli che l'art. 1355, co. 2, COM impone di considerare nel determinare specie e durata della sanzione?",
+   "opzioni": {
+    "A": "lo stato civile e i carichi di famiglia del militare",
+    "B": "i precedenti di servizio e disciplinari del militare",
+    "C": "il grado e l'età del militare che ha mancato",
+    "D": "l'anzianità di servizio del militare che ha mancato"
+   },
+   "corretta": "A",
+   "spiegazione": "L'art. 1355, co. 2, COM elenca i precedenti di servizio e disciplinari, il grado, l'età e l'anzianità di servizio. Lo stato civile non è un indice legale: le condizioni personali possono entrare nella valutazione solo come elementi soggettivi, alla stregua di attenuanti generiche, senza giustificare qualsiasi condotta.",
+   "riferimenti": [
+    "COM art. 1355, co. 2"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-003",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Gli indici soggettivi dell'art. 1355, co. 2, COM (precedenti, grado, età, anzianità) sono definiti «neutri» perché:",
+   "opzioni": {
+    "A": "non incidono sulla specie della sanzione ma solo sulla sua durata",
+    "B": "possono condurre a una valutazione più o meno favorevole a seconda del caso",
+    "C": "si applicano solo alle sanzioni di stato e non a quelle di corpo",
+    "D": "sono facoltativi e il comandante può ometterli senza motivare"
+   },
+   "corretta": "B",
+   "spiegazione": "Gli indici soggettivi possono aggravare o attenuare: un grado elevato indica maggiore responsabilità, ma anche il carabiniere che manca subito induce una prognosi sfavorevole. Incidono su specie e durata, valgono per corpo e stato (l'art. 1355 è comune) e devono essere valutati: la loro mancata considerazione può viziare il provvedimento.",
+   "riferimenti": [
+    "COM art. 1355, co. 2"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi pp. 260-262"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-004",
+   "argomento": "illecito-circostanze",
+   "sinossi": "V.3.e",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Nell'elenco dell'art. 1355, co. 3, COM, le infrazioni «intenzionali» vanno punite con maggior rigore. Ne consegue che:",
+   "opzioni": {
+    "A": "l'infrazione disciplinare richiede sempre il dolo",
+    "B": "la colpa esclude la responsabilità se il fatto è lieve",
+    "C": "l'infrazione disciplinare può essere commessa anche per colpa",
+    "D": "l'intenzionalità rende obbligatoria la consegna di rigore"
+   },
+   "corretta": "C",
+   "spiegazione": "Se le infrazioni intenzionali sono un'aggravante, esistono anche infrazioni colpose: la responsabilità disciplinare sorge per dolo o per colpa. Davanti a una mancanza intenzionale non si fanno valutazioni al ribasso, salvo altri indici; l'intenzionalità aggrava, ma non sposta la sanzione nella consegna di rigore, che resta tassativa (art. 751 TUROM).",
+   "riferimenti": [
+    "COM art. 1355, co. 3, lett. a)"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi p. 261"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-005",
+   "argomento": "illecito-circostanze",
+   "sinossi": "V.3.e",
+   "tipo": "nozione",
+   "difficolta": 3,
+   "domanda": "L'aggravante dell'infrazione «commessa in presenza di altri militari» (art. 1355, co. 3, lett. b), COM):",
+   "opzioni": {
+    "A": "opera solo se il manchevole era consapevole della presenza altrui",
+    "B": "rileva sul piano oggettivo, anche se il manchevole non si è accorto dei presenti",
+    "C": "richiede che i presenti siano inferiori in grado al manchevole",
+    "D": "si applica solo alle infrazioni commesse durante il servizio"
+   },
+   "corretta": "B",
+   "spiegazione": "La circostanza rileva oggettivamente, per il valore dell'esempio nell'ordinamento militare, a prescindere dalla percezione del manchevole. La norma non distingue il grado dei presenti né limita l'aggravante al servizio.",
+   "riferimenti": [
+    "COM art. 1355, co. 3, lett. b)"
+   ],
+   "fonti": [
+    "Sinossi p. 261"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-006",
+   "argomento": "illecito-concorso",
+   "sinossi": "IV.7",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un maresciallo e un appuntato passeggiano entrambi con la giacca dell'uniforme sbottonata. Sotto il profilo disciplinare:",
+   "opzioni": {
+    "A": "concorrono nella stessa infrazione e l'aggravante del concorso si applica a entrambi",
+    "B": "risponde solo il maresciallo, che doveva intervenire sull'inferiore",
+    "C": "il concorso disciplinare manca, perché nessuno dei due ha voluto concorrere",
+    "D": "risponde solo l'appuntato, perché il superiore non ha concorso"
+   },
+   "corretta": "A",
+   "spiegazione": "Il concorso nell'illecito disciplinare non segue i principi penalistici: basta che sia comune la violazione di un dovere specifico (corretto uso dell'uniforme), senza dolo di concorso. L'aggravante (art. 1355, co. 3, lett. c) si applica a entrambi, in modo proporzionale; al più elevato in grado spetta la sanzione più severa (co. 4).",
+   "riferimenti": [
+    "COM art. 1355, co. 3, lett. c), e co. 4"
+   ],
+   "fonti": [
+    "Sinossi p. 261",
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-007",
+   "argomento": "illecito-concorso",
+   "sinossi": "IV.7",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un maresciallo passeggia con un appuntato che ha la giacca dell'uniforme sbottonata, senza intervenire. Sotto il profilo disciplinare:",
+   "opzioni": {
+    "A": "rispondono della stessa infrazione in concorso, con sanzione più severa al maresciallo",
+    "B": "risponde solo l'appuntato, perché il maresciallo è in regola con l'uniforme",
+    "C": "risponde solo il maresciallo, quale superiore presente al fatto e responsabile",
+    "D": "rispondono di infrazioni diverse: l'appuntato dell'uniforme, il maresciallo del mancato intervento"
+   },
+   "corretta": "D",
+   "spiegazione": "Manca la violazione comune dello stesso dovere: non c'è concorso nella stessa infrazione. L'appuntato risponde dell'uniforme in disordine, il maresciallo del mancato controllo e intervento disciplinare. L'art. 1355, co. 4, COM (sanzione più severa al più elevato in grado) presuppone il concorso nella stessa infrazione.",
+   "riferimenti": [
+    "COM art. 1355, co. 4"
+   ],
+   "fonti": [
+    "Sinossi p. 261"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-008",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "caso_pratico",
+   "difficolta": 2,
+   "domanda": "Un maresciallo capo, un brigadiere e un appuntato commettono insieme la stessa infrazione. Secondo l'art. 1355, co. 4, COM:",
+   "opzioni": {
+    "A": "si infligge a tutti la stessa sanzione, essendo identico il fatto commesso",
+    "B": "la sanzione più severa va al più anziano di servizio, qualunque sia il grado",
+    "C": "la sanzione più severa va al maresciallo capo, il più elevato in grado",
+    "D": "la sanzione più severa va a chi ha ideato e proposto la condotta"
+   },
+   "corretta": "C",
+   "spiegazione": "Nel concorso di più militari nella stessa infrazione è inflitta una sanzione più severa al più elevato in grado o, a parità di grado, al più anziano (art. 1355, co. 4, COM). Non si può dare a tutti lo stesso richiamo o rimprovero: va soppesato l'indice del grado. L'anzianità conta solo a parità di grado.",
+   "riferimenti": [
+    "COM art. 1355, co. 4"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-009",
+   "argomento": "gradualita",
+   "sinossi": "V.2.c",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "La recidiva nelle mancanze per le quali può essere inflitto il richiamo è punita:",
+   "opzioni": {
+    "A": "con il rimprovero",
+    "B": "con la consegna",
+    "C": "con la consegna di rigore",
+    "D": "con un nuovo richiamo scritto"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1360, co. 1, COM: il rimprovero punisce le lievi trasgressioni e la recidiva nelle mancanze per le quali può essere inflitto il richiamo. La recidiva nelle mancanze già sanzionate con il rimprovero porta invece alla consegna (art. 1361, co. 1, lett. b). Il richiamo è sempre verbale (art. 1358, co. 2).",
+   "riferimenti": [
+    "COM art. 1360, co. 1",
+    "COM art. 1361, co. 1, lett. b)"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-010",
+   "argomento": "gradualita",
+   "sinossi": "V.2.d",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Con la consegna è punita, tra l'altro (art. 1361, co. 1, COM):",
+   "opzioni": {
+    "A": "la recidiva nelle mancanze punibili con il richiamo",
+    "B": "ogni infrazione commessa in presenza di altri militari",
+    "C": "la violazione dei doveri previsti dall'art. 751 TUROM",
+    "D": "la recidiva nelle mancanze già sanzionate con il rimprovero"
+   },
+   "corretta": "D",
+   "spiegazione": "La consegna punisce la violazione dei doveri diversi da quelli dell'art. 751 TUROM, la recidiva nelle mancanze già sanzionate con il rimprovero e le più gravi trasgressioni (art. 1361, co. 1). La recidiva nelle mancanze da richiamo porta al rimprovero (art. 1360); le violazioni dell'art. 751 sono da consegna di rigore.",
+   "riferimenti": [
+    "COM art. 1361, co. 1",
+    "COM art. 1360, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-011",
+   "argomento": "gradualita",
+   "sinossi": "V.2.b",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "Ai fini della recidiva, del richiamo si tiene conto:",
+   "opzioni": {
+    "A": "per tutta la carriera, essendo annotato nella documentazione personale",
+    "B": "solo nel biennio successivo e solo per le mancanze punibili con il rimprovero",
+    "C": "solo nell'anno successivo e per qualsiasi infrazione disciplinare",
+    "D": "per cinque anni, salvo istanza di cessazione degli effetti"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1359, co. 3-4, COM: il richiamo non si trascrive nella documentazione personale; se ne tiene conto, limitatamente al biennio successivo, esclusivamente ai fini della recidiva nelle mancanze per le quali può essere inflitto il rimprovero.",
+   "riferimenti": [
+    "COM art. 1359, co. 3-4"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-012",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "In tema di recidiva (artt. 1355, co. 3, lett. d), e 1361, co. 1, lett. b), COM), il giudice amministrativo ha affermato che:",
+   "opzioni": {
+    "A": "opera automaticamente finché il rimprovero precedente risulta nella documentazione",
+    "B": "è irrilevante se il militare non ha chiesto la cessazione degli effetti del rimprovero",
+    "C": "non si applica in modo meccanico: vanno valutate le circostanze, come la distanza tra le condotte",
+    "D": "si applica solo se la precedente sanzione è stata inflitta dalla stessa autorità"
+   },
+   "corretta": "C",
+   "spiegazione": "TAR Lazio, sez. I-bis, 18 maggio 2022, n. 6305, ha annullato la consegna inflitta per recidiva rispetto a un rimprovero di cinque anni prima: l'amministrazione doveva considerare la distanza temporale e le autorizzazioni ottenute nel frattempo per condotte analoghe. Che il rimprovero fosse ancora annotato (nessuna istanza ex art. 1369 COM) non bastava.",
+   "riferimenti": [
+    "TAR Lazio, sez. I-bis, 18 maggio 2022, n. 6305",
+    "COM art. 1355, co. 3, lett. d)"
+   ],
+   "fonti": [
+    "repertorio della giurisprudenza"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-013",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Se il comandante omette di considerare gli indici soggettivi e le aggravanti dell'art. 1355 COM:",
+   "opzioni": {
+    "A": "il provvedimento può risultare viziato, perché la loro valutazione è obbligatoria",
+    "B": "il provvedimento resta legittimo, perché si tratta di criteri solo orientativi",
+    "C": "il vizio è sanato dalla notifica senza osservazioni del militare",
+    "D": "il provvedimento è nullo e la sanzione non può più essere inflitta"
+   },
+   "corretta": "A",
+   "spiegazione": "Indici soggettivi e aggravanti devono essere tenuti presenti nell'irrogazione: la loro mancata o scorretta valutazione può comportare un vizio di legittimità (annullabilità, non nullità). Per questo conviene rileggere l'art. 1355 prima di decidere ed esplicitare nel provvedimento, con la formula «e in particolare…», gli aspetti decisivi.",
+   "riferimenti": [
+    "COM art. 1355"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi p. 262"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-014",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "normativo",
+   "difficolta": 1,
+   "domanda": "Se deve essere adottato un provvedimento disciplinare riguardante più trasgressioni commesse da un militare, anche in tempi diversi (art. 1355, co. 5, COM):",
+   "opzioni": {
+    "A": "si infliggono tante punizioni quante sono le trasgressioni, da scontare di seguito",
+    "B": "si infligge la sanzione prevista per la più lieve, aumentata fino al doppio",
+    "C": "si sommano le durate, entro il limite massimo della specie di sanzione",
+    "D": "si infligge un'unica punizione in relazione alla più grave e al comportamento complessivo"
+   },
+   "corretta": "D",
+   "spiegazione": "È il cumulo: un'unica punizione, in relazione alla più grave delle trasgressioni e al comportamento contrario alla disciplina rivelato complessivamente dalla condotta (art. 1355, co. 5, COM). È una regola a favore del manchevole; non vi è cumulo materiale né aumento proporzionale.",
+   "riferimenti": [
+    "COM art. 1355, co. 5"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-015",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un allievo si presenta all'adunata del venerdì con la barba incolta e l'uniforme in disordine; il lunedì arriva in ritardo. Ai fini dell'art. 1355, co. 5, COM:",
+   "opzioni": {
+    "A": "le tre mancanze sono trasgressioni in tempi diversi, perché distinte per natura",
+    "B": "barba e uniforme del venerdì non sono trasgressioni in tempi diversi; lo è il ritardo del lunedì",
+    "C": "barba e uniforme sono un'unica trasgressione e il ritardo va punito con sanzione separata",
+    "D": "il cumulo si applica solo alle mancanze dello stesso giorno e non al ritardo"
+   },
+   "corretta": "B",
+   "spiegazione": "Con una sola azione si possono commettere più mancanze nello stesso momento (barba incolta e uniforme in disordine): non sono trasgressioni in tempi diversi. Il ritardo del lunedì lo è. La norma copre entrambe le situazioni («anche in tempi diversi»): si infligge un'unica punizione per la più grave, contestando i fatti su righe distinte.",
+   "riferimenti": [
+    "COM art. 1355, co. 5"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-016",
+   "argomento": "gradualita",
+   "sinossi": "VIII.2.a",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Il militare commette due mancanze prima che sia aperto qualsiasi procedimento. Il comandante competente:",
+   "opzioni": {
+    "A": "apre due procedimenti distinti e infligge due sanzioni",
+    "B": "contesta solo la mancanza più grave e archivia l'altra",
+    "C": "apre un solo procedimento con due addebiti, ciascuno con giorno e ora",
+    "D": "apre due procedimenti e li conclude con sanzioni di durata ridotta"
+   },
+   "corretta": "C",
+   "spiegazione": "Se nessun procedimento è aperto, se ne apre uno con due addebiti, ciascuno descritto con giorno e ora, e si decide con un'unica punizione secondo l'art. 1355, co. 5, COM. L'altra mancanza non si archivia: entra nella valutazione complessiva.",
+   "riferimenti": [
+    "COM art. 1355, co. 5",
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-017",
+   "argomento": "gradualita",
+   "sinossi": "VIII.2.a",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Il militare commette una seconda mancanza mentre è in corso il procedimento per la prima. Il comandante può:",
+   "opzioni": {
+    "A": "sospendere il primo procedimento fino alla conclusione del secondo",
+    "B": "punire subito la seconda mancanza e annullare il primo procedimento",
+    "C": "attendere la chiusura del primo e punire la seconda con sanzione più grave",
+    "D": "contestare il secondo fatto e unificare i procedimenti, con un'unica decisione"
+   },
+   "corretta": "D",
+   "spiegazione": "È la «riassunzione»: si contesta il secondo fatto con una nuova contestazione e si comunica che il procedimento precedente è unificato al nuovo ai sensi dell'art. 1355, co. 5, COM; la decisione è unica, per entrambi i fatti. Il limite è il termine del primo procedimento, che non può essere sforato.",
+   "riferimenti": [
+    "COM art. 1355, co. 5"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-018",
+   "argomento": "gradualita",
+   "sinossi": "VIII.2.a",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Il procedimento per una prima mancanza dura trenta giorni, con dieci per le memorie; il militare commette una seconda mancanza al venticinquesimo giorno. Per unificare:",
+   "opzioni": {
+    "A": "tutto va definito entro i trenta giorni del primo procedimento",
+    "B": "si proroga il primo procedimento di altri trenta giorni dalla nuova contestazione",
+    "C": "si applicano automaticamente i novanta giorni, perché gli addebiti diventano due",
+    "D": "non serve una nuova contestazione: basta integrare la motivazione della decisione"
+   },
+   "corretta": "A",
+   "spiegazione": "L'unificazione non proroga il termine del primo procedimento, che decorre dalla prima contestazione: si può chiedere al militare se intenda presentare subito le memorie sul secondo fatto, per essere punito una sola volta; altrimenti si apre un secondo procedimento. Il secondo fatto va sempre contestato (art. 1370, co. 1, COM).",
+   "riferimenti": [
+    "COM art. 1355, co. 5",
+    "COM art. 1370, co. 1",
+    "TUROM art. 1029, co. 2"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-019",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "nozione",
+   "difficolta": 1,
+   "domanda": "La regola dell'unica punizione per più trasgressioni (art. 1355, co. 5, COM) è:",
+   "opzioni": {
+    "A": "una regola che aggrava la posizione del recidivo",
+    "B": "una regola favorevole al manchevole",
+    "C": "una regola valida solo per le sanzioni di stato",
+    "D": "una facoltà dell'autorità, da motivare caso per caso"
+   },
+   "corretta": "B",
+   "spiegazione": "È una regola pro reo: il militare che ha commesso più trasgressioni riceve un'unica punizione, in relazione alla più grave. Vale per le sanzioni di corpo e di stato (l'art. 1355 è comune) ed è un precetto («è inflitta»), non una facoltà.",
+   "riferimenti": [
+    "COM art. 1355, co. 5"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-020",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "nozione",
+   "difficolta": 3,
+   "domanda": "La fattispecie dell'art. 1355, co. 5, COM è qualificata nelle istruzioni della Direzione generale per il personale militare come:",
+   "opzioni": {
+    "A": "concorso formale di illeciti",
+    "B": "recidiva reiterata",
+    "C": "illecito disciplinare continuato",
+    "D": "illecito disciplinare permanente"
+   },
+   "corretta": "C",
+   "spiegazione": "La Guida tecnica della DGPM chiama «illecito disciplinare continuato» la fattispecie dell'art. 1355, co. 5, COM (unica punizione per più trasgressioni anche in tempi diversi), distinguendola dal «concorso» di più militari nella stessa infrazione del co. 4.",
+   "riferimenti": [
+    "COM art. 1355, co. 4-5"
+   ],
+   "fonti": [
+    "Guida tecnica (9ª ed. 2026) p. 108"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-021",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "nozione",
+   "difficolta": 1,
+   "domanda": "Le difficoltà personali del militare (ad esempio un momento familiare difficile):",
+   "opzioni": {
+    "A": "non possono mai entrare nella valutazione, essendo estranee all'art. 1355",
+    "B": "escludono la responsabilità disciplinare se documentate",
+    "C": "impongono di chiudere il procedimento con il solo richiamo",
+    "D": "possono essere considerate come attenuanti generiche, senza giustificare ogni condotta"
+   },
+   "corretta": "D",
+   "spiegazione": "Le condizioni personali sono elementi soggettivi valutabili come attenuanti generiche (nel provvedimento: «tenuto conto del particolare momento che la S.V. sta attraversando»), ma non giustificano qualsiasi condotta né impongono una specifica sanzione.",
+   "riferimenti": [
+    "COM art. 1355"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-022",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.b",
+   "tipo": "nozione",
+   "difficolta": 1,
+   "domanda": "Il provvedimento che conclude il procedimento disciplinare con una sanzione ha due elementi necessari:",
+   "opzioni": {
+    "A": "la determinazione della sanzione e la motivazione",
+    "B": "la contestazione degli addebiti e le memorie difensive",
+    "C": "il parere del superiore gerarchico e la relata di notifica",
+    "D": "l'elenco dei precedenti e la proposta contenuta nel rapporto"
+   },
+   "corretta": "A",
+   "spiegazione": "La decisione si compone della determinazione (specie e, per la consegna e la consegna di rigore, durata) e della motivazione (art. 3 L. 241/1990; art. 1398, co. 6, COM). Contestazione e memorie sono fasi precedenti; la notifica attiene all'efficacia.",
+   "riferimenti": [
+    "COM art. 1398, co. 5-6",
+    "L. 241/1990, art. 3"
+   ],
+   "fonti": [
+    "Sinossi p. 263",
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-023",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.b",
+   "tipo": "procedura",
+   "difficolta": 1,
+   "domanda": "Nel provvedimento che infligge la consegna, la determinazione si scrive correttamente così:",
+   "opzioni": {
+    "A": "«cinque giorni di consegna»",
+    "B": "«la consegna della durata di cinque giorni»",
+    "C": "«la consegna fino a cinque giorni»",
+    "D": "«la consegna per cinque giorni lavorativi»"
+   },
+   "corretta": "B",
+   "spiegazione": "Si scrive la specie della sanzione seguita dalla durata: «la consegna (o la consegna di rigore) della durata di …», poi «per la seguente motivazione:». La consegna dura fino a sette giorni consecutivi (art. 1358, co. 4, COM): non si indica un massimo né si contano i soli giorni lavorativi.",
+   "riferimenti": [
+    "COM art. 1358, co. 4-5"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Guida tecnica (9ª ed. 2026), all. 4.F"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-024",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.b",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Nel provvedimento, la formula «tenuto conto dei criteri stabiliti dall'articolo 1355 … e in particolare …» serve a:",
+   "opzioni": {
+    "A": "sostituire la motivazione con il richiamo ai criteri legali",
+    "B": "riportare per esteso il testo dei cinque commi dell'art. 1355",
+    "C": "indicare gli aspetti dell'art. 1355 che hanno pesato di più nella decisione",
+    "D": "indicare le aggravanti non contestate emerse in sede di decisione"
+   },
+   "corretta": "C",
+   "spiegazione": "«E in particolare» significa che l'art. 1355 è stato valutato nel suo complesso e che ci si sofferma sugli aspetti decisivi (anzianità, intenzionalità, precedenti, condizioni soggettive). Non sostituisce la motivazione né introduce fatti nuovi. La formula compare nel provvedimento ritenuto legittimo da Cons. Stato, sez. II, 1° luglio 2026, n. 5228.",
+   "riferimenti": [
+    "COM art. 1355",
+    "Cons. Stato, sez. II, 1° luglio 2026, n. 5228"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-025",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.b",
+   "tipo": "normativo",
+   "difficolta": 1,
+   "domanda": "Secondo l'art. 1398, co. 6, COM, la motivazione del provvedimento sanzionatorio deve:",
+   "opzioni": {
+    "A": "riportare in ordine cronologico l'intero svolgimento del procedimento",
+    "B": "confutare punto per punto, con ordine, le giustificazioni addotte dal militare",
+    "C": "indicare la sanzione proposta dal compilatore del rapporto disciplinare",
+    "D": "essere concisa e chiara, con la norma violata o la negligenza, il tempo e il luogo"
+   },
+   "corretta": "D",
+   "spiegazione": "L'art. 1398, co. 6, COM vuole una motivazione «concisa e chiara» che configuri esattamente l'infrazione, indicando la disposizione violata o la negligenza commessa e le circostanze di tempo e di luogo. L'ordine cronologico e la massima precisione sono propri delle contestazioni; la puntuale confutazione non è richiesta; il rapporto non propone sanzioni.",
+   "riferimenti": [
+    "COM art. 1398, co. 6"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-026",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.b",
+   "tipo": "confronto",
+   "difficolta": 2,
+   "domanda": "Rispetto alla contestazione degli addebiti, la motivazione del provvedimento:",
+   "opzioni": {
+    "A": "è concisa, mentre la contestazione è cronologica e il più possibile precisa",
+    "B": "è più estesa, perché deve ripercorrere l'intera istruttoria",
+    "C": "ha lo stesso contenuto, riportato senza alcuna variazione",
+    "D": "può riferirsi a un fatto diverso, se emerso dalle memorie"
+   },
+   "corretta": "A",
+   "spiegazione": "La contestazione segue l'ordine cronologico e deve essere precisa; la motivazione è concisa e chiara (art. 1398, co. 6, COM). Deve però corrispondere nelle linee essenziali alla contestazione: un fatto diverso richiede una nuova contestazione. L'iter logico, invece, può essere esteso.",
+   "riferimenti": [
+    "COM art. 1398, co. 6",
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi p. 263"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-027",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.b",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "L'art. 3 della L. 241/1990 impone la motivazione:",
+   "opzioni": {
+    "A": "di ogni atto del procedimento, compresa la contestazione",
+    "B": "di ogni provvedimento, con i presupposti di fatto e le ragioni giuridiche",
+    "C": "dei soli provvedimenti che infliggono sanzioni di stato",
+    "D": "dei soli provvedimenti contro cui è ammesso ricorso giurisdizionale"
+   },
+   "corretta": "B",
+   "spiegazione": "Ogni provvedimento amministrativo (non ogni atto del procedimento) deve indicare i presupposti di fatto e le ragioni giuridiche che hanno determinato la decisione, in relazione alle risultanze dell'istruttoria: è l'iter logico. Il provvedimento disciplinare di corpo è un provvedimento, e la regola vale anche per lui.",
+   "riferimenti": [
+    "L. 241/1990, art. 3, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-028",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.b",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Una motivazione che si limita a elencare più norme regolamentari violate, senza collegarle al fatto storico:",
+   "opzioni": {
+    "A": "è sufficiente se le norme sono indicate per numero e comma",
+    "B": "è preferibile, perché offre un quadro normativo più completo",
+    "C": "non giustifica adeguatamente la sanzione inflitta",
+    "D": "è obbligatoria per la consegna di rigore"
+   },
+   "corretta": "C",
+   "spiegazione": "L'esatta configurazione dell'infrazione emerge dal collegamento logico tra fatto storico e disposizione violata; un elenco generico di norme senza connessione evidente con il fatto non è idoneo a giustificare la sanzione. La motivazione non deve essere stereotipata né limitata alla citazione della norma.",
+   "riferimenti": [
+    "COM art. 1398, co. 6"
+   ],
+   "fonti": [
+    "Sinossi p. 263",
+    "Guida tecnica (9ª ed. 2026) p. 106"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-029",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.b",
+   "tipo": "nozione",
+   "difficolta": 3,
+   "domanda": "Quanto al rapporto tra motivazione e giustificazioni del militare:",
+   "opzioni": {
+    "A": "occorre confutare puntualmente ciascun argomento delle memorie",
+    "B": "le giustificazioni respinte non vanno menzionate nel provvedimento",
+    "C": "la motivazione deve riportare integralmente il testo delle memorie",
+    "D": "bastano le ragioni fondamentali della decisione, senza confutare ogni argomento"
+   },
+   "corretta": "D",
+   "spiegazione": "Secondo costante giurisprudenza, la motivazione è adeguata quando indica le ragioni fondamentali e l'iter logico-giuridico, senza necessità di confutare puntualmente le giustificazioni; deve però dare conto, anche sommariamente, degli elementi emersi e del perché sono o non sono rilevanti (art. 1370, co. 1, COM: giustificazioni «acquisite e vagliate»).",
+   "riferimenti": [
+    "COM art. 1370, co. 1",
+    "COM art. 1398, co. 6"
+   ],
+   "fonti": [
+    "Guida tecnica (9ª ed. 2026) pp. 106-107"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-030",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.b",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Un'espressione valutativa come «mostrando minore senso di responsabilità» va scritta:",
+   "opzioni": {
+    "A": "nella motivazione del provvedimento",
+    "B": "nella contestazione degli addebiti",
+    "C": "nel rapporto disciplinare del superiore",
+    "D": "nella sola nota esplicativa al comandante di corpo"
+   },
+   "corretta": "A",
+   "spiegazione": "Le valutazioni stanno nella motivazione, che chiude il procedimento; la contestazione descrive il fatto e non anticipa giudizi. Anche il rapporto disciplinare riporta solo fatti obiettivi, senza proposte di sanzione.",
+   "riferimenti": [
+    "COM art. 1398, co. 6"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-031",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.b",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "La clausola in calce al provvedimento che indica il termine e l'autorità cui ricorrere è prescritta:",
+   "opzioni": {
+    "A": "dall'art. 1398, co. 6, COM",
+    "B": "dall'art. 3, co. 4, della L. 241/1990",
+    "C": "dall'art. 1046 TUROM",
+    "D": "dall'art. 1355, co. 5, COM"
+   },
+   "corretta": "B",
+   "spiegazione": "Ogni atto notificato al destinatario indica il termine e l'autorità cui è possibile ricorrere (art. 3, co. 4, L. 241/1990): nei modelli 4.F e 4.M della Guida tecnica è la clausola sul ricorso gerarchico (art. 1366 COM). L'art. 1398, co. 6, riguarda il contenuto della motivazione; l'art. 1046 TUROM i termini dei procedimenti.",
+   "riferimenti": [
+    "L. 241/1990, art. 3, co. 4",
+    "COM art. 1366"
+   ],
+   "fonti": [
+    "Sinossi p. 264"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-032",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.3.b",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Il modello di comunicazione della consegna di rigore (all. 4.M della Guida tecnica) si distingue da quello per il rimprovero e la consegna (all. 4.F) perché menziona anche:",
+   "opzioni": {
+    "A": "la proposta di sanzione formulata dal compilatore del rapporto disciplinare",
+    "B": "il nominativo del verbalizzante della seduta",
+    "C": "il parere della commissione e i criteri propri della consegna di rigore",
+    "D": "il visto del comandante gerarchicamente superiore e dei comandi intermedi"
+   },
+   "corretta": "C",
+   "spiegazione": "Il modello 4.M richiama le giustificazioni dell'interessato e del difensore, il parere della commissione «come già comunicatoLe verbalmente al termine della seduta» e i criteri degli artt. 1355 COM e 751, co. 2, TUROM. Nessun modello prevede il visto del superiore o la proposta del rapporto.",
+   "riferimenti": [
+    "COM art. 1399",
+    "TUROM art. 751, co. 2"
+   ],
+   "fonti": [
+    "Guida tecnica (9ª ed. 2026), all. 4.M"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-033",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.a",
+   "tipo": "nozione",
+   "difficolta": 1,
+   "domanda": "Le memorie difensive redatte da un avvocato per conto del militare:",
+   "opzioni": {
+    "A": "non possono essere acquisite nel procedimento disciplinare di corpo",
+    "B": "devono essere sottoscritte anche dal difensore militare",
+    "C": "valgono solo se depositate dall'avvocato personalmente e con procura",
+    "D": "hanno lo stesso valore di quelle scritte dal militare"
+   },
+   "corretta": "D",
+   "spiegazione": "Nel procedimento di corpo l'avvocato non partecipa, ma il militare può farsi aiutare nel redigere le memorie: entrano nel procedimento e si valutano come le altre («valutate le memorie pervenute in data …»). Rivolgersi a un avvocato è un diritto del militare e attesta che il diritto di difesa è stato garantito.",
+   "riferimenti": [
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-034",
+   "argomento": "esecuzione-sanzioni",
+   "sinossi": "VIII.2.b",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "Il termine di novanta giorni del procedimento disciplinare di corpo (art. 1046, co. 1, lett. h), n. 6, TUROM) riguarda:",
+   "opzioni": {
+    "A": "l'adozione del provvedimento, non la sua notifica",
+    "B": "la notifica del provvedimento all'interessato",
+    "C": "l'inizio dell'esecuzione della sanzione inflitta",
+    "D": "la trascrizione della sanzione nella documentazione"
+   },
+   "corretta": "A",
+   "spiegazione": "I novanta giorni dalla contestazione scadono con la formazione (adozione) del provvedimento: la notifica attiene all'efficacia. Sono quindi infondate le doglianze di chi lamenta la notifica al centesimo giorno di un provvedimento adottato nel termine.",
+   "riferimenti": [
+    "TUROM art. 1046, co. 1, lett. h), n. 6"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "lezione 11 (18.11.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-035",
+   "argomento": "esecuzione-sanzioni",
+   "sinossi": "VIII.2.b",
+   "tipo": "normativo",
+   "difficolta": 1,
+   "domanda": "La decisione dell'autorità competente nel procedimento di corpo è comunicata verbalmente all'interessato (art. 1398, co. 4, COM):",
+   "opzioni": {
+    "A": "entro novanta giorni, solo se è inflitta una sanzione",
+    "B": "senza ritardo, anche se l'autorità non infligge alcuna sanzione",
+    "C": "entro trenta giorni, con la relata di notifica",
+    "D": "solo per il richiamo, che non ha forma scritta"
+   },
+   "corretta": "B",
+   "spiegazione": "L'art. 1398, co. 4, COM impone la comunicazione verbale senza ritardo anche quando l'autorità non ritiene di applicare sanzioni; la comunicazione scritta del provvedimento motivato segue per le sanzioni diverse dal richiamo (co. 5).",
+   "riferimenti": [
+    "COM art. 1398, co. 4-5"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-036",
+   "argomento": "esecuzione-sanzioni",
+   "sinossi": "VIII.2.b",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Il provvedimento sanzionatorio contenente la motivazione è comunicato per iscritto al trasgressore:",
+   "opzioni": {
+    "A": "salvo che sia stata inflitta la consegna",
+    "B": "solo se è stata inflitta la consegna di rigore",
+    "C": "salvo che sia stato inflitto il richiamo",
+    "D": "solo se il militare ne fa richiesta"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 1398, co. 5, COM: comunicazione scritta del provvedimento motivato, salvo il richiamo, che è verbale (art. 1358, co. 2) e non si trascrive (art. 1359, co. 3). Rimprovero, consegna e consegna di rigore si comunicano per iscritto (artt. 1360, co. 3; 1361, co. 2; 1362, co. 8).",
+   "riferimenti": [
+    "COM art. 1398, co. 5",
+    "COM artt. 1358-1362"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-037",
+   "argomento": "esecuzione-sanzioni",
+   "sinossi": "V.5",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "La consegna è esecutiva (art. 1361, co. 3, COM):",
+   "opzioni": {
+    "A": "dal giorno della notifica del provvedimento scritto",
+    "B": "dal giorno successivo alla scadenza del termine per il ricorso",
+    "C": "dal giorno della trascrizione nella documentazione personale",
+    "D": "dal giorno della comunicazione verbale all'interessato"
+   },
+   "corretta": "D",
+   "spiegazione": "Consegna e consegna di rigore sono esecutive dal giorno della comunicazione verbale (art. 1361, co. 3, e art. 1362, co. 9, COM), non dalla notifica scritta né dalla trascrizione.",
+   "riferimenti": [
+    "COM art. 1361, co. 3",
+    "COM art. 1362, co. 9"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-038",
+   "argomento": "esecuzione-sanzioni",
+   "sinossi": "V.5",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Il provvedimento che infligge la consegna di rigore (art. 1362, co. 8, COM):",
+   "opzioni": {
+    "A": "è subito comunicato verbalmente e successivamente notificato per iscritto",
+    "B": "è notificato per iscritto e diventa esecutivo dalla notifica",
+    "C": "è comunicato solo per iscritto, previa firma del verbale da parte del militare",
+    "D": "è comunicato verbalmente e non richiede alcuna comunicazione scritta"
+   },
+   "corretta": "A",
+   "spiegazione": "La consegna di rigore è subito comunicata verbalmente all'interessato, poi notificata con comunicazione scritta, ed è trascritta nella documentazione personale; è esecutiva dalla comunicazione verbale (art. 1362, co. 8-9, COM). Di solito le due comunicazioni coincidono.",
+   "riferimenti": [
+    "COM art. 1362, co. 8-9"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-039",
+   "argomento": "esecuzione-sanzioni",
+   "sinossi": "V.5",
+   "tipo": "caso_pratico",
+   "difficolta": 2,
+   "domanda": "Un giorno di consegna viene comunicato verbalmente al militare alle ore 18. La sanzione:",
+   "opzioni": {
+    "A": "dura fino alle ore 18 del giorno seguente",
+    "B": "si esaurisce alla mezzanotte dello stesso giorno",
+    "C": "decorre dal giorno successivo alla comunicazione",
+    "D": "decorre dalla notifica scritta, se successiva"
+   },
+   "corretta": "B",
+   "spiegazione": "La sanzione è esecutiva dal giorno della comunicazione verbale e il giorno va dalle 0 alle 24: comunicata alle 18, la consegna di un giorno termina a mezzanotte. Per questo il momento della comunicazione incide sull'esecuzione.",
+   "riferimenti": [
+    "COM art. 1361, co. 3"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-040",
+   "argomento": "esecuzione-sanzioni",
+   "sinossi": "V.5",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Il comandante ha deciso di infliggere la consegna a un militare che si trova in licenza. È preferibile:",
+   "opzioni": {
+    "A": "comunicargliela subito per PEC, per non superare i novanta giorni",
+    "B": "sospendere la licenza e richiamarlo in servizio per la notifica",
+    "C": "comunicargliela al rientro, poiché il termine di novanta giorni riguarda l'adozione",
+    "D": "attendere il rientro e ripetere la contestazione degli addebiti"
+   },
+   "corretta": "C",
+   "spiegazione": "Il termine riguarda l'adozione, non la comunicazione: la si fa al rientro, rispettando il riposo del militare. Comunicata in licenza, la consegna si sconterebbe nell'alloggio privato (art. 1361, co. 4, COM), con contenuto pressoché nullo fuori dagli istituti di formazione. La PEC è possibile ma da evitare; la contestazione non va ripetuta.",
+   "riferimenti": [
+    "COM art. 1361, co. 4",
+    "TUROM art. 1046, co. 1, lett. h), n. 6"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-041",
+   "argomento": "esecuzione-sanzioni",
+   "sinossi": "V.2.c",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Il provvedimento con cui è inflitto il rimprovero:",
+   "opzioni": {
+    "A": "è verbale e non dà luogo ad alcuna trascrizione",
+    "B": "è comunicato per iscritto ma non è trascritto",
+    "C": "è annotato soltanto nel registro del reparto",
+    "D": "è comunicato per iscritto ed è trascritto"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1360, co. 3, COM: il rimprovero è comunicato per iscritto e trascritto nella documentazione personale (il rimprovero è scritto: art. 1358, co. 3). Verbale e non trascritto è il richiamo (artt. 1358, co. 2, e 1359, co. 3).",
+   "riferimenti": [
+    "COM art. 1360, co. 3",
+    "COM art. 1359, co. 3"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-042",
+   "argomento": "potesta-sanzionatoria",
+   "sinossi": "V.4",
+   "tipo": "competenza",
+   "difficolta": 1,
+   "domanda": "La consegna di rigore può essere inflitta:",
+   "opzioni": {
+    "A": "esclusivamente dal comandante del corpo o dell'ente presso cui il militare presta servizio",
+    "B": "dal comandante di corpo e dal comandante di reparto ai fini disciplinari",
+    "C": "da qualsiasi superiore della linea gerarchica, previo parere della commissione",
+    "D": "dal comandante di reparto, su proposta della commissione di disciplina"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1396, co. 1, COM: la consegna di rigore può essere inflitta esclusivamente dal comandante del corpo o dell'ente presso il quale il militare presta servizio. La consegna può essere inflitta dal comandante di corpo e dal comandante di reparto (co. 2); il rimprovero anche dai comandanti di distaccamento (co. 3); il richiamo da qualsiasi superiore (art. 1359, co. 2).",
+   "riferimenti": [
+    "COM art. 1396, co. 1-3",
+    "COM art. 1359, co. 2"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi p. 266"
+   ],
+   "test_vernice": true,
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-043",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.1.d",
+   "tipo": "procedura",
+   "difficolta": 1,
+   "domanda": "Nella disciplina di corpo si distinguono tre sottoprocedimenti:",
+   "opzioni": {
+    "A": "per le sanzioni minori, per la consegna e per la consegna di rigore",
+    "B": "per il richiamo, per le sanzioni fino alla consegna e per la consegna di rigore",
+    "C": "per il richiamo, per il rimprovero e per le sanzioni di stato",
+    "D": "ordinario, abbreviato e per la consegna di rigore"
+   },
+   "corretta": "B",
+   "spiegazione": "I tre sottoprocedimenti di corpo sono: quello del richiamo (qualsiasi superiore, art. 1359, co. 2, COM); quello fino alla consegna, di competenza del comandante di reparto ai fini disciplinari (art. 1398); quello per la consegna di rigore, riservato al comandante di corpo (artt. 1399-1400). Le sanzioni di stato seguono un procedimento distinto.",
+   "riferimenti": [
+    "COM artt. 1359, 1398, 1399, 1400"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "lezione 13 (21.11.2026)"
+   ],
+   "test_vernice": true,
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-044",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "Il comandante di corpo che intende infliggere a un militare del corpo il rimprovero o la consegna:",
+   "opzioni": {
+    "A": "può seguire la procedura semplificata dell'art. 1398 come il comandante di reparto",
+    "B": "deve chiedere il nulla osta al comandante di reparto ai fini disciplinari",
+    "C": "deve comunque aprire il procedimento per la consegna di rigore e concluderlo con la sanzione minore",
+    "D": "non può farlo, perché la sua competenza è limitata alla consegna di rigore"
+   },
+   "corretta": "C",
+   "spiegazione": "Il comandante di corpo può infliggere tutte e quattro le sanzioni di corpo, ma per farlo deve aprire il procedimento per la consegna di rigore, con la commissione, e concluderlo con la sanzione minore: la procedura semplificata dell'art. 1398 è propria del comandante di reparto ai fini disciplinari. Il procedimento di rigore si conclude anche con rimprovero, consegna, richiamo o senza sanzione.",
+   "riferimenti": [
+    "COM art. 1396, co. 1-2",
+    "COM art. 1399"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "lezione 13 (21.11.2026)"
+   ],
+   "test_vernice": true,
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-045",
+   "argomento": "consegna-di-rigore",
+   "sinossi": "V.2.e",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "La consegna di rigore è l'unica sanzione di corpo «tassativa» perché:",
+   "opzioni": {
+    "A": "può essere inflitta solo per un numero massimo di quindici giorni",
+    "B": "è l'unica che non ammette ricorso gerarchico",
+    "C": "è l'unica il cui procedimento è regolato dal codice",
+    "D": "si applica solo a un elenco chiuso di comportamenti e di fatti previsti da norme"
+   },
+   "corretta": "D",
+   "spiegazione": "Le altre sanzioni di corpo sono a clausola aperta; la consegna di rigore punisce soltanto i comportamenti elencati nell'art. 751 TUROM e le ipotesi dell'art. 1362, co. 7, COM (art. 1358, co. 6; art. 1362, co. 1). Il massimo di quindici giorni (art. 1358, co. 5) è la durata, non la tassatività; il ricorso gerarchico è ammesso anche contro la consegna di rigore.",
+   "riferimenti": [
+    "COM art. 1358, co. 5-6",
+    "COM art. 1362, co. 1 e 7",
+    "TUROM art. 751"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi p. 179"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-046",
+   "argomento": "consegna-di-rigore",
+   "sinossi": "V.2.e",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "I comportamenti puniti con la consegna di rigore elencati nell'art. 751, co. 1, TUROM sono oggi:",
+   "opzioni": {
+    "A": "45, dopo la soppressione dei nn. 46-55",
+    "B": "55, dopo l'aggiornamento del 2024",
+    "C": "48, come indicato nell'elenco originario",
+    "D": "60, dopo l'aggiunta delle fattispecie sindacali"
+   },
+   "corretta": "A",
+   "spiegazione": "Il D.P.R. 4 settembre 2024, n. 140 ha soppresso i nn. 46-55 dell'art. 751, co. 1, TUROM: restano 45 comportamenti (il n. 45 riguarda le associazioni professionali a carattere sindacale). La consegna di rigore punisce anche i fatti dell'art. 1362, co. 7, COM.",
+   "riferimenti": [
+    "TUROM art. 751, co. 1",
+    "D.P.R. 4 settembre 2024, n. 140"
+   ],
+   "fonti": [
+    "Normattiva (testo vigente)",
+    "lezione 09 (11.11.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-047",
+   "argomento": "consegna-di-rigore",
+   "sinossi": "V.2.e",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "Ai sensi dell'art. 1362, co. 7, lett. a), COM, con la consegna di rigore possono essere puniti:",
+   "opzioni": {
+    "A": "i reati comuni puniti con la sola pena pecuniaria, su richiesta del comandante di corpo",
+    "B": "i fatti reato per cui il comandante di corpo non ritenga di richiedere il procedimento penale",
+    "C": "i fatti per i quali l'autorità giudiziaria ha disposto l'archiviazione del procedimento",
+    "D": "i reati militari puniti con la reclusione militare fino a un anno, su querela dell'offeso"
+   },
+   "corretta": "B",
+   "spiegazione": "La lett. a) riguarda i fatti previsti come reato per i quali il comandante di corpo non ritenga di richiedere il procedimento penale ai sensi dell'art. 260 c.p.m.p., cioè i reati militari puniti con pena non superiore nel massimo a sei mesi di reclusione militare. La lett. b) riguarda i fatti che hanno determinato un giudizio penale seguito da procedimento disciplinare.",
+   "riferimenti": [
+    "COM art. 1362, co. 7",
+    "c.p.m.p. art. 260"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi p. 179"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-048",
+   "argomento": "consegna-di-rigore",
+   "sinossi": "V.2.e",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Nell'irrogare la consegna di rigore si tiene conto, anche se la singola fattispecie non lo prevede (art. 751, co. 2, TUROM):",
+   "opzioni": {
+    "A": "del grado, dell'età e dell'anzianità di servizio, e di nessun altro elemento",
+    "B": "dell'esito del procedimento penale eventualmente in corso per lo stesso fatto",
+    "C": "della gravità, della recidività, delle circostanze e del danno al servizio",
+    "D": "del parere vincolante della commissione e dei precedenti di servizio del militare"
+   },
+   "corretta": "C",
+   "spiegazione": "L'art. 751, co. 2, TUROM aggiunge per la consegna di rigore la gravità del fatto, la recidività, le circostanze dell'infrazione e il danno al servizio e all'Amministrazione; restano fermi i criteri generali dell'art. 1355 COM. Il parere della commissione non è vincolante (art. 1399, co. 6, COM).",
+   "riferimenti": [
+    "TUROM art. 751, co. 2",
+    "COM art. 1355"
+   ],
+   "fonti": [
+    "Guida tecnica (9ª ed. 2026) p. 110"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-049",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Se l'infrazione indicata nel rapporto disciplinare è tra quelle punibili con la consegna di rigore, il comandante di corpo:",
+   "opzioni": {
+    "A": "può rimetterla al comandante di reparto perché infligga la consegna",
+    "B": "può archiviarla se ritiene sufficiente un richiamo verbale",
+    "C": "deve trasmetterla all'autorità competente per la disciplina di stato",
+    "D": "è obbligato a instaurare il procedimento disciplinare"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1397, co. 7, COM: se l'infrazione del rapporto è prevista tra i comportamenti punibili con la consegna di rigore, il comandante di corpo è obbligato a instaurare il procedimento; potrà poi concluderlo anche con una sanzione minore o senza sanzione.",
+   "riferimenti": [
+    "COM art. 1397, co. 7"
+   ],
+   "fonti": [
+    "Guida tecnica (9ª ed. 2026) p. 108"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-050",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Nel procedimento per la consegna di rigore, il parere della commissione di disciplina si colloca:",
+   "opzioni": {
+    "A": "tra l'esame degli elementi e la decisione",
+    "B": "tra la contestazione e l'acquisizione delle giustificazioni",
+    "C": "dopo la decisione e prima della comunicazione",
+    "D": "dopo la comunicazione, in sede di ricorso gerarchico"
+   },
+   "corretta": "A",
+   "spiegazione": "Le fasi dell'art. 1398, co. 2, COM (contestazione, giustificazioni, esame, decisione, comunicazione) restano; tra l'esame e la valutazione (lett. c) e la decisione (lett. d) si colloca la commissione, il cui parere il comandante deve acquisire «prima della sua decisione» (art. 1400, co. 1). Nel linguaggio corrente è il «processino di rigore».",
+   "riferimenti": [
+    "COM art. 1398, co. 2",
+    "COM art. 1400, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-051",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "La commissione di disciplina per la consegna di rigore è nominata:",
+   "opzioni": {
+    "A": "dopo il deposito delle memorie, insieme alla convocazione della seduta",
+    "B": "dal comandante di corpo, prima della contestazione, che ne indica la composizione",
+    "C": "dal comandante di reparto che ha redatto il rapporto disciplinare",
+    "D": "dal comando superiore, su richiesta del comandante di corpo"
+   },
+   "corretta": "B",
+   "spiegazione": "La commissione è nominata dal comandante di corpo (art. 1400, co. 2, lett. b), COM; mod. 4.G) prima della contestazione: la lettera di contestazione (mod. 4.D) ne indica i tre componenti, così che il militare scelga un difensore di grado non superiore al presidente. Il comando superiore interviene solo per indicare militari del grado prescritto che manchino (co. 3).",
+   "riferimenti": [
+    "COM art. 1400, co. 2-3"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Guida tecnica (9ª ed. 2026) pp. 108-109"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-052",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "Se presso il corpo mancano militari del grado prescritto per costituire la commissione, il comandante di corpo (art. 1400, co. 3, COM):",
+   "opzioni": {
+    "A": "nomina componenti di grado inferiore, motivando la scelta nell'atto di nomina",
+    "B": "rinuncia alla commissione e decide da solo, dandone atto nel verbale",
+    "C": "chiede i militari mancanti al comando superiore in via disciplinare",
+    "D": "rimette l'intero procedimento al comando immediatamente superiore"
+   },
+   "corretta": "C",
+   "spiegazione": "Il comandante di corpo richiede al comando o all'ente immediatamente superiore in via disciplinare l'indicazione dei militari mancanti (art. 1400, co. 3, COM); la competenza a decidere resta sua. La commissione è obbligatoria (co. 1) e la composizione (due superiori e un pari grado) non è derogabile.",
+   "riferimenti": [
+    "COM art. 1400, co. 1-3"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-053",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "normativo",
+   "difficolta": 1,
+   "domanda": "Non possono far parte della commissione di disciplina per la consegna di rigore (art. 1400, co. 6, COM):",
+   "opzioni": {
+    "A": "gli ufficiali in servizio presso lo stesso corpo dell'incolpato",
+    "B": "i militari di grado pari a quello dell'incolpato",
+    "C": "i militari che hanno già fatto parte di altre commissioni nell'anno",
+    "D": "il superiore che ha rilevato la mancanza e il militare offeso o danneggiato"
+   },
+   "corretta": "D",
+   "spiegazione": "L'art. 1400, co. 6, COM esclude il superiore che ha rilevato la mancanza e il militare offeso o danneggiato. Un componente pari grado è anzi obbligatorio (co. 2, lett. a); i componenti si scelgono di solito tra chi presta servizio nella stessa sede.",
+   "riferimenti": [
+    "COM art. 1400, co. 2 e 6"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-054",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "La commissione di disciplina, prima della seduta (art. 1400, co. 4, COM):",
+   "opzioni": {
+    "A": "è edotta delle generalità dell'incolpato e degli addebiti contestati",
+    "B": "riceve dal comandante la sanzione da lui proposta",
+    "C": "sente l'incolpato in via riservata, senza il difensore",
+    "D": "acquisisce il parere dell'ufficio personale sulla sanzione"
+   },
+   "corretta": "A",
+   "spiegazione": "La commissione è edotta delle generalità dell'incolpato e degli addebiti a lui contestati (art. 1400, co. 4, COM): con l'atto di nomina (mod. 4.G) i componenti sono invitati a comunicare le incompatibilità e a prendere visione degli atti e della documentazione personale. Non riceve proposte di sanzione e non sente l'incolpato fuori dalla seduta.",
+   "riferimenti": [
+    "COM art. 1400, co. 4"
+   ],
+   "fonti": [
+    "Guida tecnica (9ª ed. 2026), all. 4.G"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-055",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "procedura",
+   "difficolta": 3,
+   "domanda": "L'invito a nominare il militare difensore nel procedimento per la consegna di rigore va formulato:",
+   "opzioni": {
+    "A": "con un atto autonomo, prima della contestazione",
+    "B": "nella stessa contestazione degli addebiti",
+    "C": "con la convocazione della seduta della commissione",
+    "D": "solo se l'incolpato ne fa richiesta"
+   },
+   "corretta": "B",
+   "spiegazione": "L'invito va inserito nella contestazione (mod. 4.D) e non in un atto autonomo, perché il difensore deve conoscere subito gli addebiti mossi all'assistito; la contestazione indica anche il termine per comunicarne il nominativo e avverte che, in mancanza, sarà nominato un difensore d'ufficio (art. 1370, co. 2, COM).",
+   "riferimenti": [
+    "COM art. 1370, co. 2"
+   ],
+   "fonti": [
+    "Sinossi pp. 267-268",
+    "Guida tecnica (9ª ed. 2026), all. 4.D"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-056",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "Nell'Arma, per il procedimento per la consegna di rigore si usano di regola:",
+   "opzioni": {
+    "A": "termini brevissimi, di cinque o sei giorni, per la natura della sanzione",
+    "B": "trenta giorni per concludere e dieci per le memorie, come prescritto dalla legge per il rigore",
+    "C": "novanta giorni per concludere e sessanta per le memorie, con la seduta dopo le memorie",
+    "D": "novanta giorni per le memorie e centottanta per concludere, con la seduta al novantesimo giorno"
+   },
+   "corretta": "C",
+   "spiegazione": "Anche per il rigore il procedimento si conclude entro novanta giorni dalla contestazione (art. 1046, co. 1, lett. h), n. 6, TUROM), con sessanta per le memorie (art. 1029, co. 2, TUROM: due terzi); la commissione si riunisce quindi di regola dopo il sessantesimo giorno, o prima se le memorie arrivano prima. Termini di pochi giorni si usano in alcuni reparti di altre Forze armate.",
+   "riferimenti": [
+    "TUROM art. 1046, co. 1, lett. h), n. 6",
+    "TUROM art. 1029, co. 2"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-057",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Nella seduta davanti al comandante di corpo (art. 1399, co. 2, COM), l'ordine delle fasi è:",
+   "opzioni": {
+    "A": "giustificazioni dell'incolpato, contestazione, intervento del difensore, testimoni",
+    "B": "intervento del difensore, giustificazioni, testimoni, contestazione",
+    "C": "testimoni, contestazione, giustificazioni, intervento del difensore",
+    "D": "contestazione, giustificazioni dell'incolpato, eventuali testimoni e documenti, intervento del difensore"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1399, co. 2, COM: a) contestazione da parte del comandante; b) esposizione delle giustificazioni dell'incolpato; c) eventuale audizione di testimoni ed esibizione di documenti; d) intervento del militare difensore. Poi il comandante congeda testimoni, incolpato e difensore e invita la commissione a ritirarsi (co. 3).",
+   "riferimenti": [
+    "COM art. 1399, co. 2-3"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-058",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "termini",
+   "difficolta": 1,
+   "domanda": "Il parere della commissione di disciplina è reso noto al comandante di corpo (art. 1399, co. 5, COM):",
+   "opzioni": {
+    "A": "verbalmente, entro il tempo massimo di due ore",
+    "B": "per iscritto, entro ventiquattro ore",
+    "C": "verbalmente, entro lo stesso giorno",
+    "D": "per iscritto, entro tre giorni dalla seduta"
+   },
+   "corretta": "A",
+   "spiegazione": "Il parere è reso noto verbalmente entro il tempo massimo di due ore (art. 1399, co. 5, COM); se non vi è accordo è espresso a maggioranza (co. 3). «Possibilmente entro lo stesso giorno» è invece il tempo della decisione del comandante (co. 7).",
+   "riferimenti": [
+    "COM art. 1399, co. 3, 5, 7"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-059",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "termini",
+   "difficolta": 3,
+   "domanda": "Nel computo del termine di due ore per il parere della commissione:",
+   "opzioni": {
+    "A": "si computa anche l'ora iniziale, trattandosi di termine perentorio",
+    "B": "non si computa l'ora iniziale, secondo la regola del codice di procedura civile",
+    "C": "si computano solo le ore di servizio della commissione",
+    "D": "il termine decorre dalla firma del verbale da parte del comandante"
+   },
+   "corretta": "B",
+   "spiegazione": "Per l'art. 155, co. 1, c.p.c., «nel computo dei termini a giorni o ad ore, si escludono il giorno o l'ora iniziali»: le due ore, in concreto, possono estendersi fino alla terza. Decorrono dall'ora in cui il comandante invita la commissione a ritirarsi, che il verbale (mod. 4.L) annota.",
+   "riferimenti": [
+    "COM art. 1399, co. 5",
+    "c.p.c. art. 155, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-060",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Se il comandante di corpo decide in modo difforme dal parere della commissione di disciplina:",
+   "opzioni": {
+    "A": "il provvedimento è nullo, perché il parere è vincolante",
+    "B": "deve chiedere un nuovo parere a una commissione diversa",
+    "C": "deve motivare con particolare cura le ragioni del dissenso",
+    "D": "deve rimettere la decisione al comando superiore"
+   },
+   "corretta": "C",
+   "spiegazione": "Il parere è obbligatorio ma non vincolante (art. 1399, co. 6, COM): il comandante può discostarsene, con una motivazione rafforzata sulle ragioni del dissenso, su cui si misurerà la tenuta del provvedimento in giudizio. Nessuna norma prevede un secondo parere o la rimessione al superiore.",
+   "riferimenti": [
+    "COM art. 1399, co. 6"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Guida tecnica (9ª ed. 2026) p. 110"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-061",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "Il comandante di corpo, ricevuto il parere della commissione, rende nota la propria decisione (art. 1399, co. 7, COM):",
+   "opzioni": {
+    "A": "entro due ore dal parere, a pena di decadenza",
+    "B": "entro novanta giorni dalla seduta",
+    "C": "entro tre giorni, con atto scritto e motivato",
+    "D": "possibilmente entro lo stesso giorno"
+   },
+   "corretta": "D",
+   "spiegazione": "Il comandante deve rendere nota la decisione possibilmente entro lo stesso giorno, e la comunica senza ritardo all'interessato anche quando non applica sanzioni (art. 1399, co. 7, COM). Le due ore sono il termine della commissione, non del comandante, che si prende il tempo necessario. Il termine finale resta quello del procedimento (novanta giorni dalla contestazione).",
+   "riferimenti": [
+    "COM art. 1399, co. 5 e 7"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Guida tecnica (9ª ed. 2026) p. 111"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-062",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "Il verbale della seduta della commissione di disciplina deve essere firmato:",
+   "opzioni": {
+    "A": "dal comandante di corpo; dell'incolpato e del difensore si riportano le generalità",
+    "B": "dal comandante di corpo, dall'incolpato e dal difensore, a pena di nullità",
+    "C": "dai tre componenti della commissione e dal verbalizzante",
+    "D": "dal presidente della commissione, che lo trasmette al comandante"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1399, co. 9, COM: il comandante di corpo fa redigere e firma il verbale, con la motivazione, il parere e le generalità dei componenti e del difensore. TAR Lazio, sez. I-bis, 18 maggio 2022, n. 6305 ha escluso che occorra la firma dell'incolpato e del difensore, prescritta da una circolare del Comando Generale del 1999 (n. 311/371-1965), recessiva rispetto alla norma.",
+   "riferimenti": [
+    "COM art. 1399, co. 9",
+    "TAR Lazio, sez. I-bis, 18 maggio 2022, n. 6305"
+   ],
+   "fonti": [
+    "Guida tecnica (9ª ed. 2026) p. 110",
+    "repertorio della giurisprudenza"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-063",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "La presenza, alla seduta della commissione di disciplina, di un militare estraneo con funzioni di verbalizzante:",
+   "opzioni": {
+    "A": "vizia sempre il parere, perché la commissione è un collegio perfetto",
+    "B": "è legittima se limitata ad attività meramente serventi, senza intervenire nella discussione",
+    "C": "è ammessa solo se il verbalizzante è di grado superiore all'incolpato",
+    "D": "è legittima solo con il consenso scritto dell'incolpato e del difensore"
+   },
+   "corretta": "B",
+   "spiegazione": "La presenza di soggetti non legittimati in un organo collegiale vizia gli atti solo quando supera la stretta necessità di attività serventi al funzionamento dell'organo, perché solo allora può influenzare il convincimento dei componenti (Cons. Stato, sez. III, parere n. 4523/2008, adunanza del 24 giugno 2008). Il verbalizzante, estraneo al procedimento, si limita a verbalizzare.",
+   "riferimenti": [
+    "Cons. Stato, sez. III, parere n. 4523/2008",
+    "COM art. 1399, co. 9"
+   ],
+   "fonti": [
+    "Guida tecnica (9ª ed. 2026) p. 110",
+    "Comando Generale, circ. n. 311/371-1965 del 22.7.1999"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-064",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "La violazione, da parte dei componenti della commissione di disciplina, dei doveri inerenti al loro ufficio (ad esempio il segreto sulle opinioni espresse):",
+   "opzioni": {
+    "A": "comporta la decadenza del parere e la nomina di una nuova commissione",
+    "B": "è punibile con il rimprovero, essendo una lieve trasgressione",
+    "C": "rileva solo se ha arrecato danno all'incolpato",
+    "D": "è punibile con la consegna di rigore, quale violazione dei doveri d'ufficio"
+   },
+   "corretta": "D",
+   "spiegazione": "Il n. 43 dell'art. 751, co. 1, TUROM punisce con la consegna di rigore la violazione dei doveri d'ufficio da parte dei componenti della commissione o del difensore (artt. 1370, co. 3, 1399, co. 4, e 1400 COM). Il segreto sulle opinioni espresse è imposto dall'art. 1399, co. 4, COM.",
+   "riferimenti": [
+    "TUROM art. 751, co. 1, n. 43",
+    "COM art. 1399, co. 4"
+   ],
+   "fonti": [
+    "Sinossi p. 270"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-065",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "confronto",
+   "difficolta": 2,
+   "domanda": "Quanto all'avvocato del libero foro:",
+   "opzioni": {
+    "A": "non partecipa alla seduta di rigore; nello stato può assistere l'inquisito, a sue spese",
+    "B": "può partecipare alla seduta di rigore in luogo del militare difensore, a spese dell'incolpato",
+    "C": "nel procedimento di stato sostituisce il militare difensore, a spese dell'amministrazione",
+    "D": "non può in alcun modo intervenire, né redigere memorie per il militare, in nessun procedimento"
+   },
+   "corretta": "A",
+   "spiegazione": "L'art. 1370, co. 3-bis, COM (inserito dal D.Lgs. 173/2019) consente l'avvocato, in aggiunta al difensore militare e a spese dell'inquisito, solo nei procedimenti di stato. Nel procedimento di corpo l'avvocato non partecipa alla seduta, ma può aiutare il militare a redigere le memorie.",
+   "riferimenti": [
+    "COM art. 1370, co. 3-bis"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-066",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un appuntato e un maresciallo hanno commesso insieme la stessa mancanza da consegna di rigore. Per la commissione di disciplina, unica (art. 1400, co. 5, COM), la prassi prevede:",
+   "opzioni": {
+    "A": "due commissioni distinte, una per ciascun grado, con gli stessi componenti superiori",
+    "B": "una commissione di quattro membri, con un pari grado per ciascun incolpato",
+    "C": "due superiori fissi e un terzo componente pari grado diverso per ciascun incolpato",
+    "D": "una commissione di soli ufficiali superiori, per entrambi gli incolpati"
+   },
+   "corretta": "C",
+   "spiegazione": "La norma vuole la commissione unica ma non risolve il problema del pari grado. La prassi: i due componenti superiori sono fissi, il terzo è «mobile»; si esamina un incolpato alla volta, dal più elevato in grado, con il pari grado di ciascuno. La commissione resta di tre membri, composizione che garantisce sempre una maggioranza.",
+   "riferimenti": [
+    "COM art. 1400, co. 2 e 5"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-067",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "normativo",
+   "difficolta": 1,
+   "domanda": "Il militare difensore nel procedimento per la consegna di rigore:",
+   "opzioni": {
+    "A": "deve essere di grado superiore a quello dell'incolpato",
+    "B": "non può essere di grado superiore a quello del presidente della commissione",
+    "C": "deve appartenere allo stesso corpo dell'incolpato",
+    "D": "deve avere almeno lo stesso grado del componente pari grado"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1370, co. 3, lett. a), COM: il difensore non può essere di grado superiore a quello del presidente della commissione. Può essere scelto fra militari in servizio anche di altro ente o Forza armata (co. 2) e anche di grado inferiore all'incolpato.",
+   "riferimenti": [
+    "COM art. 1370, co. 2-3"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-068",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Il militare difensore è scelto dall'incolpato (art. 1370, co. 2, COM):",
+   "opzioni": {
+    "A": "solo fra i militari del medesimo corpo o ente",
+    "B": "fra i militari in servizio o in congedo della stessa Forza armata",
+    "C": "fra i militari in servizio, anche non appartenenti al medesimo ente o Forza armata",
+    "D": "fra gli ufficiali iscritti in apposito elenco del comando di corpo"
+   },
+   "corretta": "C",
+   "spiegazione": "Il difensore è scelto fra militari in servizio, anche di altro ente o Forza armata (può essere, ad esempio, un luogotenente della Marina militare o della Guardia di Finanza); in mancanza è designato d'ufficio. Il limite di scelta tra i militari dello stesso corpo, previsto dalla L. 382/1978, fu dichiarato incostituzionale.",
+   "riferimenti": [
+    "COM art. 1370, co. 2"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi p. 268"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-069",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "Quanto al militare difensore designato d'ufficio (art. 1370, co. 2, COM):",
+   "opzioni": {
+    "A": "può rifiutare l'incarico senza motivare, ma non oltre tre volte in dodici mesi",
+    "B": "può assumere al massimo tre difese all'anno, salvo autorizzazione del comandante",
+    "C": "può essere designato solo con il consenso dell'incolpato e del proprio comandante",
+    "D": "non può rifiutarsi salvo legittimo impedimento, e non oltre sei volte in dodici mesi"
+   },
+   "corretta": "D",
+   "spiegazione": "Il difensore designato d'ufficio non può rifiutarsi salvo legittimo impedimento, e un militare non può esercitare l'ufficio di difensore più di sei volte in dodici mesi (art. 1370, co. 2, COM). La designazione d'ufficio interviene proprio quando l'incolpato non sceglie.",
+   "riferimenti": [
+    "COM art. 1370, co. 2"
+   ],
+   "fonti": [
+    "Sinossi p. 269"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-070",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Il militare difensore (art. 1370, co. 3, COM):",
+   "opzioni": {
+    "A": "è vincolato al segreto d'ufficio, non accetta compensi e resta in servizio",
+    "B": "ha diritto a un compenso a carico dell'incolpato, previa autorizzazione del comandante",
+    "C": "è dispensato dal servizio per tutta la durata del procedimento disciplinare",
+    "D": "non è vincolato al segreto d'ufficio, per poter riferire all'incolpato"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1370, co. 3, lett. c)-d), COM: il difensore è vincolato al segreto d'ufficio, non deve accettare alcun compenso (svolge il mandato in servizio, e in missione se si sposta) e non è dispensato dai normali obblighi di servizio, salvo il tempo necessario all'espletamento del mandato.",
+   "riferimenti": [
+    "COM art. 1370, co. 3, lett. c)-d)"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-071",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "nozione",
+   "difficolta": 3,
+   "domanda": "La regola per cui il militare difensore «non può essere punito per fatti che rientrano nell'espletamento del mandato» (art. 1370, co. 3, lett. e), COM):",
+   "opzioni": {
+    "A": "copre qualsiasi espressione usata nella seduta, anche ingiuriosa",
+    "B": "non copre la critica sferzante a chi decide: resta il dovere di misura",
+    "C": "vale solo per il difensore designato d'ufficio, non per quello di fiducia",
+    "D": "vale solo dopo la conclusione del procedimento, per le dichiarazioni rese"
+   },
+   "corretta": "B",
+   "spiegazione": "La garanzia tutela il difensore che svolge una normale difesa da sanzioni, minacce o pressioni; non copre la critica sferzante rivolta a chi decide: il difensore può censurare le risultanze e sostenere l'illegittimità degli addebiti, ma con correttezza e misura. Chi limita il mandato del difensore è punibile con la consegna di rigore (art. 751, n. 42, TUROM).",
+   "riferimenti": [
+    "COM art. 1370, co. 3, lett. e)",
+    "TUROM art. 751, co. 1, n. 42"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi p. 269"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-072",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "I comportamenti intesi a limitare l'esercizio del mandato del difensore sono puniti:",
+   "opzioni": {
+    "A": "con la consegna, quali più gravi trasgressioni",
+    "B": "con il rimprovero, se non hanno impedito la difesa",
+    "C": "con la consegna di rigore, quali comportamenti tipizzati",
+    "D": "con una sanzione di stato, per lesione del diritto di difesa"
+   },
+   "corretta": "C",
+   "spiegazione": "Il n. 42 dell'art. 751, co. 1, TUROM elenca tra i comportamenti puniti con la consegna di rigore quelli «intesi a limitare l'esercizio del mandato del difensore» (art. 1370, co. 3, COM); il n. 43 la violazione dei doveri d'ufficio da parte del difensore o dei componenti della commissione.",
+   "riferimenti": [
+    "TUROM art. 751, co. 1, nn. 42-43"
+   ],
+   "fonti": [
+    "Sinossi p. 269"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-073",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un allievo frequentatore di un corso presso un istituto militare viene indicato come difensore da un appuntato sottoposto a procedimento di rigore. La designazione è:",
+   "opzioni": {
+    "A": "valida, perché l'allievo frequentatore è comunque un militare in servizio",
+    "B": "valida, se il comandante dell'istituto di formazione lo autorizza per iscritto",
+    "C": "valida, purché l'allievo non sia di grado superiore al presidente",
+    "D": "non ammessa, perché i frequentatori dei corsi sono incompatibili"
+   },
+   "corretta": "D",
+   "spiegazione": "Il difensore non deve trovarsi nelle condizioni dell'art. 1380, co. 3, COM (art. 1370, co. 3, lett. b), e la lett. e) dell'art. 1380, co. 3, vi include i militari frequentatori dei corsi presso gli istituti militari. Né l'autorizzazione del comandante né il rispetto del limite di grado superano l'incompatibilità.",
+   "riferimenti": [
+    "COM art. 1370, co. 3, lett. b)",
+    "COM art. 1380, co. 3, lett. e)"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-074",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "I commi 2-5 dell'art. 1370 COM (difensore, comunicazioni, differimento) si applicano, nella disciplina di corpo:",
+   "opzioni": {
+    "A": "solo al procedimento per la consegna di rigore",
+    "B": "a tutti i procedimenti di corpo, richiamo compreso",
+    "C": "ai procedimenti per il rimprovero e la consegna",
+    "D": "a nessun procedimento di corpo, ma solo a quelli di stato"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1370, co. 6, COM: i commi 2, 3, 4 e 5 non si applicano ai procedimenti di corpo instaurati per una sanzione diversa dalla consegna di rigore. Nel corpo, quindi, difensore militare e differimento riguardano solo il procedimento di rigore; restano ferme, per tutti, la contestazione e le giustificazioni (co. 1).",
+   "riferimenti": [
+    "COM art. 1370, co. 1 e 6"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-075",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "L'incolpato non si presenta alla seduta di rigore e non chiede il differimento; il difensore d'ufficio partecipa. Secondo il Consiglio di Stato:",
+   "opzioni": {
+    "A": "la seduta andava rinviata d'ufficio, essendo assente l'incolpato regolarmente convocato",
+    "B": "il differimento andava chiesto alla convocazione; la difesa era assicurata dal difensore d'ufficio",
+    "C": "la sanzione è nulla per violazione del contraddittorio, essendo mancata l'audizione dell'incolpato",
+    "D": "il comandante doveva nominare un secondo difensore, di fiducia, in luogo di quello d'ufficio"
+   },
+   "corretta": "B",
+   "spiegazione": "Cons. Stato, sez. II, 1° luglio 2026, n. 5228: il differimento (art. 1370, co. 5, COM) va chiesto in occasione della convocazione, e la mancata richiesta risultava dal verbale; le garanzie difensive erano assicurate dal difensore d'ufficio nominato dall'amministrazione, avendo l'incolpato rinunciato a sceglierne uno di fiducia.",
+   "riferimenti": [
+    "Cons. Stato, sez. II, 1° luglio 2026, n. 5228",
+    "COM art. 1370, co. 5"
+   ],
+   "fonti": [
+    "repertorio della giurisprudenza"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-076",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "nozione",
+   "difficolta": 3,
+   "domanda": "La regola per cui il difensore «è ammesso a intervenire alle sedute della commissione di disciplina anche se l'incolpato non si presenta» (art. 1370, co. 3, lett. f), COM):",
+   "opzioni": {
+    "A": "autorizza l'incolpato di rigore a non presentarsi alla seduta senza alcuna conseguenza",
+    "B": "impone di rinviare la seduta di rigore ogni volta che l'incolpato sia assente",
+    "C": "riguarda la commissione di stato; nel corpo l'incolpato convocato deve partecipare",
+    "D": "vale solo per il difensore di fiducia, non per quello designato d'ufficio dal comandante"
+   },
+   "corretta": "C",
+   "spiegazione": "La lett. f) si riferisce alla commissione di disciplina del procedimento di stato. Nel procedimento di corpo la seduta è servizio e l'incolpato convocato ha l'obbligo di partecipare, salvo il differimento per effettivo legittimo impedimento (art. 1370, co. 5, COM).",
+   "riferimenti": [
+    "COM art. 1370, co. 3, lett. f), e co. 5"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-077",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.c",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "La nota esplicativa del comandante di reparto ai fini disciplinari trova il suo primo fondamento:",
+   "opzioni": {
+    "A": "nell'art. 1398, co. 8, COM, sulla comunicazione al compilatore del rapporto",
+    "B": "nell'art. 1366 COM, sull'inoltro del ricorso gerarchico per il tramite del superiore",
+    "C": "nell'art. 1372 COM, sull'annullamento d'ufficio degli atti del procedimento",
+    "D": "nell'art. 726 TUROM, sulla responsabilità del comandante di corpo per la disciplina"
+   },
+   "corretta": "D",
+   "spiegazione": "Codice e testo unico non nominano la nota esplicativa. Il fondamento è l'art. 726, co. 2, TUROM: il comandante di corpo «è direttamente responsabile della disciplina» e va informato; poi l'Istruzione sul carteggio (nn. 71-72) e le norme sulla documentazione matricolare (art. 1023 COM; art. 685 TUROM). L'art. 1398, co. 8, riguarda invece la comunicazione delle decisioni al compilatore del rapporto.",
+   "riferimenti": [
+    "TUROM art. 726, co. 2",
+    "COM art. 1023, co. 1, lett. d)"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi p. 265"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-078",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.c",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Secondo l'Istruzione sul carteggio per l'Arma (n. 71), il superiore competente a infliggere la punizione, nel comunicarne la motivazione, indica tra l'altro:",
+   "opzioni": {
+    "A": "precedenti disciplinari, data e grado, quadro d'avanzamento, domande, trasferimenti",
+    "B": "il parere dei comandi intermedi sulla sanzione inflitta e sulla sua congruità",
+    "C": "le memorie integrali del militare e la relata di notifica della contestazione",
+    "D": "la proposta di trascrizione o di non trascrizione a matricola, con le ragioni"
+   },
+   "corretta": "A",
+   "spiegazione": "Il n. 71 dell'Istruzione sul carteggio (Pubbl. N. I-4) elenca: precedenti disciplinari (ottimi, buoni, mediocri, cattivi), data della mancanza e grado rivestito, iscrizione o no sul quadro di avanzamento, domande in corso, eventuale proposta di trasferimento. Sono i dati che chiudono la nota esplicativa; la trascrizione la dispone il comandante di corpo (n. 72).",
+   "riferimenti": [
+    "Istruzione sul carteggio per l'Arma (Pubbl. N. I-4), nn. 71-72"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi pp. 265-266"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-079",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.c",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "La trascrizione della sanzione di corpo nella documentazione personale del militare:",
+   "opzioni": {
+    "A": "è disposta dal comandante di reparto ai fini disciplinari con la notifica",
+    "B": "è disposta dal comandante di corpo ed eseguita a matricola dal CNA di Chieti",
+    "C": "è automatica, senza alcuna disposizione, dopo trenta giorni dalla notifica",
+    "D": "è disposta dal comandante provinciale dopo la decisione dell'eventuale ricorso gerarchico"
+   },
+   "corretta": "B",
+   "spiegazione": "Il comandante di corpo dispone la trascrizione (Istruzione sul carteggio, n. 72), dopo il controllo di legittimità sulla nota esplicativa, e trasmette il provvedimento al Centro Nazionale Amministrativo di Chieti per l'annotazione a matricola. Il richiamo non si trascrive (art. 1359, co. 3, COM).",
+   "riferimenti": [
+    "Istruzione sul carteggio (Pubbl. N. I-4), n. 72",
+    "COM art. 1359, co. 3"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-080",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.c",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Tra gli eventi registrati dalla documentazione matricolare, l'art. 1023, co. 1, COM indica:",
+   "opzioni": {
+    "A": "solo le sanzioni di stato, non quelle di corpo",
+    "B": "solo i procedimenti penali definiti con condanna",
+    "C": "gli eventi di natura penale e disciplinare",
+    "D": "le sanzioni di corpo superiori al rimprovero"
+   },
+   "corretta": "C",
+   "spiegazione": "L'art. 1023, co. 1, lett. d), COM include «gli eventi di natura penale e disciplinare»; l'art. 685, co. 1, lett. l)-n), TUROM specifica procedimenti penali, procedimenti disciplinari di stato e provvedimenti disciplinari di corpo (data della violazione, specie e durata della sanzione, autorità e motivazione). Il richiamo, però, non si trascrive (art. 1359, co. 3).",
+   "riferimenti": [
+    "COM art. 1023, co. 1, lett. d)",
+    "TUROM art. 685, co. 1, lett. l)-n)"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-081",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.c",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "Per i provvedimenti disciplinari di corpo, l'art. 685, co. 1, lett. n), TUROM prevede l'annotazione di:",
+   "opzioni": {
+    "A": "solo la specie della sanzione, il reparto del militare e la data della notifica",
+    "B": "l'autorità che ha redatto il rapporto, i testimoni sentiti e l'esito delle memorie",
+    "C": "la sola data della notifica, l'esito dell'eventuale ricorso e il grado rivestito",
+    "D": "data della violazione, specie e durata della sanzione, autorità che punisce e motivazione"
+   },
+   "corretta": "D",
+   "spiegazione": "L'art. 685, co. 1, lett. n), TUROM elenca: data o periodo di commissione della violazione; specie ed eventuale durata della sanzione; autorità che punisce e motivazione del provvedimento. Per questo la nota esplicativa trasmette la motivazione, che il Centro Nazionale Amministrativo trascrive.",
+   "riferimenti": [
+    "TUROM art. 685, co. 1, lett. n)"
+   ],
+   "fonti": [
+    "norma.py (TUROM)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-082",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.c",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "La nota esplicativa del comandante di compagnia è indirizzata al comando di corpo e trasmessa:",
+   "opzioni": {
+    "A": "per via gerarchica, con lettera a parte e senza valutazioni dei comandi intermedi",
+    "B": "direttamente al comando di corpo, senza passare dai comandi intermedi, con lettera a parte",
+    "C": "per via gerarchica, con il parere motivato di ciascun comando intermedio sulla sanzione",
+    "D": "al Centro Nazionale Amministrativo, per conoscenza al comando di corpo"
+   },
+   "corretta": "A",
+   "spiegazione": "La nota si inoltra per via gerarchica (compagnia, gruppo, provinciale) con lettera di trasmissione a parte. I comandi intermedi non esprimono valutazioni: hanno una competenza sul ricorso gerarchico contro le sanzioni del comandante di reparto (art. 1363, co. 1, COM) e chi si esprime sul merito non può poi decidere con imparzialità.",
+   "riferimenti": [
+    "COM art. 1363, co. 1",
+    "COM art. 1366"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi p. 265"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-083",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "Secondo TAR Liguria, sez. I, n. 153/2024, l'autorità che ha già espresso un giudizio sulla vicenda disciplinare, anche favorevole al militare:",
+   "opzioni": {
+    "A": "deve astenersi dal decidere il ricorso gerarchico, che va rimesso a una diversa autorità sovraordinata",
+    "B": "può decidere il ricorso gerarchico, se il suo giudizio era favorevole",
+    "C": "può decidere il ricorso, ma deve motivare in modo rafforzato",
+    "D": "deve decidere il ricorso, non essendo prevista astensione nell'ordinamento militare"
+   },
+   "corretta": "A",
+   "spiegazione": "TAR Liguria, sez. I, 21 febbraio 2024, n. 153: nell'attività amministrativa valutativa vige l'obbligo di astensione di chi ha già espresso giudizi in una fase precedente (art. 97 Cost.; art. 51, n. 4, c.p.c.), anche nei procedimenti disciplinari militari e anche se il giudizio era favorevole; annullato il rigetto del ricorso gerarchico deciso dal Comandante interregionale che si era espresso per la disciplina di corpo.",
+   "riferimenti": [
+    "TAR Liguria, sez. I, 21 febbraio 2024, n. 153",
+    "Cost. art. 97"
+   ],
+   "fonti": [
+    "repertorio della giurisprudenza"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-084",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.c",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Nel caso del richiamo, la nota esplicativa:",
+   "opzioni": {
+    "A": "non si redige, perché il richiamo è verbale e non viene trascritto",
+    "B": "si redige, e il comandante di corpo ne prende atto senza trascrizione",
+    "C": "si redige solo se il militare ne fa richiesta per la propria tutela",
+    "D": "si redige e il comandante di corpo dispone la trascrizione a Chieti"
+   },
+   "corretta": "B",
+   "spiegazione": "La nota esplicativa si fa sempre, anche se si infligge il richiamo o non si punisce: non prendere provvedimenti è decidere, e il comandante di corpo deve esserne informato. Per il richiamo non vi è trascrizione (art. 1359, co. 3, COM): il comandante di corpo scrive solo ai comandi dipendenti che «si prende atto», e per il comandante di reparto la pratica è chiusa.",
+   "riferimenti": [
+    "COM art. 1359, co. 3",
+    "TUROM art. 726, co. 2"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-085",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Contro una sanzione disciplinare di corpo, il ricorso giurisdizionale o straordinario (art. 1363, co. 2, COM):",
+   "opzioni": {
+    "A": "è ammesso direttamente, in alternativa al ricorso gerarchico",
+    "B": "è ammesso solo dopo il gerarchico o decorsi novanta giorni dalla sua presentazione",
+    "C": "è ammesso solo dopo l'istanza di riesame, decisa entro novanta giorni",
+    "D": "non è mai ammesso, essendo la sanzione di corpo un atto interno dell'amministrazione"
+   },
+   "corretta": "B",
+   "spiegazione": "L'art. 1363, co. 2, COM esclude il ricorso giurisdizionale o straordinario se prima non è stato esperito il ricorso gerarchico o non sono trascorsi novanta giorni dalla sua presentazione. Per questo l'autorità che deciderà il gerarchico deve restare imparziale. Il riesame (co. 3) è una facoltà autonoma.",
+   "riferimenti": [
+    "COM art. 1363, co. 2-3"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-086",
+   "argomento": "autotutela",
+   "sinossi": "IX.7.a",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "L'annullamento d'ufficio degli atti illegittimi del procedimento disciplinare è consentito (art. 1372 COM):",
+   "opzioni": {
+    "A": "senza limiti di tempo, trattandosi di atti interni dell'amministrazione",
+    "B": "solo su istanza del militare interessato, presentata entro sei mesi",
+    "C": "nei limiti della legge generale sul procedimento amministrativo",
+    "D": "solo da parte del giudice amministrativo, su ricorso dell'interessato"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 1372 COM: è consentito il potere di annullamento d'ufficio degli atti del procedimento disciplinare riconosciuti illegittimi, nei limiti dell'art. 21-nonies della L. 241/1990 (interesse pubblico, termine ragionevole, interessi dei destinatari). È un potere dell'amministrazione, esercitabile d'ufficio.",
+   "riferimenti": [
+    "COM art. 1372",
+    "L. 241/1990, art. 21-nonies"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-087",
+   "argomento": "autotutela",
+   "sinossi": "IX.7.a",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "Annullati in autotutela uno o più atti del procedimento disciplinare, il nuovo procedimento riprende dal primo atto annullato (art. 1373 COM):",
+   "opzioni": {
+    "A": "entro novanta giorni dalla notifica dell'annullamento al militare interessato",
+    "B": "entro trenta giorni dalla decisione del ricorso gerarchico accolto, a pena di decadenza",
+    "C": "quando lo ritiene l'autorità, essendo il termine soltanto ordinatorio e sollecitatorio",
+    "D": "nel termine perentorio di sessanta giorni dalla piena conoscenza dell'annullamento"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1373 COM: il nuovo procedimento riprende, a partire dal primo degli atti annullati, nel termine perentorio di sessanta giorni dalla data in cui l'amministrazione ha avuto piena conoscenza dell'annullamento o dalla data di adozione del provvedimento di autotutela.",
+   "riferimenti": [
+    "COM art. 1373"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "lezione 11 (18.11.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-088",
+   "argomento": "autotutela",
+   "sinossi": "IX.7.a",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Nel procedimento di novanta giorni il comandante di compagnia ha assegnato 45 giorni per le memorie anziché 60; il militare ha presentato memorie complete, senza riserve e senza chiedere la remissione in termini. Il vizio:",
+   "opzioni": {
+    "A": "rende nulla la sanzione, perché il diritto di difesa è indisponibile",
+    "B": "è un eccesso di potere che impone in ogni caso l'annullamento",
+    "C": "è una violazione di legge che, in concreto, non ha leso la difesa e non è utilmente eccepibile",
+    "D": "è irrilevante, perché il termine per le memorie è lasciato alla discrezione del comandante"
+   },
+   "corretta": "C",
+   "spiegazione": "Il termine andava fissato in sessanta giorni (art. 1029, co. 2, TUROM): è violazione di legge, vizio di annullabilità e non di nullità. Il militare che si è difeso senza eccepire e senza chiedere la remissione in termini ha esaurito la difesa: il vizio non ha arrecato pregiudizio (Cons. Stato, sez. IV, 20 gennaio 2020, n. 448; sez. IV, 16 aprile 2012, n. 2161). Annullare e rinnovare (art. 1373 COM) porterebbe alla stessa decisione.",
+   "riferimenti": [
+    "TUROM art. 1029, co. 2",
+    "Cons. Stato, sez. IV, 20 gennaio 2020, n. 448",
+    "Cons. Stato, sez. IV, 16 aprile 2012, n. 2161"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "repertorio della giurisprudenza"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-089",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.c",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "Esaminata la nota esplicativa, il comandante di corpo che ritiene la sanzione del comandante di reparto troppo lieve:",
+   "opzioni": {
+    "A": "non può riformarla nel merito: annulla solo per illegittimità e può farne rilievo",
+    "B": "può sostituirla con una sanzione più grave, dandone comunicazione scritta al militare",
+    "C": "deve rimettere gli atti al comandante provinciale perché ne disponga la riforma",
+    "D": "può riaprire il procedimento e infliggere la consegna di rigore per lo stesso fatto"
+   },
+   "corretta": "A",
+   "spiegazione": "Il controllo del comandante di corpo sulla nota esplicativa è di legittimità, non di merito: può annullare gli atti illegittimi (art. 1372 COM), non sostituire la sanzione. Può però scrivere al comandante di reparto, con lettera riservata e per conoscenza al comandante provinciale, che la situazione meritava una sanzione superiore, esortandolo a maggiore incisività. Il fatto già punito non può essere punito di nuovo (art. 1371).",
+   "riferimenti": [
+    "COM art. 1371",
+    "COM art. 1372"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-090",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "nozione",
+   "difficolta": 1,
+   "domanda": "Ai sensi dell'art. 1393, co. 1, primo periodo, COM, il procedimento disciplinare per fatti per i quali procede l'autorità giudiziaria:",
+   "opzioni": {
+    "A": "è avviato solo dopo la sentenza penale irrevocabile",
+    "B": "è avviato, proseguito e concluso anche in pendenza del procedimento penale",
+    "C": "è avviato ma sospeso fino alla richiesta di rinvio a giudizio",
+    "D": "è avviato solo se il militare vi consente"
+   },
+   "corretta": "B",
+   "spiegazione": "È la regola generale, che ha superato la pregiudiziale penale: il procedimento disciplinare è avviato, proseguito e concluso anche in pendenza del procedimento penale. Le eccezioni sono nel secondo periodo (rinvio per le infrazioni di maggiore gravità) e nel terzo (fatti commessi in servizio in adempimento dei doveri).",
+   "riferimenti": [
+    "COM art. 1393, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-091",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "L'art. 1393, co. 1, COM parla di «pendenza del procedimento penale». Il riferimento comprende:",
+   "opzioni": {
+    "A": "solo il processo, dall'esercizio dell'azione penale alla sentenza",
+    "B": "solo il giudizio di primo grado",
+    "C": "anche la fase delle indagini preliminari",
+    "D": "solo il procedimento davanti al tribunale militare"
+   },
+   "corretta": "C",
+   "spiegazione": "Il codice di procedura penale distingue il procedimento (che comprende le indagini preliminari) dal processo (che inizia con l'esercizio dell'azione penale). La norma parla di procedimento: rileva quindi già la notizia dello svolgimento di indagini, non la richiesta di rinvio a giudizio.",
+   "riferimenti": [
+    "COM art. 1393, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Guida tecnica (9ª ed. 2026) p. 24"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-092",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Per usare nel procedimento disciplinare gli atti di un'indagine penale ancora coperti dal segreto istruttorio, l'amministrazione:",
+   "opzioni": {
+    "A": "può acquisirli direttamente, prevalendo l'interesse disciplinare",
+    "B": "deve attendere la sentenza di primo grado",
+    "C": "deve sospendere il procedimento disciplinare",
+    "D": "chiede all'autorità giudiziaria il nulla osta all'ostensione degli atti"
+   },
+   "corretta": "D",
+   "spiegazione": "La regola generale consente di procedere, ma gli atti d'indagine non si usano liberamente: occorre il nulla osta dell'autorità giudiziaria all'ostensione degli atti. Se il nulla osta manca e gli elementi conoscitivi sono insufficienti, per le infrazioni di maggiore gravità il procedimento può essere promosso al termine di quello penale (art. 1393, co. 1, secondo periodo, COM).",
+   "riferimenti": [
+    "COM art. 1393, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-093",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un carabiniere è denunciato per ingiuria a un collega durante l'adunata, davanti a numerosi testimoni; il fatto è punibile con la consegna. Il comandante:",
+   "opzioni": {
+    "A": "procede subito, perché non ricorrono i presupposti del rinvio",
+    "B": "deve rinviare il procedimento al termine di quello penale",
+    "C": "deve sospendere il procedimento fino all'archiviazione o alla sentenza",
+    "D": "può scegliere liberamente se procedere o attendere"
+   },
+   "corretta": "A",
+   "spiegazione": "Il rinvio del secondo periodo richiede un'infrazione di maggiore gravità (consegna di rigore o sanzione di stato) e particolare complessità dell'accertamento o insufficienza degli elementi. Una mancanza da consegna, chiara e testimoniata, segue la regola generale: per le infrazioni di minore gravità estranee al servizio la regola è inderogabile.",
+   "riferimenti": [
+    "COM art. 1393, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi p. 251",
+    "lezione 09 (11.11.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-094",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un militare in servizio riceve denaro per compiere un atto del proprio ufficio e viene indagato per corruzione. Ai fini dell'art. 1393, co. 1, COM:",
+   "opzioni": {
+    "A": "il procedimento non può essere avviato, trattandosi di fatto commesso nello svolgimento delle funzioni",
+    "B": "il fatto non è compiuto in adempimento dei doveri di servizio: non opera il terzo periodo",
+    "C": "il procedimento deve essere sospeso fino all'archiviazione",
+    "D": "l'amministrazione non può procedere senza il consenso del pubblico ministero"
+   },
+   "corretta": "B",
+   "spiegazione": "Il terzo periodo riguarda atti e comportamenti «nello svolgimento delle proprie funzioni, in adempimento di obblighi e doveri di servizio»: occorre un nesso di strumentalità con l'adempimento del dovere. La corruzione distorce le funzioni anziché adempierle: si applicano la regola generale o, per le infrazioni di maggiore gravità, il rinvio del secondo periodo.",
+   "riferimenti": [
+    "COM art. 1393, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi pp. 251-252"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-095",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "nozione",
+   "difficolta": 3,
+   "domanda": "Perché operi il terzo periodo dell'art. 1393, co. 1, COM (fatti commessi in servizio) occorre:",
+   "opzioni": {
+    "A": "che il fatto sia avvenuto in orario e luogo di servizio, qualunque ne sia lo scopo",
+    "B": "che il militare fosse in uniforme al momento del fatto",
+    "C": "un nesso di strumentalità diretto tra l'adempimento del dovere e il comportamento",
+    "D": "che il fatto sia stato commesso su ordine di un superiore"
+   },
+   "corretta": "C",
+   "spiegazione": "Sono escluse le azioni che, pur compiute in orario e luogo di servizio, attengono alla sfera individuale, e quelle compiute solo «in occasione» del servizio: serve un nesso di strumentalità diretto con l'adempimento dei doveri. Ad esempio, il militare che durante un inseguimento esplode colpi per impedire una rapina.",
+   "riferimenti": [
+    "COM art. 1393, co. 1"
+   ],
+   "fonti": [
+    "Sinossi p. 252",
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-096",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "confronto",
+   "difficolta": 3,
+   "domanda": "Il rinvio del procedimento disciplinare per i fatti commessi in servizio in adempimento dei doveri (terzo periodo dell'art. 1393, co. 1, COM), rispetto a quello per le infrazioni complesse (secondo periodo):",
+   "opzioni": {
+    "A": "è costitutivo, perché nasce da una valutazione di merito dell'autorità",
+    "B": "è facoltativo, mentre l'altro è obbligatorio",
+    "C": "richiede il parere della commissione di disciplina",
+    "D": "è dichiarativo di un effetto già previsto dalla legge, mentre l'altro è costitutivo"
+   },
+   "corretta": "D",
+   "spiegazione": "Nel terzo periodo l'autorità prende atto che il fatto è avvenuto in servizio e in adempimento dei doveri: il rinvio è obbligatorio e dichiarativo (la Guida tecnica lo dice «meramente dichiarativo»). Nel secondo periodo valuta la complessità o l'insufficienza degli elementi: il rinvio è costitutivo.",
+   "riferimenti": [
+    "COM art. 1393, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Guida tecnica (9ª ed. 2026) p. 24"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-097",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "competenza",
+   "difficolta": 3,
+   "domanda": "Nell'Arma, il rinvio dell'esame disciplinare ai sensi dell'art. 1393 COM per un sottufficiale è disposto:",
+   "opzioni": {
+    "A": "dal comandante di vertice (interregionale), competente a ordinare l'inchiesta formale",
+    "B": "dal comandante di corpo, per qualsiasi categoria di militari del corpo, senza distinzioni",
+    "C": "dal Comandante Generale, per tutti i militari dell'Arma, quale vertice della Forza armata",
+    "D": "dal comandante di reparto ai fini disciplinari, che ha ricevuto la notizia del fatto"
+   },
+   "corretta": "A",
+   "spiegazione": "Il rinvio spetta all'autorità competente a ordinare l'inchiesta formale (art. 1378 COM): nell'Arma, il comandante di corpo per appuntati e carabinieri, il comandante di vertice (interregionale) per ispettori e sovrintendenti, il Comandante Generale per gli ufficiali fino a tenente colonnello, il Ministro della difesa per colonnelli e generali.",
+   "riferimenti": [
+    "COM art. 1378, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Guida tecnica (9ª ed. 2026) p. 24"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-098",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "termini",
+   "difficolta": 3,
+   "domanda": "La determinazione di rinviare o sospendere il procedimento disciplinare per un fatto commesso in servizio è comunicata all'interessato e alla Direzione generale per il personale militare:",
+   "opzioni": {
+    "A": "entro trenta giorni dalla conoscenza del fatto",
+    "B": "entro sessanta giorni dalla conclusione degli accertamenti preliminari",
+    "C": "entro novanta giorni dall'iscrizione della notizia di reato",
+    "D": "solo dopo la conclusione del procedimento penale"
+   },
+   "corretta": "B",
+   "spiegazione": "Le istruzioni della DGPM prevedono la comunicazione entro sessanta giorni dalla conclusione degli accertamenti preliminari (modelli 2.A e 2.B). Finché vi è il segreto istruttorio, la determinazione si tiene agli atti e si notifica quando il segreto è venuto meno.",
+   "riferimenti": [
+    "COM art. 1393, co. 1"
+   ],
+   "fonti": [
+    "Guida tecnica (9ª ed. 2026) pp. 24-25",
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-099",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "nozione",
+   "difficolta": 3,
+   "domanda": "Se l'autorità non adotta la determinazione formale di rinvio per un fatto commesso in servizio in adempimento dei doveri:",
+   "opzioni": {
+    "A": "il procedimento instaurato dopo il giudizio penale è nullo",
+    "B": "l'azione disciplinare si estingue per decorso del termine",
+    "C": "il procedimento instaurato dopo il giudizio penale non è per questo invalido",
+    "D": "il militare può chiedere la riapertura entro sei mesi"
+   },
+   "corretta": "C",
+   "spiegazione": "La mancata determinazione di rinvio nei casi del terzo periodo non invalida il procedimento instaurato successivamente: la norma esclude in radice la valutazione disciplinare concorrente, e la determinazione è meramente dichiarativa dell'insussistenza, in quel momento, del potere disciplinare.",
+   "riferimenti": [
+    "COM art. 1393, co. 1"
+   ],
+   "fonti": [
+    "Guida tecnica (9ª ed. 2026) p. 24"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-100",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Quando il procedimento disciplinare è sospeso o non avviato ai sensi dell'art. 1393, co. 1, COM, l'amministrazione:",
+   "opzioni": {
+    "A": "non può adottare alcuna misura fino alla sentenza",
+    "B": "può infliggere una sanzione di corpo provvisoria",
+    "C": "deve trasferire il militare ad altro reparto",
+    "D": "può adottare la sospensione precauzionale dall'impiego"
+   },
+   "corretta": "D",
+   "spiegazione": "L'ultimo periodo dell'art. 1393, co. 1, fa salva la sospensione precauzionale dall'impiego dell'art. 916 COM (militare imputato per un reato da cui può derivare la perdita del grado) in caso di sospensione o mancato avvio del procedimento disciplinare. Non esistono sanzioni disciplinari «provvisorie».",
+   "riferimenti": [
+    "COM art. 1393, co. 1",
+    "COM art. 916, co. 1"
+   ],
+   "fonti": [
+    "Sinossi p. 252"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-101",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "Il procedimento disciplinare non sospeso si è concluso con una sanzione; poi il militare è assolto con sentenza irrevocabile perché il fatto non sussiste. La riapertura (art. 1393, co. 2, COM):",
+   "opzioni": {
+    "A": "avviene a istanza di parte, entro sei mesi dall'irrevocabilità, a pena di decadenza",
+    "B": "avviene d'ufficio entro novanta giorni dalla conoscenza della sentenza",
+    "C": "è automatica e comporta l'annullamento della sanzione",
+    "D": "avviene a istanza di parte senza limiti di tempo"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1393, co. 2, COM: l'autorità competente, a istanza di parte da proporsi entro il termine di decadenza di sei mesi dall'irrevocabilità, riapre il procedimento per modificarne o confermarne l'atto conclusivo. Non vi è annullamento automatico: un fatto non reato può essere disciplinarmente rilevante.",
+   "riferimenti": [
+    "COM art. 1393, co. 2"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-102",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "La riapertura su istanza di parte dell'art. 1393, co. 2, COM presuppone un'assoluzione irrevocabile che riconosca che:",
+   "opzioni": {
+    "A": "il reato è estinto per prescrizione o per amnistia",
+    "B": "il fatto non sussiste, non costituisce illecito penale o il militare non lo ha commesso",
+    "C": "il militare non è punibile per particolare tenuità del fatto",
+    "D": "il militare ha agito per eccesso di zelo nell'adempimento del servizio"
+   },
+   "corretta": "B",
+   "spiegazione": "Le tre formule sono: il fatto non sussiste, non costituisce illecito penale, il militare non lo ha commesso (art. 1393, co. 2, COM; cfr. art. 653, co. 1, c.p.p.). Le pronunce di estinzione del reato o di non punibilità non bastano.",
+   "riferimenti": [
+    "COM art. 1393, co. 2",
+    "c.p.p. art. 653, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-103",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Il procedimento disciplinare concluso senza sanzioni è seguito da una condanna penale irrevocabile. Ai sensi dell'art. 1393, co. 3, COM:",
+   "opzioni": {
+    "A": "il militare può chiedere la riapertura entro sei mesi dall'irrevocabilità",
+    "B": "l'amministrazione non può più procedere, per il ne bis in idem",
+    "C": "l'autorità competente riapre d'ufficio il procedimento per rivalutarlo",
+    "D": "il militare è automaticamente sanzionato con la perdita del grado per rimozione"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 1393, co. 3, COM: l'autorità competente riapre d'ufficio il procedimento per valutare le determinazioni conclusive; lo riapre anche se la condanna rivela un fatto da perdita del grado o cessazione dalla ferma, mentre era stata inflitta una sanzione diversa. Nessuna sanzione è automatica.",
+   "riferimenti": [
+    "COM art. 1393, co. 3"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-104",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "Nei casi di riapertura dell'art. 1393, co. 2 e 3, COM, il procedimento è riaperto e concluso (co. 4):",
+   "opzioni": {
+    "A": "entro trenta giorni e concluso entro novanta dalla riapertura",
+    "B": "entro sessanta giorni e concluso entro centoventi dalla riapertura",
+    "C": "entro sei mesi e concluso entro un anno dalla riapertura",
+    "D": "entro novanta giorni e concluso entro duecentosettanta"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1393, co. 4, COM: avvio o riapertura entro novanta giorni dalla conoscenza integrale della sentenza o dalla presentazione dell'istanza; conclusione entro duecentosettanta giorni dall'avvio o dalla riapertura. La riapertura avviene con il rinnovo della contestazione dell'addebito.",
+   "riferimenti": [
+    "COM art. 1393, co. 4"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-105",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "La riapertura del procedimento disciplinare dopo il giudizio penale (art. 1393, co. 2-3, COM) rispetto al principio del ne bis in idem:",
+   "opzioni": {
+    "A": "non lo viola: è un'eccezione di legge che riesamina il primo provvedimento",
+    "B": "lo viola, ma è giustificata dall'interesse pubblico alla corretta disciplina",
+    "C": "lo viola solo se la prima sanzione era di corpo e la seconda di stato",
+    "D": "non lo riguarda, perché il ne bis in idem vale soltanto nel processo penale"
+   },
+   "corretta": "A",
+   "spiegazione": "La riapertura non aggiunge una sanzione alla prima: riesamina il provvedimento e, se del caso, lo modifica o lo conferma. È un'eccezione prevista dalla legge (un ne bis in idem «legalizzato»); il divieto di punire più volte lo stesso fatto con sanzioni di differente specie è nell'art. 1371 COM.",
+   "riferimenti": [
+    "COM art. 1393, co. 2-3",
+    "COM art. 1371"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-106",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "caso_pratico",
+   "difficolta": 2,
+   "domanda": "Un carabiniere interviene in una rapina, spara e uccide il rapinatore; è senza berretto. Il procedimento disciplinare sul fatto principale è rinviato. Il mancato uso del berretto:",
+   "opzioni": {
+    "A": "segue il rinvio, perché connesso al fatto oggetto del procedimento penale",
+    "B": "è una mancanza autonoma, contestabile senza ritardo",
+    "C": "non è mai punibile, perché commesso durante un intervento",
+    "D": "può essere contestato solo dopo la sentenza penale irrevocabile"
+   },
+   "corretta": "B",
+   "spiegazione": "È una mancanza autonoma: il procedimento penale non la copre. Può essere perseguita subito, e se è una mancanza di corpo va contestata senza ritardo: dopo sei o sette anni contrasterebbe con l'esigenza dell'oblio e con la funzione correttiva della sanzione. Di rado la si persegue, per la condizione del militare.",
+   "riferimenti": [
+    "COM art. 1393, co. 1",
+    "COM art. 1398, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi p. 253"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-107",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.2.a",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "Nei casi del secondo e terzo periodo dell'art. 1393, co. 1, COM, concluso il procedimento penale, il procedimento disciplinare di corpo è instaurato o ripreso:",
+   "opzioni": {
+    "A": "entro trenta giorni dal deposito della sentenza o del decreto penale",
+    "B": "dopo l'istanza del militare interessato, presentata entro novanta giorni",
+    "C": "senza ritardo dalla conoscenza integrale della sentenza o dell'archiviazione",
+    "D": "entro sei mesi dall'irrevocabilità della sentenza, a pena di decadenza"
+   },
+   "corretta": "C",
+   "spiegazione": "Art. 1398, co. 1-bis, COM (inserito dal D.Lgs. 91/2016): nei casi dell'art. 1393, co. 1, periodi secondo e terzo, il procedimento è instaurato o ripreso senza ritardo dalla data in cui l'amministrazione ha avuto conoscenza integrale della sentenza o del decreto penale irrevocabili, o del provvedimento di archiviazione. I sei mesi sono il termine dell'istanza di riapertura (art. 1393, co. 2).",
+   "riferimenti": [
+    "COM art. 1398, co. 1-bis",
+    "COM art. 1393, co. 2"
+   ],
+   "fonti": [
+    "norma.py (COM)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-108",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "confronto",
+   "difficolta": 2,
+   "domanda": "Rispetto alle altre Forze armate, nell'Arma la notizia che un proprio militare è indagato è di regola acquisita:",
+   "opzioni": {
+    "A": "solo con la notifica dell'avviso di conclusione delle indagini",
+    "B": "solo con la richiesta di rinvio a giudizio",
+    "C": "solo con la comunicazione del pubblico ministero al comando di corpo",
+    "D": "spesso già dall'informativa di reato, che l'Arma stessa redige"
+   },
+   "corretta": "D",
+   "spiegazione": "I Carabinieri redigono spesso essi stessi le informative sui propri militari e conoscono il fatto dall'indagine; le altre Forze armate lo apprendono da un atto garantito notificato al militare (sequestro, perquisizione, invito a rendere sommarie informazioni, avviso ex art. 415-bis c.p.p.). Per questo l'Arma interloquisce con il pubblico ministero per il nulla osta.",
+   "riferimenti": [
+    "COM art. 1393, co. 1",
+    "c.p.p. art. 415-bis"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E001",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Le infrazioni colpose non sono disciplinarmente rilevanti",
+    "B": "Il concorso disciplinare richiede il dolo di concorso",
+    "C": "L'età del manchevole non incide sulla specie della sanzione",
+    "D": "Le infrazioni intenzionali vanno punite con maggior rigore"
+   },
+   "corretta": "D",
+   "spiegazione": "L'art. 1355, co. 3, lett. a), COM aggrava le infrazioni intenzionali: ne esistono quindi anche di colpose, rilevanti. Il concorso disciplinare non richiede dolo di concorso, basta la violazione comune di un dovere; l'età è tra gli indici del co. 2 che determinano specie e durata.",
+   "riferimenti": [
+    "COM art. 1355, co. 2-3"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi p. 261"
+   ],
+   "trappole": [
+    "affermazioni",
+    "distinzione"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E002",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "Nel concorso di più militari nella stessa infrazione, la sanzione più severa va:",
+   "opzioni": {
+    "A": "al più elevato in grado o, a parità di grado, al più anziano",
+    "B": "al più anziano di servizio o, a parità, al più elevato in grado",
+    "C": "al più elevato in grado o, a parità di grado, al più giovane",
+    "D": "a chi ha ideato la condotta o, in mancanza, al più anziano"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1355, co. 4, COM: sanzione più severa al più elevato in grado o, a parità di grado, al più anziano. L'ordine dei criteri non si inverte (prima il grado, poi l'anzianità) e non conta chi ha ideato la condotta.",
+   "riferimenti": [
+    "COM art. 1355, co. 4"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E003",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "La regola dell'unica punizione per più trasgressioni anche in tempi diversi:",
+   "opzioni": {
+    "A": "vale solo per le sanzioni di corpo",
+    "B": "è sempre favorevole al manchevole",
+    "C": "impone il cumulo materiale delle durate",
+    "D": "si applica solo alle trasgressioni della stessa specie"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1355, co. 5, COM: unica punizione in relazione alla più grave e al comportamento complessivo, anche per trasgressioni di specie diversa: è una regola pro reo, comune a corpo e stato (la Guida tecnica la chiama «illecito disciplinare continuato»).",
+   "riferimenti": [
+    "COM art. 1355, co. 5"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "istituto-vicino",
+    "assoluti"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E004",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "La recidiva nelle mancanze da richiamo è punita con il rimprovero",
+    "B": "La recidiva nelle mancanze da rimprovero è punita con la consegna",
+    "C": "Del richiamo si tiene conto per la recidiva per tutta la carriera",
+    "D": "La recidiva non si applica in modo meccanico"
+   },
+   "corretta": "C",
+   "spiegazione": "Del richiamo si tiene conto solo nel biennio successivo e solo per la recidiva nelle mancanze da rimprovero (art. 1359, co. 4, COM). Le altre sono corrette: artt. 1360, co. 1, e 1361, co. 1, lett. b), COM; la recidiva va valutata in concreto (TAR Lazio, sez. I-bis, n. 6305/2022).",
+   "riferimenti": [
+    "COM artt. 1359, co. 4, 1360, co. 1, 1361, co. 1",
+    "TAR Lazio, sez. I-bis, 18 maggio 2022, n. 6305"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "negativa",
+    "affermazioni",
+    "assoluti"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E005",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "La fattispecie dell'unica punizione per più trasgressioni è definita:",
+   "opzioni": {
+    "A": "concorso formale di illeciti disciplinari",
+    "B": "recidiva reiterata specifica",
+    "C": "illecito disciplinare permanente",
+    "D": "illecito disciplinare continuato"
+   },
+   "corretta": "D",
+   "spiegazione": "La Guida tecnica della DGPM qualifica «illecito disciplinare continuato» la fattispecie dell'art. 1355, co. 5, COM, distinta dal «concorso» di più militari nella stessa infrazione (co. 4). Gli altri sono nomi di figure diverse o inesistenti nel diritto disciplinare.",
+   "riferimenti": [
+    "COM art. 1355, co. 4-5"
+   ],
+   "fonti": [
+    "Guida tecnica (9ª ed. 2026) p. 108"
+   ],
+   "trappole": [
+    "nome-esatto"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E006",
+   "argomento": "gradualita",
+   "sinossi": "VIII.2.a",
+   "tipo": "procedura",
+   "difficolta": 4,
+   "domanda": "Per unificare il nuovo procedimento a quello già in corso, il comandante:",
+   "opzioni": {
+    "A": "può prorogare di trenta giorni il termine del primo procedimento",
+    "B": "non deve contestare il nuovo fatto, già noto al manchevole",
+    "C": "deve in ogni caso rispettare il termine del primo procedimento",
+    "D": "deve attendere la chiusura del primo procedimento per decidere"
+   },
+   "corretta": "C",
+   "spiegazione": "L'unificazione (art. 1355, co. 5, COM) presuppone il primo procedimento in corso e non ne proroga il termine; il nuovo fatto va sempre contestato (art. 1370, co. 1). Attendere la chiusura del primo renderebbe impossibile l'unificazione.",
+   "riferimenti": [
+    "COM art. 1355, co. 5",
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "posizione-docente"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E007",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.b",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "La motivazione del provvedimento disciplinare di corpo deve essere:",
+   "opzioni": {
+    "A": "concisa e chiara",
+    "B": "dettagliata e cronologica",
+    "C": "estesa e circostanziata",
+    "D": "sintetica e generica"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1398, co. 6, COM: motivazione «concisa e chiara», che configuri esattamente l'infrazione con la disposizione violata o la negligenza e le circostanze di tempo e luogo. Dettaglio e ordine cronologico sono propri della contestazione; la genericità la vizia.",
+   "riferimenti": [
+    "COM art. 1398, co. 6"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "istituto-vicino",
+    "variante-minima"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E008",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.b",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Le valutazioni sulla condotta si scrivono nella contestazione degli addebiti",
+    "B": "La motivazione deve confutare uno per uno gli argomenti delle memorie",
+    "C": "La motivazione può riferirsi anche a un fatto emerso e non contestato",
+    "D": "Le valutazioni sulla condotta si scrivono solo nella motivazione"
+   },
+   "corretta": "D",
+   "spiegazione": "Le valutazioni («mostrando minore senso di responsabilità») stanno nella motivazione, non nella contestazione, che descrive il fatto. La motivazione deve corrispondere alla contestazione e non richiede la puntuale confutazione delle giustificazioni.",
+   "riferimenti": [
+    "COM art. 1398, co. 6",
+    "COM art. 1370, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "affermazioni",
+    "variante-minima"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E009",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "VIII.2.b",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Nel provvedimento, la durata della consegna si indica con la formula:",
+   "opzioni": {
+    "A": "«cinque giorni di consegna», senza altra indicazione",
+    "B": "«la consegna della durata di cinque giorni»",
+    "C": "«la consegna per cinque giorni consecutivi»",
+    "D": "«la consegna fino a un massimo di cinque giorni»"
+   },
+   "corretta": "B",
+   "spiegazione": "Si scrive la specie seguita dalla durata: «la consegna della durata di …» (o «la consegna di rigore della durata di …»), poi «per la seguente motivazione». È la forma dei modelli 4.F e 4.M della Guida tecnica.",
+   "riferimenti": [
+    "COM art. 1358, co. 4-5"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "posizione-docente"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E010",
+   "argomento": "esecuzione-sanzioni",
+   "sinossi": "VIII.2.b",
+   "tipo": "termini",
+   "difficolta": 4,
+   "domanda": "Il termine di novanta giorni del procedimento di corpo si rispetta se entro il novantesimo giorno:",
+   "opzioni": {
+    "A": "il provvedimento è notificato",
+    "B": "il provvedimento è adottato",
+    "C": "la sanzione è eseguita",
+    "D": "la sanzione è trascritta"
+   },
+   "corretta": "B",
+   "spiegazione": "Il termine (art. 1046, co. 1, lett. h), n. 6, TUROM) riguarda l'adozione del provvedimento; la notifica attiene all'efficacia. Esecuzione e trascrizione sono successive.",
+   "riferimenti": [
+    "TUROM art. 1046, co. 1, lett. h), n. 6"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "posizione-docente"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E011",
+   "argomento": "esecuzione-sanzioni",
+   "sinossi": "V.5",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "La consegna è esecutiva dalla notifica scritta",
+    "B": "La consegna è esecutiva dalla scadenza del termine per il ricorso",
+    "C": "La consegna è esecutiva dalla trascrizione a matricola",
+    "D": "La consegna è esecutiva dalla comunicazione verbale"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1361, co. 3, COM: il provvedimento è esecutivo dal giorno della comunicazione verbale all'interessato; lo stesso vale per la consegna di rigore (art. 1362, co. 9). La notifica scritta segue.",
+   "riferimenti": [
+    "COM art. 1361, co. 3",
+    "COM art. 1362, co. 9"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "affermazioni",
+    "variante-minima",
+    "istituto-vicino"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E012",
+   "argomento": "esecuzione-sanzioni",
+   "sinossi": "VIII.2.b",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "La decisione si comunica verbalmente anche se l'autorità non punisce",
+    "B": "Il richiamo non si comunica per iscritto né si trascrive",
+    "C": "Il rimprovero è trascritto nella documentazione personale del militare",
+    "D": "La consegna di rigore si notifica sempre prima di comunicarla a voce"
+   },
+   "corretta": "D",
+   "spiegazione": "La consegna di rigore è subito comunicata verbalmente e successivamente notificata per iscritto (art. 1362, co. 8, COM): l'ordine è inverso. Le altre sono corrette: art. 1398, co. 4-5; art. 1360, co. 3, COM.",
+   "riferimenti": [
+    "COM art. 1398, co. 4-5",
+    "COM art. 1362, co. 8",
+    "COM art. 1360, co. 3"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "negativa",
+    "affermazioni",
+    "assoluti"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E013",
+   "argomento": "potesta-sanzionatoria",
+   "sinossi": "V.4",
+   "tipo": "competenza",
+   "difficolta": 4,
+   "domanda": "La consegna di rigore può essere inflitta:",
+   "opzioni": {
+    "A": "dal Comandante di Reparto ai fini disciplinari",
+    "B": "esclusivamente dal Comandante di Corpo",
+    "C": "da qualsiasi superiore della linea gerarchica",
+    "D": "dal Comandante di Corpo e dal Comandante di Reparto"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1396, co. 1, COM: esclusivamente dal comandante del corpo o dell'ente presso cui il militare presta servizio. Il comandante di reparto può infliggere fino alla consegna (co. 2); qualsiasi superiore solo il richiamo (art. 1359, co. 2).",
+   "riferimenti": [
+    "COM art. 1396, co. 1-2",
+    "COM art. 1359, co. 2"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "istituto-vicino",
+    "assoluti"
+   ],
+   "test_vernice": true,
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E014",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "competenza",
+   "difficolta": 4,
+   "domanda": "Il Comandante di Corpo che vuole infliggere solo il rimprovero:",
+   "opzioni": {
+    "A": "segue la procedura semplificata prevista per il Comandante di Reparto",
+    "B": "delega il Comandante di Reparto ai fini disciplinari competente",
+    "C": "deve in ogni caso aprire il procedimento per la consegna di rigore",
+    "D": "non può farlo, essendo competente soltanto per la consegna di rigore"
+   },
+   "corretta": "C",
+   "spiegazione": "Il comandante di corpo infligge tutte e quattro le sanzioni di corpo, ma solo aprendo il procedimento di rigore e concludendolo con la sanzione minore: la procedura semplificata è propria del comandante di reparto ai fini disciplinari.",
+   "riferimenti": [
+    "COM art. 1396",
+    "COM art. 1399"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "lezione 13 (21.11.2026)"
+   ],
+   "trappole": [
+    "posizione-docente",
+    "istituto-vicino"
+   ],
+   "test_vernice": true,
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E015",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.1.d",
+   "tipo": "procedura",
+   "difficolta": 4,
+   "domanda": "I sottoprocedimenti della disciplina di corpo sono:",
+   "opzioni": {
+    "A": "due: ordinario e per la consegna di rigore, con la commissione",
+    "B": "quattro, uno per ciascuna delle sanzioni disciplinari di corpo",
+    "C": "tre: richiamo, fino alla consegna, consegna di rigore",
+    "D": "tre: per il richiamo, per il rimprovero e per la consegna"
+   },
+   "corretta": "C",
+   "spiegazione": "Tre: quello del richiamo (qualsiasi superiore), quello fino alla consegna (comandante di reparto, art. 1398 COM), quello per la consegna di rigore (comandante di corpo, artt. 1399-1400).",
+   "riferimenti": [
+    "COM artt. 1359, 1398, 1399, 1400"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima"
+   ],
+   "test_vernice": true,
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E016",
+   "argomento": "consegna-di-rigore",
+   "sinossi": "V.2.e",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "La consegna di rigore non può punire:",
+   "opzioni": {
+    "A": "i comportamenti elencati nell'art. 751 TUROM",
+    "B": "i fatti reato per cui non si chiede il procedimento penale",
+    "C": "i fatti che hanno determinato un giudizio penale",
+    "D": "le più gravi trasgressioni alle norme della disciplina"
+   },
+   "corretta": "D",
+   "spiegazione": "Le «più gravi trasgressioni» sono una delle ipotesi della consegna (art. 1361, co. 1, lett. c), COM). La consegna di rigore punisce solo i comportamenti dell'art. 751 TUROM e i casi dell'art. 1362, co. 7, lett. a) e b), COM.",
+   "riferimenti": [
+    "COM art. 1361, co. 1",
+    "COM art. 1362, co. 1 e 7"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "istituto-vicino",
+    "negativa"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E017",
+   "argomento": "consegna-di-rigore",
+   "sinossi": "V.2.e",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "Tra i fatti reato punibili con la consegna di rigore rientrano quelli:",
+   "opzioni": {
+    "A": "per cui il Comandante di Corpo ritenga di richiedere il procedimento penale",
+    "B": "per cui il Comandante di Corpo non ritenga di richiedere il procedimento penale",
+    "C": "per cui il Comandante di Reparto non ritenga di presentare denuncia",
+    "D": "per cui il pubblico ministero abbia chiesto l'archiviazione"
+   },
+   "corretta": "B",
+   "spiegazione": "La lett. a) riguarda i fatti previsti come reato per i quali il comandante di corpo non ritenga di richiedere il procedimento penale ai sensi dell'art. 260 c.p.m.p. (reati militari puniti fino a sei mesi di reclusione militare). Basta togliere il «non» per rendere falsa l'opzione.",
+   "riferimenti": [
+    "COM art. 1362, co. 7, lett. a)",
+    "c.p.m.p. art. 260"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "rinvio"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E018",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Il parere della commissione è facoltativo ma non vincolante",
+    "B": "Il parere della commissione è obbligatorio e anche vincolante",
+    "C": "Il parere della commissione è facoltativo ma vincolante",
+    "D": "Il parere della commissione è obbligatorio e non vincolante"
+   },
+   "corretta": "D",
+   "spiegazione": "Il comandante ha l'obbligo di sentire la commissione prima di decidere (art. 1400, co. 1, COM), ma il parere non è vincolante (art. 1399, co. 6): se se ne discosta deve motivare con particolare cura.",
+   "riferimenti": [
+    "COM art. 1400, co. 1",
+    "COM art. 1399, co. 6"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "affermazioni",
+    "variante-minima",
+    "qualifica"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E019",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "La commissione di disciplina per la consegna di rigore è composta da:",
+   "opzioni": {
+    "A": "tre militari: due di grado superiore e un pari grado",
+    "B": "tre militari: un superiore in grado e due pari grado dell'incolpato",
+    "C": "cinque militari: tre superiori in grado e due pari grado",
+    "D": "tre ufficiali, tutti di grado superiore a quello dell'incolpato"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1400, co. 2, COM: tre militari, di cui due di grado superiore e un pari grado del militare che ha mancato; presidente il più elevato in grado o, a parità, il più anziano; nominata dal comandante di corpo.",
+   "riferimenti": [
+    "COM art. 1400, co. 2"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E020",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "La commissione è nominata dal Comandante di Corpo",
+    "B": "La commissione è sempre unica se più militari hanno commesso la stessa mancanza",
+    "C": "Della commissione può far parte il superiore che ha rilevato la mancanza",
+    "D": "La commissione è presieduta dal più elevato in grado o dal più anziano"
+   },
+   "corretta": "C",
+   "spiegazione": "Il superiore che ha rilevato la mancanza e il militare offeso o danneggiato non possono far parte della commissione (art. 1400, co. 6, COM). Le altre sono corrette: nomina del comandante di corpo (co. 2, lett. b), commissione unica per più militari (co. 5, con il terzo componente pari grado che nella prassi cambia), presidenza del più elevato in grado o del più anziano (co. 2, lett. c).",
+   "riferimenti": [
+    "COM art. 1400, co. 2, 5, 6"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "negativa",
+    "affermazioni",
+    "assoluti"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E021",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "termini",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Il parere della commissione è reso per iscritto entro due ore",
+    "B": "Il parere della commissione è reso verbalmente entro ventiquattro ore",
+    "C": "Il parere della commissione è reso per iscritto entro lo stesso giorno",
+    "D": "Il parere della commissione è reso verbalmente entro due ore"
+   },
+   "corretta": "D",
+   "spiegazione": "Art. 1399, co. 5, COM: verbalmente, entro il tempo massimo di due ore (computate escludendo l'ora iniziale, art. 155 c.p.c.). «Possibilmente entro lo stesso giorno» è il tempo della decisione del comandante (co. 7).",
+   "riferimenti": [
+    "COM art. 1399, co. 5 e 7",
+    "c.p.c. art. 155"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "affermazioni",
+    "variante-minima",
+    "istituto-vicino"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E022",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "termini",
+   "difficolta": 4,
+   "domanda": "Il Comandante di Corpo rende nota la decisione sulla consegna di rigore:",
+   "opzioni": {
+    "A": "entro due ore dal parere",
+    "B": "possibilmente entro lo stesso giorno",
+    "C": "necessariamente entro lo stesso giorno",
+    "D": "entro tre giorni dalla seduta"
+   },
+   "corretta": "B",
+   "spiegazione": "Art. 1399, co. 7, COM: «possibilmente entro lo stesso giorno». Le due ore sono il termine del parere della commissione; il termine non è perentorio («necessariamente» è la trappola dell'avverbio).",
+   "riferimenti": [
+    "COM art. 1399, co. 7"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "assoluti",
+    "istituto-vicino"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E023",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "Il verbale della seduta di rigore è firmato:",
+   "opzioni": {
+    "A": "dal solo Comandante di Corpo",
+    "B": "dal Presidente della commissione",
+    "C": "dall'incolpato e dal difensore",
+    "D": "da tutti i componenti della commissione"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1399, co. 9, COM: il comandante di corpo fa redigere e firma il verbale; dell'incolpato e del difensore si riportano le generalità (TAR Lazio, sez. I-bis, n. 6305/2022, contro la circolare del 1999 che ne voleva anche le firme).",
+   "riferimenti": [
+    "COM art. 1399, co. 9",
+    "TAR Lazio, sez. I-bis, 18 maggio 2022, n. 6305"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "repertorio della giurisprudenza"
+   ],
+   "trappole": [
+    "regola-superata",
+    "assoluti"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E024",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "domanda": "Sul verbalizzante estraneo presente alla seduta della commissione si è pronunciato:",
+   "opzioni": {
+    "A": "CdS sez. III parere 4523/2008",
+    "B": "TAR Liguria sez. I sentenza 153/2024",
+    "C": "CdS sez. IV sentenza 448/2020",
+    "D": "TAR Lazio sez. I-bis sentenza 6305/2022"
+   },
+   "corretta": "A",
+   "spiegazione": "Cons. Stato, sez. III, parere n. 4523/2008: la presenza di estranei vizia il collegio solo se supera attività meramente serventi; legittimo il verbalizzante che non interviene. Le altre sono pronunce vere su altri temi: termine a difesa ridotto (448/2020), astensione nel ricorso gerarchico (153/2024), firma del verbale e recidiva (6305/2022).",
+   "riferimenti": [
+    "Cons. Stato, sez. III, parere n. 4523/2008"
+   ],
+   "fonti": [
+    "repertorio della giurisprudenza"
+   ],
+   "trappole": [
+    "estremi"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E025",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Il difensore non può essere di grado superiore al presidente della commissione",
+    "B": "Il difensore non può essere di grado inferiore a quello del presidente della commissione",
+    "C": "Il difensore deve essere di grado superiore a quello dell'incolpato",
+    "D": "Il difensore deve appartenere allo stesso corpo dell'incolpato"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1370, co. 3, lett. a), COM: non può essere di grado superiore a quello del presidente della commissione; per questo la composizione della commissione si indica nella contestazione. Può essere di qualsiasi ente o Forza armata (co. 2) e anche di grado inferiore all'incolpato.",
+   "riferimenti": [
+    "COM art. 1370, co. 2-3"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "affermazioni",
+    "variante-minima"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E026",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "Il difensore d'ufficio non può rifiutarsi salvo legittimo impedimento",
+    "B": "Il difensore non deve accettare alcun compenso per l'attività svolta",
+    "C": "Il difensore è dispensato dal servizio per tutta la durata del procedimento",
+    "D": "Nessuno può esercitare l'ufficio di difensore più di sei volte in dodici mesi"
+   },
+   "corretta": "C",
+   "spiegazione": "Il difensore non è dispensato dai normali obblighi di servizio, salvo il tempo necessario al mandato (art. 1370, co. 3, lett. d), COM). Le altre affermazioni sono corrette (co. 2 e co. 3, lett. c).",
+   "riferimenti": [
+    "COM art. 1370, co. 2-3"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "negativa",
+    "affermazioni",
+    "assoluti"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E027",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "I comportamenti intesi a limitare il mandato del difensore sono previsti:",
+   "opzioni": {
+    "A": "dal n. 43 dell'elenco dell'art. 751 TUROM",
+    "B": "dal n. 41 dell'elenco dell'art. 751 TUROM",
+    "C": "dal n. 44 dell'elenco dell'art. 751 TUROM",
+    "D": "dal n. 42 dell'elenco dell'art. 751 TUROM"
+   },
+   "corretta": "D",
+   "spiegazione": "Il n. 42 dell'art. 751, co. 1, TUROM punisce con la consegna di rigore i comportamenti intesi a limitare l'esercizio del mandato del difensore; il n. 43 la violazione dei doveri d'ufficio del difensore e dei componenti della commissione; il n. 41 l'inosservanza degli obblighi di esecuzione della consegna e della consegna di rigore; il n. 44 i comportamenti di discriminazione politica.",
+   "riferimenti": [
+    "TUROM art. 751, co. 1, nn. 42-43"
+   ],
+   "fonti": [
+    "Sinossi p. 269"
+   ],
+   "trappole": [
+    "estremi",
+    "variante-minima"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E028",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "Non può fare il militare difensore:",
+   "opzioni": {
+    "A": "un appuntato, se l'incolpato è maresciallo",
+    "B": "un militare della Guardia di Finanza",
+    "C": "un militare di altro corpo dell'Arma",
+    "D": "un frequentatore di un corso presso un istituto militare"
+   },
+   "corretta": "D",
+   "spiegazione": "I frequentatori dei corsi presso gli istituti militari sono incompatibili (art. 1380, co. 3, lett. e), richiamato dall'art. 1370, co. 3, lett. b), COM). Il difensore può essere di grado inferiore all'incolpato e di altro ente o Forza armata (art. 1370, co. 2).",
+   "riferimenti": [
+    "COM art. 1370, co. 2-3",
+    "COM art. 1380, co. 3, lett. e)"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "rinvio",
+    "istituto-vicino"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E029",
+   "argomento": "procedimento-consegna-rigore",
+   "sinossi": "VIII.3.a",
+   "tipo": "confronto",
+   "difficolta": 4,
+   "domanda": "L'avvocato del libero foro può assistere il militare, a sue spese:",
+   "opzioni": {
+    "A": "solo nel procedimento di stato, in aggiunta al difensore militare",
+    "B": "nel procedimento di rigore, in luogo del difensore militare",
+    "C": "in ogni procedimento disciplinare, di corpo e di stato",
+    "D": "nel ricorso gerarchico contro la consegna di rigore"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1370, co. 3-bis, COM (D.Lgs. 173/2019): solo nei procedimenti di stato, in aggiunta al difensore militare. Nel procedimento di corpo l'avvocato non partecipa: può solo contribuire alle memorie.",
+   "riferimenti": [
+    "COM art. 1370, co. 3-bis"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "assoluti"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E030",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.c",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "La nota esplicativa trova il suo primo fondamento:",
+   "opzioni": {
+    "A": "nell'art. 1398 del D.Lgs. 66/2010",
+    "B": "nell'art. 1366 del D.Lgs. 66/2010",
+    "C": "nell'art. 726 del D.P.R. 90/2010",
+    "D": "nell'art. 1372 del D.Lgs. 66/2010"
+   },
+   "corretta": "C",
+   "spiegazione": "Codice e testo unico non nominano la nota esplicativa: il fondamento è l'art. 726, co. 2, TUROM (il comandante di corpo è direttamente responsabile della disciplina), con l'Istruzione sul carteggio (nn. 71-72) e le norme sulla documentazione matricolare (art. 1023 COM, art. 685 TUROM).",
+   "riferimenti": [
+    "TUROM art. 726, co. 2"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "estremi",
+    "posizione-docente",
+    "rinvio"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E031",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.c",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "La nota esplicativa non si redige per il richiamo, che è solo verbale",
+    "B": "Il richiamo è trascritto a matricola a cura del CNA di Chieti",
+    "C": "La nota esplicativa si redige sempre, anche per il richiamo",
+    "D": "I comandi intermedi esprimono parere sulla nota esplicativa"
+   },
+   "corretta": "C",
+   "spiegazione": "La nota esplicativa si fa sempre, anche per il richiamo e anche se non si punisce: non prendere provvedimenti è decidere. Il richiamo non si trascrive (art. 1359, co. 3, COM): il comandante di corpo scrive ai comandi dipendenti che «si prende atto». I comandi intermedi si limitano alla trasmissione, perché potrebbero dover decidere il ricorso gerarchico.",
+   "riferimenti": [
+    "COM art. 1359, co. 3",
+    "TUROM art. 726, co. 2"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "affermazioni",
+    "posizione-docente",
+    "assoluti"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E032",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "domanda": "Sull'obbligo di astensione di chi, già espressosi sulla vicenda, decide il ricorso gerarchico:",
+   "opzioni": {
+    "A": "TAR Liguria 153/2024",
+    "B": "TAR Lazio 6305/2022",
+    "C": "CdS sez. IV 2161/2012",
+    "D": "CdS sez. II 5228/2026"
+   },
+   "corretta": "A",
+   "spiegazione": "TAR Liguria, sez. I, 21 febbraio 2024, n. 153: deve astenersi chi ha già espresso giudizi in una fase precedente, anche favorevoli al militare. Le altre sono pronunce vere su altri temi (recidiva e verbale; termine a difesa; difensore d'ufficio e differimento).",
+   "riferimenti": [
+    "TAR Liguria, sez. I, 21 febbraio 2024, n. 153"
+   ],
+   "fonti": [
+    "repertorio della giurisprudenza"
+   ],
+   "trappole": [
+    "estremi",
+    "posizione-docente"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E033",
+   "argomento": "autotutela",
+   "sinossi": "IX.7.a",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Assegnati 45 giorni per le memorie anziché 60, il militare si difende senza eccepire. Il vizio è:",
+   "opzioni": {
+    "A": "nullità insanabile per lesione del diritto di difesa",
+    "B": "eccesso di potere, che impone sempre l'annullamento",
+    "C": "violazione di legge, in concreto non lesiva della difesa",
+    "D": "irrilevante, essendo il termine a discrezione del comandante"
+   },
+   "corretta": "C",
+   "spiegazione": "Il termine andava fissato in 60 giorni (art. 1029, co. 2, TUROM): violazione di legge, vizio di annullabilità. Se il militare si è difeso e non ha chiesto la remissione in termini, il vizio non ha leso la difesa (Cons. Stato, sez. IV, n. 448/2020; n. 2161/2012).",
+   "riferimenti": [
+    "TUROM art. 1029, co. 2",
+    "Cons. Stato, sez. IV, 20 gennaio 2020, n. 448"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "nome-esatto",
+    "posizione-docente",
+    "assoluti"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E034",
+   "argomento": "autotutela",
+   "sinossi": "IX.7.a",
+   "tipo": "termini",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "L'atto annullato è rinnovato nel termine perentorio di sessanta giorni",
+    "B": "L'atto annullato è rinnovato nel termine ordinatorio di novanta giorni",
+    "C": "L'atto annullato è rinnovato nel termine perentorio di novanta giorni",
+    "D": "L'atto annullato è rinnovato nel termine ordinatorio di sessanta giorni"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1373 COM: il nuovo procedimento riprende dal primo atto annullato nel termine perentorio di sessanta giorni dalla piena conoscenza dell'annullamento o dall'adozione dell'autotutela.",
+   "riferimenti": [
+    "COM art. 1373"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "affermazioni",
+    "variante-minima",
+    "qualifica"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E035",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Il procedimento disciplinare è avviato anche in pendenza:",
+   "opzioni": {
+    "A": "del solo processo penale",
+    "B": "del procedimento penale",
+    "C": "del solo giudizio di appello",
+    "D": "della sola udienza preliminare"
+   },
+   "corretta": "B",
+   "spiegazione": "L'art. 1393, co. 1, COM parla di procedimento penale, che comprende le indagini preliminari; il processo comincia solo con l'azione penale. È la regola generale che ha superato la pregiudiziale penale.",
+   "riferimenti": [
+    "COM art. 1393, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "distinzione"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E036",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Il rinvio per i fatti in servizio è costitutivo",
+    "B": "Il rinvio per le infrazioni complesse è dichiarativo",
+    "C": "Il rinvio per i fatti in servizio è facoltativo",
+    "D": "Il rinvio per i fatti in servizio è dichiarativo"
+   },
+   "corretta": "D",
+   "spiegazione": "Per i fatti commessi in servizio in adempimento dei doveri (terzo periodo dell'art. 1393, co. 1, COM) il rinvio è obbligatorio e dichiarativo; per le infrazioni di maggiore gravità complesse o con elementi insufficienti (secondo periodo) nasce da una valutazione di merito ed è costitutivo.",
+   "riferimenti": [
+    "COM art. 1393, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Guida tecnica (9ª ed. 2026) p. 24"
+   ],
+   "trappole": [
+    "variante-minima",
+    "distinzione",
+    "affermazioni"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E037",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "competenza",
+   "difficolta": 4,
+   "domanda": "Nell'Arma, il rinvio dell'esame disciplinare per un appuntato indagato è disposto:",
+   "opzioni": {
+    "A": "dal Comandante di Corpo",
+    "B": "dal Comandante Interregionale",
+    "C": "dal Comandante Generale",
+    "D": "dal Comandante di Reparto ai fini disciplinari"
+   },
+   "corretta": "A",
+   "spiegazione": "Il rinvio spetta all'autorità competente a ordinare l'inchiesta formale (art. 1378, co. 1, lett. i), COM): per appuntati e carabinieri il comandante di corpo; per ispettori e sovrintendenti il comandante di vertice (lett. h); per gli ufficiali il Comandante Generale (lett. e) o il Ministro.",
+   "riferimenti": [
+    "COM art. 1378, co. 1, lett. e), h), i)"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "rinvio",
+    "istituto-vicino"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E038",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Il militare indagato per corruzione commessa in servizio:",
+   "opzioni": {
+    "A": "beneficia sempre del rinvio obbligatorio previsto per i fatti in servizio",
+    "B": "non beneficia del rinvio obbligatorio per i fatti in servizio",
+    "C": "non può essere sottoposto ad alcun procedimento disciplinare",
+    "D": "può essere sottoposto solo alla sospensione precauzionale dall'impiego"
+   },
+   "corretta": "B",
+   "spiegazione": "Il terzo periodo dell'art. 1393, co. 1, COM esige atti compiuti in adempimento di obblighi e doveri di servizio, con un nesso di strumentalità; la corruzione distorce le funzioni. Restano la regola generale o il rinvio del secondo periodo; la sospensione precauzionale è facoltativa e non esclusiva.",
+   "riferimenti": [
+    "COM art. 1393, co. 1",
+    "COM art. 916"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "assoluti",
+    "distinzione"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E039",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "termini",
+   "difficolta": 4,
+   "domanda": "Punito e poi assolto perché il fatto non sussiste, il militare chiede la riapertura entro:",
+   "opzioni": {
+    "A": "sei mesi dall'irrevocabilità della sentenza",
+    "B": "novanta giorni dalla conoscenza della sentenza",
+    "C": "sei mesi dal deposito della sentenza",
+    "D": "un anno dall'irrevocabilità della sentenza"
+   },
+   "corretta": "A",
+   "spiegazione": "Art. 1393, co. 2, COM: istanza di parte entro il termine di decadenza di sei mesi dall'irrevocabilità della pronuncia penale. I novanta giorni (co. 4) sono il termine entro cui l'amministrazione riapre, decorrente dall'istanza o dalla conoscenza della sentenza.",
+   "riferimenti": [
+    "COM art. 1393, co. 2 e 4"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "variante-minima",
+    "istituto-vicino"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E040",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "La riapertura dopo la condanna irrevocabile avviene d'ufficio",
+    "B": "La riapertura avviene con il rinnovo della contestazione dell'addebito",
+    "C": "Dopo l'assoluzione la sanzione è annullata automaticamente",
+    "D": "Il procedimento riaperto si conclude entro duecentosettanta giorni"
+   },
+   "corretta": "C",
+   "spiegazione": "Dopo l'assoluzione con una delle tre formule non vi è annullamento automatico: su istanza di parte l'amministrazione riapre e modifica o conferma l'atto (art. 1393, co. 2, COM). Le altre sono corrette (co. 3 e 4).",
+   "riferimenti": [
+    "COM art. 1393, co. 2-4"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "negativa",
+    "affermazioni"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E041",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "La riapertura del procedimento disciplinare dopo il giudizio penale:",
+   "opzioni": {
+    "A": "viola il ne bis in idem, ma è giustificata dall'interesse pubblico",
+    "B": "è un'eccezione al ne bis in idem prevista dalla legge",
+    "C": "è ammessa solo per le sanzioni di stato, non per quelle di corpo",
+    "D": "comporta una seconda sanzione per lo stesso fatto, in aggiunta alla prima"
+   },
+   "corretta": "B",
+   "spiegazione": "Non aggiunge una seconda sanzione: riesamina il primo provvedimento e lo modifica o lo conferma (art. 1393, co. 2-3, COM). È un'eccezione prevista dalla legge, un «ne bis in idem legalizzato».",
+   "riferimenti": [
+    "COM art. 1393, co. 2-3",
+    "COM art. 1371"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "premessa-vera",
+    "posizione-docente"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E042",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "domanda": "La mancanza autonoma, rispetto al fatto oggetto del procedimento penale rinviato:",
+   "opzioni": {
+    "A": "segue il rinvio e si contesta dopo la sentenza",
+    "B": "si contesta senza ritardo, perché il penale non la copre",
+    "C": "non è perseguibile finché pende il penale",
+    "D": "si contesta solo con il nulla osta del pubblico ministero"
+   },
+   "corretta": "B",
+   "spiegazione": "La mancanza autonoma (ad esempio l'intervento senza berretto durante una rapina) non è coperta dal procedimento penale: non segue il rinvio e, se è di corpo, va contestata senza ritardo, per l'esigenza dell'oblio e la funzione correttiva della sanzione.",
+   "riferimenti": [
+    "COM art. 1393, co. 1",
+    "COM art. 1398, co. 1"
+   ],
+   "fonti": [
+    "lezione 15 (3.12.2026)",
+    "Sinossi p. 253"
+   ],
+   "trappole": [
+    "istituto-vicino",
+    "posizione-docente"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E043",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "domanda": "La norma del COM che ha superato la pregiudiziale penale è stata riscritta da:",
+   "opzioni": {
+    "A": "L. 124/2015 e D.Lgs. 91/2016",
+    "B": "D.Lgs. 165/2001 e L. 97/2001",
+    "C": "D.Lgs. 75/2017 e D.Lgs. 173/2019",
+    "D": "L. 241/1990 e D.P.R. 90/2010"
+   },
+   "corretta": "A",
+   "spiegazione": "L'art. 1393 COM è stato sostituito dall'art. 15 della L. 7 agosto 2015, n. 124, e poi dall'art. 4, co. 1, lett. t), del D.Lgs. 26 aprile 2016, n. 91. Gli altri sono atti veri di altro contenuto (pubblico impiego, riforma del 2001 sull'art. 653 c.p.p., difensore nei procedimenti di stato).",
+   "riferimenti": [
+    "COM art. 1393",
+    "L. 7 agosto 2015, n. 124, art. 15",
+    "D.Lgs. 26 aprile 2016, n. 91"
+   ],
+   "fonti": [
+    "norma.py (COM)",
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "estremi"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E044",
+   "argomento": "gradualita",
+   "sinossi": "V.3.e",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "domanda": "Sulla recidiva da valutare in concreto, e non in modo meccanico, si è pronunciato:",
+   "opzioni": {
+    "A": "CdS sez. IV 2161/2012",
+    "B": "CdS sez. II 5227/2026",
+    "C": "TAR Lazio 6305/2022",
+    "D": "TAR Liguria 153/2024"
+   },
+   "corretta": "C",
+   "spiegazione": "TAR Lazio, sez. I-bis, 18 maggio 2022, n. 6305: la recidiva (artt. 1355, co. 3, lett. d), e 1361, co. 1, lett. b), COM) non si applica in modo meccanico; vanno valutate la distanza tra le condotte e le circostanze. Le altre sono pronunce vere su altri temi (termine a difesa non chiesto; parere della commissione e art. 1355; astensione nel ricorso gerarchico).",
+   "riferimenti": [
+    "TAR Lazio, sez. I-bis, 18 maggio 2022, n. 6305"
+   ],
+   "fonti": [
+    "repertorio della giurisprudenza"
+   ],
+   "trappole": [
+    "estremi"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
+  },
+  {
+   "id": "DD-L15-E045",
+   "argomento": "autotutela",
+   "sinossi": "IX.7.a",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "domanda": "Sul termine per le memorie fissato sotto i sessanta giorni, senza pregiudizio in concreto, si è pronunciato:",
+   "opzioni": {
+    "A": "TAR Liguria 153/2024",
+    "B": "CdS sez. IV 448/2020",
+    "C": "CdS sez. III parere 4523/2008",
+    "D": "TAR Lazio 6305/2022"
+   },
+   "corretta": "B",
+   "spiegazione": "Cons. Stato, sez. IV, 20 gennaio 2020, n. 448: il termine per le memorie andava fissato in sessanta giorni (art. 1029, co. 2, TUROM), ma il vizio non aveva arrecato pregiudizio in concreto. Le altre pronunce, vere, riguardano l'astensione nel ricorso gerarchico, il verbalizzante della commissione, la recidiva e la firma del verbale.",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 20 gennaio 2020, n. 448",
+    "TUROM art. 1029, co. 2"
+   ],
+   "fonti": [
+    "repertorio della giurisprudenza",
+    "lezione 15 (3.12.2026)"
+   ],
+   "trappole": [
+    "estremi",
+    "posizione-docente"
+   ],
+   "lezione": 15,
+   "data_lezione": "2026-12-03"
   }
  ]
 }
