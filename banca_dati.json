@@ -1,7 +1,7 @@
 {
  "materia": "Diritto Disciplinare",
- "aggiornata": "2026-12-06",
- "totale": 2123,
+ "aggiornata": "2026-12-12",
+ "totale": 2249,
  "argomenti": [
   {
    "slug": "diritto-disciplinare",
@@ -253,6 +253,12 @@
    "slug": "procedimento-stato",
    "titolo": "Procedimento di stato e inchiesta formale",
    "descrizione": "inchiesta formale, ufficiale inquirente, relazione finale, decisione (VIII.4)",
+   "parte": "VIII – I procedimenti disciplinari"
+  },
+  {
+   "slug": "commissione-disciplina",
+   "titolo": "Commissione di disciplina",
+   "descrizione": "composizione, convocazione, seduta, giudizio (artt. 1380-1388 COM)",
    "parte": "VIII – I procedimenti disciplinari"
   },
   {
@@ -57463,6 +57469,3408 @@
    ],
    "lezione": 16,
    "data_lezione": "2026-12-05"
+  },
+  {
+   "id": "DD-L17-001",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Il ricorso gerarchico contro una consegna è presentato quarantacinque giorni dopo la notifica della sanzione. L'autorità adita lo dichiara:",
+   "opzioni": {
+    "A": "irricevibile, perché proposto oltre il termine di decadenza",
+    "B": "inammissibile, perché privo dei requisiti di contenuto",
+    "C": "infondato, perché la tardività riguarda il merito",
+    "D": "improcedibile, perché è venuto meno l'interesse a ricorrere"
+   },
+   "corretta": "A",
+   "spiegazione": "Il ricorso gerarchico si propone entro trenta giorni dalla notificazione o dalla comunicazione dell'atto, a pena di decadenza (art. 2, co. 1, D.P.R. 1199/1971): il ricorso tardivo non può essere ricevuto ed è irricevibile. L'improcedibilità riguarda vicende successive alla proposizione o la mancata regolarizzazione; l'inammissibilità il ricorso che non poteva essere proposto. Sono tutte decisioni di rito: l'infondatezza, invece, è un giudizio di merito.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 2, co. 1"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 313"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-002",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "caso_pratico",
+   "difficolta": 2,
+   "domanda": "Un appuntato, amico del carabiniere punito con il rimprovero, propone a proprio nome ricorso gerarchico contro quella sanzione. Il ricorso è:",
+   "opzioni": {
+    "A": "ammissibile, perché ogni militare può denunciare l'illegittimità",
+    "B": "irricevibile, perché presentato senza il visto del militare punito",
+    "C": "inammissibile, perché proposto da chi non vi ha interesse",
+    "D": "improcedibile, finché il militare punito non vi aderisce"
+   },
+   "corretta": "C",
+   "spiegazione": "Il ricorso gerarchico è ammesso da parte di «chi vi abbia interesse» (art. 1 D.P.R. 1199/1971): come nel processo civile (art. 100 c.p.c.), chi agisce deve avere un interesse proprio. L'amico del punito non è destinatario dell'atto e non trae alcun vantaggio giuridico dall'annullamento: il suo è un ricorso che «non poteva essere proposto» ed è dichiarato inammissibile (art. 5). Non esiste una legittimazione generale dei militari a tutela della legalità.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 artt. 1 e 5",
+    "c.p.c. art. 100"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 314"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-003",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "procedura",
+   "difficolta": 1,
+   "domanda": "Il ricorso gerarchico contro una sanzione di corpo è presentato nei termini, ma è privo della sottoscrizione. L'autorità adita:",
+   "opzioni": {
+    "A": "lo restituisce, e i trenta giorni decorrono di nuovo",
+    "B": "assegna al ricorrente un termine per regolarizzarlo",
+    "C": "lo dichiara subito inammissibile per vizio di forma",
+    "D": "lo decide comunque, essendo certa la provenienza"
+   },
+   "corretta": "B",
+   "spiegazione": "La mancanza della firma, di un dato o di un allegato è un'irregolarità sanabile: l'organo decidente assegna al ricorrente un termine per la regolarizzazione (art. 5 D.P.R. 1199/1971). Non è un errore a pena di decadenza, quindi il ricorso non si dichiara subito inammissibile; e il termine assegnato non riapre i trenta giorni per ricorrere.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 314"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-004",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Se il ricorrente non regolarizza il ricorso gerarchico nel termine assegnatogli, il ricorso è dichiarato:",
+   "opzioni": {
+    "A": "infondato",
+    "B": "inammissibile",
+    "C": "irricevibile",
+    "D": "improcedibile"
+   },
+   "corretta": "D",
+   "spiegazione": "L'art. 5 del D.P.R. 1199/1971 collega ogni formula a un presupposto: inammissibile se il ricorso non poteva essere proposto; improcedibile se l'irregolarità sanabile non è stata sanata nel termine; respinto se è infondato. L'irricevibilità riguarda invece la tardività della presentazione.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 112"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-005",
+   "argomento": "autotutela",
+   "sinossi": "IX.7.a",
+   "tipo": "caso_pratico",
+   "difficolta": 2,
+   "domanda": "Mentre pende il ricorso gerarchico, il comandante di compagnia si accorge di aver sbagliato e annulla d'ufficio la sanzione. Il ricorso:",
+   "opzioni": {
+    "A": "è accolto, perché l'annullamento ne riconosce la fondatezza",
+    "B": "prosegue, perché l'autorità adita deve pronunciarsi nel merito",
+    "C": "è dichiarato inammissibile, perché l'atto non era impugnabile",
+    "D": "è dichiarato improcedibile per sopravvenuta carenza di interesse"
+   },
+   "corretta": "D",
+   "spiegazione": "Annullato l'atto in autotutela (art. 1372 COM), il ricorrente non ha più interesse alla decisione: l'atto impugnato non esiste più e il ricorso è improcedibile. Non è accolto, perché nessuno lo esamina nel merito; non è inammissibile, perché al momento della proposizione poteva essere presentato. Il procedimento può essere rinnovato dal primo atto annullato (art. 1373 COM).",
+   "riferimenti": [
+    "COM art. 1372",
+    "COM art. 1373",
+    "D.P.R. 1199/1971 art. 5"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 314"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-006",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un brigadiere invia il ricorso gerarchico direttamente all'autorità che deve deciderlo, senza passare per il superiore che lo ha punito. Il ricorso:",
+   "opzioni": {
+    "A": "va ricevuto ed esaminato, e nessun rilievo disciplinare è possibile",
+    "B": "va ricevuto ed esaminato, ma può rilevare la violazione della via gerarchica",
+    "C": "è inammissibile, ma può essere riproposto senza limiti di tempo",
+    "D": "è irricevibile, perché l'inoltro per via gerarchica è un requisito essenziale di validità"
+   },
+   "corretta": "B",
+   "spiegazione": "L'amministrazione deve ricevere il ricorso anche se presentato direttamente all'autorità competente a decidere, che ne rilascia ricevuta. La presentazione senza il tramite del superiore (art. 1366 COM) non incide sulla ricevibilità né sull'ammissibilità: può dar luogo soltanto a un'eventuale responsabilità disciplinare, per inosservanza della via gerarchica nelle relazioni disciplinari (art. 715, co. 2, TUROM).",
+   "riferimenti": [
+    "COM art. 1366",
+    "TUROM art. 715, co. 2",
+    "D.P.R. 1199/1971 art. 2"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 312, 314"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-007",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "Il ricorso gerarchico spedito con raccomandata con avviso di ricevimento si considera presentato alla data:",
+   "opzioni": {
+    "A": "della spedizione",
+    "B": "del ricevimento",
+    "C": "della firma del ricorso",
+    "D": "della protocollazione"
+   },
+   "corretta": "A",
+   "spiegazione": "Quando il ricorso è inviato a mezzo posta, la data di spedizione vale quale data di presentazione (art. 2, co. 2, D.P.R. 1199/1971): il ritardo del servizio postale non danneggia il ricorrente. Se il ricorso è consegnato a mano, fa fede la ricevuta rilasciata dall'ufficio. Oggi si usa di regola la posta elettronica certificata.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 2, co. 2"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 112"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-008",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Quale dei seguenti elementi NON è necessario nel ricorso gerarchico?",
+   "opzioni": {
+    "A": "la sottoscrizione del ricorrente",
+    "B": "gli estremi del provvedimento impugnato",
+    "C": "l'indicazione della sanzione minore ritenuta adeguata",
+    "D": "l'indicazione dei motivi del ricorso"
+   },
+   "corretta": "C",
+   "spiegazione": "Il ricorso deve indicare l'autorità adita, le generalità del ricorrente, gli estremi del provvedimento impugnato, i motivi e la sottoscrizione; se manca uno di questi elementi essenziali l'autorità assegna un termine per regolarizzare. Nessuna norma impone di proporre una sanzione alternativa: il ricorrente può limitarsi a chiedere l'annullamento, anche per soli motivi di legittimità.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 314"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-009",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "Nel ricorso gerarchico, gli altri soggetti direttamente interessati ai quali il ricorso è comunicato possono presentare deduzioni e documenti entro:",
+   "opzioni": {
+    "A": "sessanta giorni dalla comunicazione",
+    "B": "venti giorni dalla comunicazione",
+    "C": "dieci giorni dalla comunicazione",
+    "D": "trenta giorni dalla comunicazione"
+   },
+   "corretta": "B",
+   "spiegazione": "L'art. 4 del D.P.R. 1199/1971 prevede che il ricorso sia comunicato agli altri soggetti direttamente interessati e individuabili sulla base dell'atto impugnato, i quali hanno venti giorni per presentare deduzioni e documenti. Trenta giorni è il termine per proporre il ricorso, sessanta quello per adire il TAR dopo il rigetto. Lo stesso articolo consente all'organo decidente di disporre gli accertamenti utili.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 4"
+   ],
+   "fonti": [
+    "Sinossi p. 312",
+    "Guida tecnica 9ª ed. p. 112"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-010",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "L'esecuzione della sanzione impugnata con ricorso gerarchico può essere sospesa dall'organo decidente:",
+   "opzioni": {
+    "A": "in ogni caso, perché il ricorso ha effetto sospensivo automatico",
+    "B": "solo su domanda, se la sanzione è la consegna di rigore",
+    "C": "per gravi motivi, d'ufficio o su domanda del ricorrente",
+    "D": "per gravi motivi, ma soltanto dopo la decisione nel merito"
+   },
+   "corretta": "C",
+   "spiegazione": "Il ricorso gerarchico non sospende di per sé l'esecuzione dell'atto. L'organo decidente può però sospenderla per gravi motivi, d'ufficio o su domanda proposta nel ricorso o con istanza successiva (art. 3 D.P.R. 1199/1971). La sospensione è un provvedimento interinale: non avrebbe senso dopo la decisione, e la legge non la limita a un tipo di sanzione.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 3"
+   ],
+   "fonti": [
+    "Guida tecnica 9ª ed. p. 112"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-011",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "Il Capo di stato maggiore della difesa è gerarchicamente sovraordinato al Comandante generale dell'Arma dei carabinieri:",
+   "opzioni": {
+    "A": "per tutte le attribuzioni, senza limitazioni",
+    "B": "soltanto in caso di guerra o di grave crisi",
+    "C": "limitatamente ai compiti di polizia e di sicurezza pubblica",
+    "D": "limitatamente ai compiti militari devoluti all'Arma"
+   },
+   "corretta": "D",
+   "spiegazione": "L'art. 25, co. 2, COM stabilisce che il Capo di stato maggiore della difesa dipende direttamente dal Ministro ed è sovraordinato ai Capi di stato maggiore di Forza armata e, limitatamente ai compiti militari devoluti all'Arma, al Comandante generale. Ne deriva un corollario sui ricorsi: la sanzione di corpo inflitta dal Capo di stato maggiore della difesa non è soggetta a ricorso gerarchico, perché al di sopra di lui vi è soltanto il Ministro, organo di vertice politico-amministrativo.",
+   "riferimenti": [
+    "COM art. 25, co. 2"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-012",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Nel respingere il ricorso gerarchico, quanto alla motivazione, l'autorità decidente:",
+   "opzioni": {
+    "A": "deve dar conto dell'esame dei motivi, senza confutare ogni singola doglianza",
+    "B": "può rinviare alla sanzione impugnata, senza esaminare i motivi",
+    "C": "deve limitarsi al dispositivo, perché la motivazione spetta al giudice amministrativo",
+    "D": "deve confutare analiticamente ciascuna doglianza, a pena di nullità"
+   },
+   "corretta": "A",
+   "spiegazione": "La decisione deve essere motivata (art. 5, co. 2, D.P.R. 1199/1971), ma non occorre smontare ogni punto: basta che risultino l'avvenuto esame dei motivi prospettati e le ragioni della loro infondatezza. Se i motivi sono pochi si esaminano uno per uno; se sono molti si accorpano per argomento. Ignorare i motivi, o rinviare in blocco all'atto impugnato, rende invece inidonea la motivazione.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 314"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-013",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "È inidonea a sorreggere il rigetto del ricorso gerarchico la motivazione che:",
+   "opzioni": {
+    "A": "parafrasa la norma senza collegarla alla situazione concreta",
+    "B": "esamina insieme più motivi attinenti allo stesso argomento",
+    "C": "richiama gli atti del procedimento dopo aver esaminato i motivi",
+    "D": "è concisa, ma indica perché i motivi sono infondati"
+   },
+   "corretta": "A",
+   "spiegazione": "Sono inidonee la motivazione astratta o generica, che si limita a parafrasare la norma, e quella apodittica, fatta di formule di stile: non dimostrano che i motivi siano stati esaminati. È invece corretto accorpare i motivi omogenei, essere concisi e richiamare gli atti, purché dalla decisione risulti perché le doglianze sono infondate.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5",
+    "L. 241/1990 art. 3"
+   ],
+   "fonti": [
+    "Sinossi p. 314-315",
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-014",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "procedura",
+   "difficolta": 3,
+   "domanda": "Accertato, in sede di ricorso gerarchico, che la sanzione impugnata è priva di motivazione, l'autorità decidente:",
+   "opzioni": {
+    "A": "respinge il ricorso, se la sanzione appare comunque giusta",
+    "B": "annulla l'atto, senza poterne integrare la motivazione",
+    "C": "integra la motivazione mancante e conferma la sanzione",
+    "D": "sospende la decisione, finché chi ha punito non integra l'atto"
+   },
+   "corretta": "B",
+   "spiegazione": "All'autorità decidente è preclusa la possibilità di addurre motivi nuovi per sanare il difetto di motivazione: constatato il vizio denunciato, deve limitarsi all'annullamento. Integrare la motivazione significherebbe sostituirsi a chi ha punito; respingere il ricorso perché la sanzione «appare giusta» significherebbe ignorare un vizio di legittimità fondato. Il procedimento potrà poi essere rinnovato (art. 1373 COM).",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5",
+    "COM art. 1373"
+   ],
+   "fonti": [
+    "Sinossi p. 315"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-015",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "procedura",
+   "difficolta": 3,
+   "domanda": "Nell'esaminare il ricorso gerarchico, l'autorità rileva un vizio della sanzione che il ricorrente non ha dedotto. In sede di decisione:",
+   "opzioni": {
+    "A": "deve accogliere il ricorso per quel vizio",
+    "B": "può accoglierlo, se il vizio è di merito",
+    "C": "non può accogliere il ricorso per quel vizio",
+    "D": "deve chiedere al ricorrente di integrare i motivi"
+   },
+   "corretta": "C",
+   "spiegazione": "La decisione deve corrispondere a quanto chiesto: l'autorità non può andare ultra petita né rilevare d'ufficio vizi non dedotti, di legittimità o di merito. L'accoglimento è possibile solo per i vizi denunciati nel ricorso. Resta distinto il potere di annullamento d'ufficio degli atti illegittimi (art. 1372 COM), che è autotutela e non decisione del ricorso; l'invito a regolarizzare riguarda le irregolarità formali, non l'aggiunta di motivi.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5",
+    "COM art. 1372"
+   ],
+   "fonti": [
+    "Sinossi p. 312, 314",
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-016",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "caso_pratico",
+   "difficolta": 2,
+   "domanda": "Il comandante provinciale accoglie nel merito il ricorso di un carabiniere punito con un giorno di consegna dal comandante di compagnia. Di conseguenza:",
+   "opzioni": {
+    "A": "annulla la sanzione, e nessuna autorità può più provvedere",
+    "B": "riforma la sanzione, previo parere del comandante di corpo",
+    "C": "riforma la sanzione e infligge il rimprovero in luogo della consegna",
+    "D": "annulla la sanzione e rinvia la pratica al comandante di compagnia"
+   },
+   "corretta": "D",
+   "spiegazione": "Il comandante provinciale può accogliere il ricorso, ma non è il comandante di reparto ai fini disciplinari del carabiniere: non avendo potestà sanzionatoria su di lui, non può infliggere il rimprovero al posto della consegna. L'art. 5 del D.P.R. 1199/1971 prevede per questo il rinvio dell'affare, «ove occorra», all'organo che ha emanato l'atto: sarà il comandante di compagnia a decidere di nuovo.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5",
+    "COM art. 1396"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 112",
+    "Sinossi p. 315"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-017",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "caso_pratico",
+   "difficolta": 2,
+   "domanda": "Un comandante di compagnia, punito con la consegna dal comandante provinciale, ricorre al comandante di Legione, che giudica eccessiva la sanzione. Il comandante di Legione:",
+   "opzioni": {
+    "A": "può riformarla e infliggere il rimprovero, quale comandante di corpo del capitano",
+    "B": "deve confermarla, perché l'entità della sanzione non è sindacabile",
+    "C": "può solo annullarla e rinviare gli atti al comandante provinciale",
+    "D": "può riformarla soltanto dopo aver acquisito il consenso scritto dell'autorità che ha punito"
+   },
+   "corretta": "A",
+   "spiegazione": "Il comandante di Legione è il comandante di corpo del capitano e ha su di lui piena potestà sanzionatoria: accogliendo il ricorso per motivi di merito può riformare l'atto e ridurre la sanzione, senza aprire un nuovo procedimento. Il rinvio a chi ha punito è la strada di chi quel potere non ha. Il ricorso gerarchico è ammesso anche per motivi di merito: l'entità della sanzione è quindi sindacabile.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5",
+    "D.P.R. 1199/1971 art. 1",
+    "COM art. 1396"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 315"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-018",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "La decisione che accoglie il ricorso gerarchico per motivi di merito annulla o riforma l'atto, «salvo, ove occorra, il rinvio dell'affare all'organo che lo ha emanato». Il rinvio occorre quando:",
+   "opzioni": {
+    "A": "il ricorrente ha chiesto espressamente un nuovo procedimento",
+    "B": "l'autorità decidente è priva della potestà sanzionatoria sul ricorrente",
+    "C": "la sanzione impugnata è stata già interamente eseguita",
+    "D": "l'autorità che ha punito si oppone motivatamente alla riforma della sanzione"
+   },
+   "corretta": "B",
+   "spiegazione": "I due incisi dell'art. 5 si spiegano con la potestà disciplinare: riforma l'atto chi può infliggere la sanzione (il comandante di corpo); rinvia l'affare chi non può (il comandante provinciale rispetto al militare della compagnia). L'irrogazione di una nuova sanzione spetta infatti solo all'autorità che ha potestà sanzionatoria. Né la volontà del ricorrente né quella di chi ha punito spostano la competenza.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 112"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-019",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un luogotenente ricorre al proprio comandante di corpo contro una consegna, deducendo soltanto la violazione del termine a difesa. Il comandante di corpo, pur avendo potestà sanzionatoria, non può riformare la sanzione perché:",
+   "opzioni": {
+    "A": "la riforma richiede il parere della commissione",
+    "B": "la consegna non è una sanzione riformabile",
+    "C": "la riforma è riservata al giudice amministrativo",
+    "D": "il ricorrente non ha dedotto motivi di merito"
+   },
+   "corretta": "D",
+   "spiegazione": "La riforma incontra due limiti: la potestà sanzionatoria dell'autorità adita e la corrispondenza tra chiesto e pronunciato. Se il ricorrente denuncia solo un vizio di legittimità, come la lesione del termine a difesa, l'autorità può annullare, ma ridurre la sanzione significherebbe andare ultra petita. Il giudice amministrativo, al contrario, di regola non riforma: annulla.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5"
+   ],
+   "fonti": [
+    "Sinossi p. 315",
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-020",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "In sede di ricorso gerarchico, la riforma in peggio della sanzione impugnata:",
+   "opzioni": {
+    "A": "è ammessa, se il comandante di corpo ritiene il fatto più grave",
+    "B": "è ammessa, se emergono fatti nuovi durante l'istruttoria",
+    "C": "è esclusa, perché la riforma avviene in accoglimento del ricorso",
+    "D": "è esclusa soltanto per il richiamo, perché non esiste una sanzione minore"
+   },
+   "corretta": "C",
+   "spiegazione": "L'art. 5 del D.P.R. 1199/1971 prevede la riforma quando il ricorso è accolto, cioè a favore del ricorrente: non può tradursi in una sanzione più grave. È il principio della domanda: chi è punito con il rimprovero non chiede la consegna. Anche l'art. 1371 COM vieta di punire lo stesso fatto con sanzioni di specie diversa, salvi il riesame e il ricorso, che operano solo in favore del militare.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5",
+    "COM art. 1371"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 315"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-021",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Il luogotenente comandante del Nucleo operativo infligge due giorni di consegna a un dipendente, che ricorre deducendo l'incompetenza. Il comandante che accoglie il ricorso:",
+   "opzioni": {
+    "A": "convalida l'atto, se la sanzione è proporzionata al fatto",
+    "B": "annulla l'atto e rimette l'affare all'autorità competente",
+    "C": "dichiara nullo l'atto, per difetto assoluto di attribuzione",
+    "D": "riforma l'atto, riducendo la consegna al rimprovero"
+   },
+   "corretta": "B",
+   "spiegazione": "La consegna può essere inflitta solo dal comandante di corpo e dal comandante di reparto (art. 1396, co. 2, COM). Chi punisce senza quel potere, ma nella stessa amministrazione, incorre in incompetenza relativa: l'atto è annullabile (art. 21-octies L. 241/1990), non nullo. Il ricorso accolto per incompetenza comporta annullamento e rimessione all'organo competente (art. 5 D.P.R. 1199/1971), senza che si possa rideterminare la sanzione.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5",
+    "COM art. 1396, co. 2",
+    "L. 241/1990 art. 21-octies, co. 1"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 112"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-022",
+   "argomento": "potesta-sanzionatoria",
+   "sinossi": "IX.2.c",
+   "tipo": "confronto",
+   "difficolta": 2,
+   "domanda": "Incompetenza relativa e incompetenza assoluta dell'autorità che punisce si distinguono perché:",
+   "opzioni": {
+    "A": "la prima rende l'atto nullo, la seconda lo rende annullabile",
+    "B": "la prima rende l'atto irregolare, la seconda annullabile",
+    "C": "la prima rende l'atto annullabile, la seconda lo rende nullo",
+    "D": "la prima riguarda il merito, la seconda la legittimità dell'atto"
+   },
+   "corretta": "C",
+   "spiegazione": "L'incompetenza relativa è lo spostamento del potere all'interno della stessa amministrazione (il comandante di compagnia che infligge la consegna di rigore): l'atto è annullabile (art. 21-octies, co. 1, L. 241/1990). L'incompetenza assoluta si ha quando decide un'autorità di altra amministrazione (il questore che punisce un carabiniere): è difetto assoluto di attribuzione e l'atto è nullo (art. 21-septies, co. 1). Entrambe sono vizi di legittimità.",
+   "riferimenti": [
+    "L. 241/1990 art. 21-octies, co. 1",
+    "L. 241/1990 art. 21-septies, co. 1"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-023",
+   "argomento": "tecniche-redazionali",
+   "sinossi": "IX.2.c",
+   "tipo": "procedura",
+   "difficolta": 1,
+   "domanda": "La decisione del ricorso gerarchico assume la forma di:",
+   "opzioni": {
+    "A": "un decreto con premesse, motivazione, dispositivo e rimedi esperibili",
+    "B": "una lettera di trasmissione degli atti con il parere dell'autorità",
+    "C": "un appunto interno indirizzato al comandante che ha punito",
+    "D": "un'annotazione in calce al provvedimento che ha inflitto la sanzione"
+   },
+   "corretta": "A",
+   "spiegazione": "Non si decide con un appunto: l'autorità adotta un decreto, che nelle premesse dà atto del ricorso, dell'interesse e dei termini, esamina i motivi e nel dispositivo respinge o accoglie. Chiude con i rimedi: 60 giorni per il TAR, 120 per il ricorso straordinario. La decisione è atto motivato e va comunicata al ricorrente e all'organo che ha emanato l'atto (art. 5, co. 2, D.P.R. 1199/1971).",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5, co. 2"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 312-313"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-024",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "La decisione del ricorso gerarchico contro una sanzione di corpo va comunicata:",
+   "opzioni": {
+    "A": "al solo ricorrente, quale unico soggetto interessato",
+    "B": "al ricorrente e alla Direzione generale per il personale militare",
+    "C": "al solo organo che ha emanato l'atto, che la notifica",
+    "D": "al ricorrente e all'organo che ha emanato l'atto impugnato"
+   },
+   "corretta": "D",
+   "spiegazione": "L'art. 5, co. 2, del D.P.R. 1199/1971 vuole che la decisione sia motivata e comunicata all'organo che ha emanato l'atto, al ricorrente e agli altri interessati cui sia stato comunicato il ricorso, in via amministrativa, mediante notificazione o con raccomandata con avviso di ricevimento. Dalla comunicazione al ricorrente decorrono i termini per il TAR e per il ricorso straordinario.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5, co. 2"
+   ],
+   "fonti": [
+    "Sinossi p. 313",
+    "Guida tecnica 9ª ed. p. 112"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-025",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "procedura",
+   "difficolta": 3,
+   "domanda": "Il comandante provinciale accoglie nel merito il ricorso, ritenendo eccessiva la sanzione, e rinvia gli atti. Secondo l'impostazione della lezione, il comandante di compagnia:",
+   "opzioni": {
+    "A": "perde la competenza, che passa al comandante di corpo",
+    "B": "è vincolato a infliggere la sanzione indicata dal superiore gerarchico",
+    "C": "deve archiviare, perché il fatto non è più punibile",
+    "D": "decide in autonomia, senza un obbligo giuridico di conformarsi"
+   },
+   "corretta": "D",
+   "spiegazione": "La potestà disciplinare resta al comandante di compagnia, che decide in scienza e coscienza. L'indicazione della scala gerarchica esercita un'influenza di fatto (moral suasion), non un vincolo: una decisione assunta sotto costrizione sarebbe viziata. Se i vizi erano di rito, invece, egli deve sanarli. L'eventuale vizio della nuova decisione si farà valere con i rimedi ordinari.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5",
+    "COM art. 1396"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-026",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Decorsi centodieci giorni dalla presentazione del ricorso gerarchico, l'autorità adita lo accoglie. La decisione:",
+   "opzioni": {
+    "A": "è valida solo se confermata dall'autorità superiore",
+    "B": "è nulla, perché il potere di decidere si è estinto",
+    "C": "è valida e determina l'annullamento della sanzione",
+    "D": "è inefficace, se il militare non ha ancora adito il TAR"
+   },
+   "corretta": "C",
+   "spiegazione": "Decorsi novanta giorni il ricorso si intende respinto (art. 6 D.P.R. 1199/1971), ma il silenzio serve ad aprire la via del giudice: non consuma il potere di decidere. Il termine è ordinatorio. La decisione tardiva di accoglimento elimina comunque la sanzione; quella tardiva di rigetto può essere impugnata con motivi aggiunti nel giudizio già proposto.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 6"
+   ],
+   "fonti": [
+    "Sinossi p. 315",
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-027",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Formatosi il silenzio-rigetto, il militare propone ricorso al TAR; dopo due mesi gli è notificato il rigetto espresso del ricorso gerarchico. Il rigetto:",
+   "opzioni": {
+    "A": "può essere impugnato con motivi aggiunti nel giudizio pendente",
+    "B": "va impugnato con un nuovo ricorso gerarchico",
+    "C": "rende improcedibile il giudizio già proposto al TAR",
+    "D": "è irrilevante, perché il potere dell'autorità era ormai già esaurito"
+   },
+   "corretta": "A",
+   "spiegazione": "L'autorità conserva il potere di decidere anche dopo i novanta giorni. Se sopravviene un rigetto espresso, il ricorrente può contestarlo con motivi aggiunti nella sede giurisdizionale o straordinaria già adita. Un secondo ricorso gerarchico non è ammesso: il rimedio è in unica istanza (art. 1 D.P.R. 1199/1971).",
+   "riferimenti": [
+    "D.P.R. 1199/1971 artt. 1 e 6"
+   ],
+   "fonti": [
+    "Sinossi p. 315"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-028",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.a",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Il ricorso gerarchico contro le sanzioni di corpo è ammesso «in unica istanza». Ciò significa che:",
+   "opzioni": {
+    "A": "il militare può impugnare una sola sanzione per volta",
+    "B": "contro la decisione non si può ricorrere al superiore più elevato",
+    "C": "chi propone il ricorso gerarchico non può poi rivolgersi al giudice",
+    "D": "il ricorso respinto si può riproporre soltanto una volta"
+   },
+   "corretta": "B",
+   "spiegazione": "L'art. 1 del D.P.R. 1199/1971 ammette il ricorso in unica istanza all'organo sovraordinato: deciso il ricorso, non si risale ancora la scala gerarchica. I passi successivi sono il TAR o, in alternativa, il ricorso straordinario. La formula non impedisce quindi di adire il giudice, che anzi presuppone il previo ricorso gerarchico (art. 1363, co. 2, COM).",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 1",
+    "COM art. 1363, co. 2"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 112"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-029",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VII.2.b",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un carabiniere, in servizio provvisorio per trenta giorni presso un'altra compagnia, riceve lì la contestazione, ma rientra alla propria sede prima della decisione. La sanzione è decisa:",
+   "opzioni": {
+    "A": "dal comandante del luogo in cui è avvenuto il fatto",
+    "B": "dal comandante di corpo, perché i reparti sono due",
+    "C": "dal comandante del reparto in cui è rientrato",
+    "D": "dal comandante che ha contestato gli addebiti"
+   },
+   "corretta": "C",
+   "spiegazione": "Per l'art. 1396, co. 5, COM ogni decisione disciplinare è devoluta all'autorità da cui il militare dipende «all'atto della decisione stessa»: non contano il luogo del fatto né quello della contestazione. È il principio di sequela: la pratica segue il militare. Durante il servizio provvisorio dipende dal reparto presso cui è aggregato; rientrato, torna a dipendere dal reparto di appartenenza.",
+   "riferimenti": [
+    "COM art. 1396, co. 5"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-030",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VII.2.b",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Il militare sottoposto a procedimento di corpo è trasferito prima della decisione. Il comando cedente:",
+   "opzioni": {
+    "A": "trasmette l'intera pratica al comando che riceve il militare",
+    "B": "conclude il procedimento prima che il trasferimento abbia effetto",
+    "C": "archivia il procedimento, che il nuovo comando può riaprire",
+    "D": "trasmette soltanto la contestazione, trattenendo gli altri atti"
+   },
+   "corretta": "A",
+   "spiegazione": "Opera il principio di sequela (art. 1396, co. 5, COM): la competenza passa all'autorità da cui il militare dipenderà all'atto della decisione. Il comando cedente raccoglie la pratica nello stato in cui si trova e la trasmette per il seguito di competenza. Il trasferimento non estingue il procedimento e il nuovo comandante deve poter decidere su tutti gli atti.",
+   "riferimenti": [
+    "COM art. 1396, co. 5"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-031",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VIII.2.c",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "Un appuntato infligge il richiamo a un carabiniere. Secondo l'impostazione della lezione, la nota esplicativa al comando di corpo è redatta:",
+   "opzioni": {
+    "A": "dal comandante di stazione, che la inoltra direttamente al comando di corpo",
+    "B": "dall'appuntato, in quanto autorità che ha inflitto la sanzione",
+    "C": "da nessuno, perché per il richiamo la nota non è prevista",
+    "D": "dal comandante di compagnia, sulla base di una relazione dell'appuntato"
+   },
+   "corretta": "D",
+   "spiegazione": "Il richiamo può essere inflitto da qualsiasi superiore (art. 1359, co. 2, COM), ma l'appuntato non dispone di un protocollo: riferisce i fatti al comandante di compagnia, che redige la nota. La nota va fatta, perché la pratica deve giungere al comando di corpo; non richiede formule sacramentali. Lo stesso vale per il richiamo inflitto dal comandante di stazione.",
+   "riferimenti": [
+    "TUROM art. 726",
+    "COM art. 1359, co. 2"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-032",
+   "argomento": "procedimento-generalita",
+   "sinossi": "VIII.1.a",
+   "tipo": "caso_pratico",
+   "difficolta": 2,
+   "domanda": "Prima di punire, il comandante di compagnia invia al comandante provinciale un appunto informale sul caso. Il militare punito chiede l'accesso agli atti. L'appunto:",
+   "opzioni": {
+    "A": "è escluso dall'accesso, perché è privo di protocollo",
+    "B": "è accessibile, perché è un documento detenuto relativo all'affare",
+    "C": "è escluso dall'accesso, perché non è un atto formale del procedimento",
+    "D": "è accessibile solo su ordine del giudice amministrativo"
+   },
+   "corretta": "B",
+   "spiegazione": "La nozione di documento amministrativo comprende gli atti, anche interni o non relativi a uno specifico procedimento, detenuti dall'amministrazione e concernenti attività di pubblico interesse (art. 22, co. 1, lett. d), L. 241/1990). L'appunto informale riguarda l'affare ed è acquisibile: da qui l'indicazione di confrontarsi con il superiore a voce, portando la pratica.",
+   "riferimenti": [
+    "L. 241/1990 art. 22, co. 1, lett. d)"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-033",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "nozione",
+   "difficolta": 1,
+   "domanda": "Le figure sintomatiche sono:",
+   "opzioni": {
+    "A": "vizi di incompetenza tipizzati dalla legge generale sul procedimento",
+    "B": "cause di nullità del provvedimento previste dalla legge",
+    "C": "motivi di merito deducibili solo con il ricorso gerarchico",
+    "D": "indici dell'eccesso di potere elaborati dalla giurisprudenza"
+   },
+   "corretta": "D",
+   "spiegazione": "L'eccesso di potere si accerta attraverso sintomi: illogicità, irragionevolezza, travisamento dei fatti, difetto di proporzionalità, contraddittorietà. Sono figure di conio giurisprudenziale, non un elenco di legge. Rilevano come vizi di legittimità (art. 21-octies, co. 1, L. 241/1990) e per questo sono deducibili davanti al giudice amministrativo.",
+   "riferimenti": [
+    "L. 241/1990 art. 21-octies, co. 1"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-034",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Quale dei seguenti è una figura sintomatica dell'eccesso di potere?",
+   "opzioni": {
+    "A": "il difetto di attribuzione",
+    "B": "l'incompetenza relativa",
+    "C": "il travisamento dei fatti",
+    "D": "la violazione del giudicato"
+   },
+   "corretta": "C",
+   "spiegazione": "Il travisamento dei fatti è un sintomo classico di eccesso di potere, come l'illogicità manifesta e la sproporzione. L'incompetenza relativa è un vizio autonomo di legittimità; il difetto assoluto di attribuzione e la violazione del giudicato sono cause di nullità (art. 21-septies L. 241/1990).",
+   "riferimenti": [
+    "L. 241/1990 artt. 21-septies e 21-octies"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-035",
+   "argomento": "gradualita",
+   "sinossi": "IX.2.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 2,
+   "domanda": "Secondo il TAR Salerno n. 1582/2024, la valutazione della gravità dei fatti ai fini della sanzione disciplinare è:",
+   "opzioni": {
+    "A": "vincolata, sindacabile pienamente dal giudice",
+    "B": "discrezionale, sindacabile solo per eccesso di potere",
+    "C": "discrezionale, sottratta a ogni sindacato",
+    "D": "tecnica, sindacabile mediante consulenza"
+   },
+   "corretta": "B",
+   "spiegazione": "La scelta della sanzione è espressione di ampia discrezionalità: il giudice non si sostituisce all'amministrazione, ma può intervenire per eccesso di potere nelle sue figure sintomatiche (manifesta illogicità, irragionevolezza, evidente sproporzione, travisamento). La sentenza aderisce a un orientamento consolidato, valido anche per i militari.",
+   "riferimenti": [
+    "TAR Campania-Salerno, sez. III, 24 luglio 2024, n. 1582"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-036",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Davanti al TAR, il difetto di proporzionalità della sanzione disciplinare:",
+   "opzioni": {
+    "A": "può essere dedotto come sintomo di eccesso di potere",
+    "B": "può essere dedotto come motivo di incompetenza",
+    "C": "può essere dedotto soltanto contro le sanzioni di stato",
+    "D": "non può essere dedotto, perché attiene al merito"
+   },
+   "corretta": "A",
+   "spiegazione": "Il giudice amministrativo conosce della sola legittimità, ma la sproporzione è una figura sintomatica dell'eccesso di potere: se la scelta non è ben motivata secondo i criteri dell'art. 1355 COM, la sanzione è annullabile. È la via per la quale, si dice, il sindacato di legittimità «erode» il merito. Non vi è differenza, sotto questo profilo, tra sanzioni di corpo e di stato.",
+   "riferimenti": [
+    "COM art. 1355",
+    "L. 241/1990 art. 21-octies, co. 1"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-037",
+   "argomento": "sanzioni-stato",
+   "sinossi": "VIII.4",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "La motivazione della sanzione di stato mediante richiamo agli atti dell'inchiesta formale e al verbale della commissione:",
+   "opzioni": {
+    "A": "è illegittima, salvo che l'interessato vi abbia consentito",
+    "B": "è legittima, anche se gli atti richiamati restano riservati",
+    "C": "è illegittima, perché la motivazione deve essere sempre interamente autosufficiente",
+    "D": "è legittima, se gli atti richiamati sono disponibili per l'interessato"
+   },
+   "corretta": "D",
+   "spiegazione": "Tutti i provvedimenti che concludono procedimenti di stato devono essere motivati (art. 1375 COM), ma la motivazione può risultare per relationem dagli atti delle varie fasi, a condizione che siano resi disponibili al destinatario (art. 3, co. 3, L. 241/1990). Lo ha ribadito il TAR Salerno a proposito di una perdita del grado per rimozione. Senza la disponibilità degli atti, il destinatario non potrebbe difendersi.",
+   "riferimenti": [
+    "COM art. 1375",
+    "L. 241/1990 art. 3, co. 3",
+    "TAR Campania-Salerno, sez. III, 24 luglio 2024, n. 1582"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-038",
+   "argomento": "autotutela",
+   "sinossi": "IX.7.a",
+   "tipo": "confronto",
+   "difficolta": 3,
+   "domanda": "Quale condizione per rinnovare il procedimento disciplinare annullato vale soltanto per le sanzioni di stato?",
+   "opzioni": {
+    "A": "che si riparta dal primo degli atti annullati",
+    "B": "che non siano già decorsi gli originari termini perentori",
+    "C": "che il procedimento riprenda entro sessanta giorni",
+    "D": "che la rinnovazione non sia esclusa dalla decisione"
+   },
+   "corretta": "B",
+   "spiegazione": "L'art. 1373 COM pone per tutti i procedimenti la ripresa dal primo atto annullato, nel termine perentorio di sessanta giorni, se la rinnovazione non è esclusa. «Limitatamente alle sanzioni di stato» aggiunge che non devono essere già decorsi gli originari termini perentori: occorre calcolare quanti giorni mancavano alla loro scadenza quando fu emesso il primo atto annullato. Nel corpo i termini originari sono ordinatori e il limite non opera.",
+   "riferimenti": [
+    "COM art. 1373"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 18"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-039",
+   "argomento": "autotutela",
+   "sinossi": "IX.7.a",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "Se il procedimento disciplinare è annullato in autotutela, i sessanta giorni per riprenderlo decorrono:",
+   "opzioni": {
+    "A": "dalla data della contestazione originaria",
+    "B": "dalla richiesta di rinnovazione dell'interessato",
+    "C": "dall'adozione del provvedimento di autotutela",
+    "D": "dalla notifica all'interessato dell'annullamento"
+   },
+   "corretta": "C",
+   "spiegazione": "L'art. 1373 COM fissa due decorrenze: la piena conoscenza dell'annullamento, quando è disposto da altri (giudice, ricorso straordinario), e la data di adozione del provvedimento di autotutela, quando è l'amministrazione stessa ad annullare. In questo secondo caso l'amministrazione conosce l'atto fin dalla sua adozione: non occorre attendere la notifica.",
+   "riferimenti": [
+    "COM art. 1373"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 18"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-040",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "normativo",
+   "difficolta": 1,
+   "domanda": "Quanto ai termini, il COM distingue il procedimento disciplinare di stato instaurato:",
+   "opzioni": {
+    "A": "a seguito di giudizio penale e a seguito di infrazione disciplinare",
+    "B": "per il personale in servizio e per il personale in congedo",
+    "C": "a seguito di condanna e a seguito di assoluzione o proscioglimento",
+    "D": "per gli ufficiali e per le altre categorie di militari"
+   },
+   "corretta": "A",
+   "spiegazione": "L'art. 1392 COM prevede due sole tipologie: se il procedimento nasce da un giudizio penale, contestazione entro 90 giorni e conclusione entro 270 dalla conoscenza integrale del provvedimento; se nasce da un'infrazione disciplinare, contestazione entro 60 giorni dalla conclusione degli accertamenti preliminari. Non rilevano la formula della sentenza, la posizione di stato o il grado.",
+   "riferimenti": [
+    "COM art. 1392"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 230",
+    "Guida tecnica 9ª ed. p. 71-72"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-041",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "L'amministrazione acquisisce copia conforme della sentenza irrevocabile il 1° febbraio 2027 e contesta gli addebiti il 20 febbraio. I 270 giorni per concludere il procedimento di stato decorrono:",
+   "opzioni": {
+    "A": "dal 1° febbraio 2027, data della conoscenza integrale",
+    "B": "dal 20 febbraio 2027, data della contestazione degli addebiti",
+    "C": "dal 2 maggio 2027, scadenza del termine per contestare",
+    "D": "dalla data in cui la sentenza è divenuta irrevocabile"
+   },
+   "corretta": "A",
+   "spiegazione": "I due termini dell'art. 1392, co. 1 e 3, COM hanno la stessa decorrenza: la data in cui l'amministrazione ha avuto conoscenza integrale della sentenza irrevocabile. Contestare in anticipo non sposta la scadenza finale, che nel caso cade il 29 ottobre 2027. Diverso è il procedimento di corpo, i cui 90 giorni decorrono dalla contestazione. La data di irrevocabilità, da sola, non rileva finché l'amministrazione non acquisisce la sentenza.",
+   "riferimenti": [
+    "COM art. 1392, co. 1 e 3"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 73"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-042",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.c",
+   "tipo": "termini",
+   "difficolta": 2,
+   "domanda": "Quale termine del procedimento disciplinare di stato, o della fase che lo precede, NON è perentorio?",
+   "opzioni": {
+    "A": "270 giorni per la conclusione dopo la sentenza",
+    "B": "90 giorni per la contestazione dopo la sentenza",
+    "C": "60 giorni per la contestazione dopo gli accertamenti",
+    "D": "180 giorni per gli accertamenti preliminari"
+   },
+   "corretta": "D",
+   "spiegazione": "I termini per contestare e per concludere sono perentori: il loro superamento fa decadere dall'azione disciplinare. I 180 giorni (artt. 1040 e 1041 TUROM) riguardano invece gli accertamenti preliminari, che non hanno indole disciplinare e precedono il procedimento: nessuna norma li dichiara perentori (Cons. Stato, sez. IV, n. 484/2020).",
+   "riferimenti": [
+    "COM art. 1392",
+    "TUROM art. 1040, co. 1, lett. d), n. 19",
+    "TUROM art. 1041, co. 1, lett. s), n. 6",
+    "Cons. Stato, sez. IV, 21 gennaio 2020, n. 484"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 71"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-043",
+   "argomento": "notizia-accertamenti",
+   "sinossi": "VII.1.c",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "Secondo Cons. Stato, sez. IV, n. 484/2020, gli accertamenti preliminari al procedimento disciplinare di stato comprendono:",
+   "opzioni": {
+    "A": "anche il contraddittorio con l'interessato, a pena di nullità",
+    "B": "soltanto gli accertamenti materiali necessari a ricostruire l'accaduto",
+    "C": "anche la valutazione della potenziale rilevanza disciplinare dei fatti",
+    "D": "soltanto gli atti compiuti dal comandante di corpo del militare"
+   },
+   "corretta": "C",
+   "spiegazione": "Il Consiglio di Stato ha respinto l'idea che la fase si chiuda con l'ultimo accertamento di fatto (nel caso, i test tossicologici): vi rientrano le successive delibazioni dell'autorità competente, volte a verificare la completezza degli accertamenti e a vagliare la rilevanza disciplinare dei fatti. Solo dalla loro conclusione decorrono i 60 giorni. Il contraddittorio non è necessario in questa fase, che precede il procedimento.",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 21 gennaio 2020, n. 484",
+    "COM art. 1392, co. 2"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 74"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-044",
+   "argomento": "notizia-accertamenti",
+   "sinossi": "VII.1.c",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "La fase degli accertamenti preliminari disciplinari di stato si ritiene conclusa:",
+   "opzioni": {
+    "A": "con la notifica all'interessato dell'avvio del procedimento",
+    "B": "con la relazione o il parere dell'autorità che li ha eseguiti",
+    "C": "con il decorso dei centottanta giorni dalla notizia del fatto",
+    "D": "con la nomina dell'ufficiale inquirente da parte dell'autorità"
+   },
+   "corretta": "B",
+   "spiegazione": "Deve esservi un atto da cui risulti che gli accertamenti sono finiti: di regola la relazione, con il parere o la proposta, dell'autorità che li ha svolti. Da quella data decorrono i 60 giorni perentori per contestare (art. 1392, co. 2, COM). La nomina dell'inquirente e la contestazione appartengono già al procedimento; i 180 giorni sono il limite massimo, non perentorio, della fase.",
+   "riferimenti": [
+    "COM art. 1392, co. 2"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 74"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-045",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.c",
+   "tipo": "caso_pratico",
+   "difficolta": 2,
+   "domanda": "Il comandante di corpo chiude gli accertamenti preliminari su una grave infrazione con una relazione del 1° marzo 2027. La contestazione degli addebiti deve intervenire entro il:",
+   "opzioni": {
+    "A": "30 maggio 2027",
+    "B": "26 novembre 2027",
+    "C": "28 agosto 2027",
+    "D": "30 aprile 2027"
+   },
+   "corretta": "D",
+   "spiegazione": "Nel procedimento a seguito di infrazione disciplinare la contestazione va fatta entro 60 giorni dalla conclusione degli accertamenti preliminari (art. 1392, co. 2, COM): dal 1° marzo si arriva al 30 aprile 2027. Le altre date si ottengono con i termini sbagliati: 90 giorni (contestazione dopo la sentenza penale), 180 (durata degli accertamenti), 270 (conclusione dopo il giudizio penale).",
+   "riferimenti": [
+    "COM art. 1392, co. 2"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 74"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-046",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "confronto",
+   "difficolta": 2,
+   "domanda": "Il procedimento di stato avviato per una grave infrazione disciplinare, senza un giudizio penale, deve concludersi:",
+   "opzioni": {
+    "A": "entro 90 giorni dalla contestazione, come il procedimento di corpo",
+    "B": "senza un termine finale, purché non trascorrano 90 giorni tra un atto e l'altro",
+    "C": "entro 270 giorni dalla contestazione, come quello instaurato a seguito di sentenza",
+    "D": "entro 180 giorni dalla conoscenza del fatto, compresi gli accertamenti"
+   },
+   "corretta": "B",
+   "spiegazione": "Il limite di 270 giorni (art. 1392, co. 3, COM) vale solo per il procedimento a seguito di giudizio penale. Per la grave infrazione l'unica regola di chiusura è quella del co. 4: il procedimento si estingue se decorrono 90 giorni dall'ultimo atto di procedura senza ulteriore attività. I 180 giorni riguardano gli accertamenti preliminari, i 90 dalla contestazione il procedimento di corpo.",
+   "riferimenti": [
+    "COM art. 1392, co. 3-4"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 74"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-047",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "caso_pratico",
+   "difficolta": 2,
+   "domanda": "In un procedimento di stato, dopo la contestazione degli addebiti nessun atto di procedura è compiuto per centouno giorni. Il procedimento:",
+   "opzioni": {
+    "A": "è estinto, qualunque sia il tempo residuo per concluderlo",
+    "B": "prosegue, se non sono ancora decorsi i 270 giorni",
+    "C": "prosegue, se l'incolpato non ha eccepito l'inerzia",
+    "D": "è sospeso, finché l'autorità procedente non giustifica il ritardo"
+   },
+   "corretta": "A",
+   "spiegazione": "«In ogni caso» il procedimento si estingue se sono decorsi 90 giorni dall'ultimo atto di procedura senza alcuna ulteriore attività (art. 1392, co. 4, COM). Il termine è perentorio e si aggiunge a quello finale: non basta che i 270 giorni siano ancora in corso. La norma non prevede sospensioni per giustificare il ritardo né subordina l'estinzione al comportamento dell'incolpato.",
+   "riferimenti": [
+    "COM art. 1392, co. 4"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 71"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-048",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "nozione",
+   "difficolta": 3,
+   "domanda": "Ai fini dell'estinzione per inerzia del procedimento di stato, sono atti di procedura:",
+   "opzioni": {
+    "A": "i soli atti conclusivi delle singole fasi, come le relazioni e i decreti finali",
+    "B": "tutti gli atti dell'amministrazione, compresi solleciti e appunti",
+    "C": "gli atti tipici delle fasi del procedimento, anche interni se obbligatori",
+    "D": "i soli atti notificati all'inquisito, perché di natura recettizia"
+   },
+   "corretta": "C",
+   "spiegazione": "Contano gli atti formali che scandiscono le fasi tipizzate: ordine di inchiesta, contestazione, relazione conclusiva, pareri gerarchici previsti, deferimento e atti della commissione, provvedimento finale. Vi rientrano anche gli atti interni non recettizi, purché obbligatori. Un semplice sollecito o un appunto, che non appartiene alla sequenza tipica, non interrompe l'inerzia.",
+   "riferimenti": [
+    "COM art. 1392, co. 4"
+   ],
+   "fonti": [
+    "Guida tecnica 9ª ed. p. 71",
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-049",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "termini",
+   "difficolta": 3,
+   "domanda": "Il decreto che infligge la sanzione di stato è adottato l'ottantacinquesimo giorno dall'ultimo atto di procedura e notificato il novantottesimo. Il procedimento:",
+   "opzioni": {
+    "A": "è estinto, perché rileva la data di notificazione del decreto",
+    "B": "non è estinto, perché rileva la data di adozione del decreto",
+    "C": "è estinto, salvo che il ritardo della notifica sia motivato",
+    "D": "non è estinto, perché il termine di inerzia è ordinatorio"
+   },
+   "corretta": "B",
+   "spiegazione": "Il termine di 90 giorni si computa sull'adozione del provvedimento, non sulla sua comunicazione: dopo l'emanazione dell'atto conclusivo non vi è più inerzia, e la notifica attiene all'efficacia, non al perfezionamento dell'atto. Il principio, affermato per l'impiego civile (Cons. Stato, sez. VI, n. 5914/2011), vale per l'art. 1392, co. 4, COM. Il termine resta comunque perentorio.",
+   "riferimenti": [
+    "COM art. 1392, co. 4",
+    "Cons. Stato, sez. VI, 9 novembre 2011, n. 5914"
+   ],
+   "fonti": [
+    "Guida tecnica 9ª ed. p. 74"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-050",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "termini",
+   "difficolta": 3,
+   "domanda": "Se si procede disciplinarmente in pendenza del procedimento penale, senza attenderne l'esito, il procedimento di stato va instaurato:",
+   "opzioni": {
+    "A": "entro 60 giorni dalla conclusione degli accertamenti preliminari",
+    "B": "entro 90 giorni dalla conoscenza integrale della notizia di reato",
+    "C": "entro 90 giorni dalla richiesta di rinvio a giudizio",
+    "D": "entro 60 giorni dalla commissione del fatto contestato"
+   },
+   "corretta": "A",
+   "spiegazione": "Il procedimento parallelo dell'art. 1393, co. 1, COM non presuppone un giudicato: si applicano perciò i termini del procedimento per grave infrazione disciplinare (art. 1392, co. 2), con gli accertamenti preliminari e i 60 giorni dalla loro conclusione. I 90 giorni decorrono solo dalla conoscenza integrale del provvedimento che conclude il processo penale, quando lo si è atteso.",
+   "riferimenti": [
+    "COM art. 1392, co. 2",
+    "COM art. 1393, co. 1"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 72"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-051",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "confronto",
+   "difficolta": 3,
+   "domanda": "I 270 giorni per concludere il procedimento di stato decorrono, rispettivamente quando lo si instaura dopo il giudicato (art. 1392 COM) e quando lo si riapre (art. 1393 COM):",
+   "opzioni": {
+    "A": "dall'irrevocabilità della sentenza; dall'istanza di riapertura",
+    "B": "dalla contestazione degli addebiti; dall'istanza di riapertura",
+    "C": "dalla contestazione degli addebiti; dalla conoscenza della sentenza",
+    "D": "dalla conoscenza integrale della sentenza; dalla riapertura"
+   },
+   "corretta": "D",
+   "spiegazione": "Nell'art. 1392, co. 3, i 270 giorni partono dalla conoscenza integrale del provvedimento penale, insieme ai 90 per la contestazione. Nell'art. 1393, co. 4, il procedimento è avviato o riaperto entro 90 giorni dalla conoscenza integrale della sentenza o dall'istanza, e concluso entro 270 giorni dall'avvio o dalla riapertura: qui i due termini si susseguono. La durata è identica, la decorrenza no.",
+   "riferimenti": [
+    "COM art. 1392, co. 3",
+    "COM art. 1393, co. 4"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 31"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-052",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VII.1.d",
+   "tipo": "nozione",
+   "difficolta": 2,
+   "domanda": "Nell'esame del «giudicato penale» ai fini disciplinari, il decreto di archiviazione:",
+   "opzioni": {
+    "A": "non rileva, perché non è una sentenza irrevocabile",
+    "B": "rileva soltanto se è disposto per la particolare tenuità del fatto",
+    "C": "fa decorrere i termini e impone il vaglio disciplinare dei fatti",
+    "D": "preclude l'azione disciplinare per gli stessi fatti"
+   },
+   "corretta": "C",
+   "spiegazione": "L'art. 1392, co. 1 e 3, COM affianca il provvedimento di archiviazione alla sentenza e al decreto penale irrevocabili: dalla sua conoscenza integrale decorrono i 90 e i 270 giorni. L'archiviazione non ha effetto preclusivo: i fatti che determinarono l'iscrizione della notizia di reato vanno comunque valutati sotto il profilo disciplinare.",
+   "riferimenti": [
+    "COM art. 1392, co. 1 e 3"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 229"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-053",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VII.1.d",
+   "tipo": "procedura",
+   "difficolta": 3,
+   "domanda": "L'amministrazione militare ottiene la copia integrale del provvedimento di archiviazione:",
+   "opzioni": {
+    "A": "d'ufficio dalla procura, unitamente alla comunicazione dell'azione penale",
+    "B": "su richiesta del militare interessato, con il nulla osta del pubblico ministero",
+    "C": "d'ufficio dalla cancelleria, entro trenta giorni dal deposito del provvedimento",
+    "D": "su propria richiesta, con l'autorizzazione del giudice per le indagini preliminari"
+   },
+   "corretta": "D",
+   "spiegazione": "L'automatismo riguarda le sentenze: la cancelleria ne comunica il dispositivo e, su richiesta, trasmette copia integrale (art. 154-ter disp. att. c.p.p.). Per l'archiviazione non è previsto alcun automatismo: occorrono la richiesta dell'ente e l'autorizzazione del giudice per le indagini preliminari al rilascio della copia. Per questo il monitoraggio deve essere attivo.",
+   "riferimenti": [
+    "disp. att. c.p.p. art. 154-ter"
+   ],
+   "fonti": [
+    "Guida tecnica 9ª ed. p. 36, 72",
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-054",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VII.1.d",
+   "tipo": "normativo",
+   "difficolta": 3,
+   "domanda": "Pronunciata una sentenza penale nei confronti di un dipendente pubblico, la cancelleria del giudice, secondo le disposizioni di attuazione del codice di procedura penale:",
+   "opzioni": {
+    "A": "ne comunica il solo dispositivo, e la copia integrale è esclusa",
+    "B": "ne comunica il dispositivo e, a richiesta, trasmette la copia integrale",
+    "C": "ne trasmette d'ufficio la copia integrale, una volta divenuta irrevocabile",
+    "D": "ne dà notizia al solo dipendente, che informa l'amministrazione"
+   },
+   "corretta": "B",
+   "spiegazione": "L'art. 154-ter disp. att. c.p.p. prevede la comunicazione del dispositivo all'amministrazione di appartenenza e, su richiesta di questa, la trasmissione della copia integrale, con modalità telematiche ed entro trenta giorni dal deposito. Il solo dispositivo non fa decorrere i termini dell'art. 1392 COM, che richiedono la conoscenza integrale della sentenza: l'amministrazione deve quindi chiedere la copia.",
+   "riferimenti": [
+    "disp. att. c.p.p. art. 154-ter"
+   ],
+   "fonti": [
+    "Guida tecnica 9ª ed. p. 35, 72",
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-055",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VII.1.d",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "La sentenza contro la quale è stato proposto ricorso per cassazione, poi rigettato, diviene irrevocabile:",
+   "opzioni": {
+    "A": "dal giorno in cui è pronunciato il rigetto del ricorso",
+    "B": "dal deposito della motivazione della Cassazione",
+    "C": "dall'apposizione del visto da parte della cancelleria della Corte",
+    "D": "dal trentesimo giorno successivo alla pronuncia"
+   },
+   "corretta": "A",
+   "spiegazione": "Per l'art. 648, co. 2, c.p.p., se vi è stato ricorso per cassazione la sentenza è irrevocabile dal giorno in cui è pronunciata l'ordinanza o la sentenza che dichiara inammissibile o rigetta il ricorso. Se la Cassazione annulla con rinvio, il giudizio torna al giudice di merito e non vi è irrevocabilità. Il visto della cancelleria attesta l'irrevocabilità, non la produce.",
+   "riferimenti": [
+    "c.p.p. art. 648, co. 2"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-056",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 2,
+   "domanda": "La «conoscenza integrale» della sentenza, da cui decorrono i termini del procedimento di stato, si ha con:",
+   "opzioni": {
+    "A": "il deposito in cancelleria della sentenza completa della motivazione",
+    "B": "la comunicazione del dispositivo da parte della cancelleria",
+    "C": "l'acquisizione di copia conforme con attestazione di irrevocabilità",
+    "D": "la lettura del dispositivo in udienza alla presenza del militare"
+   },
+   "corretta": "C",
+   "spiegazione": "La conoscenza deve essere effettiva e giuridicamente certa: può derivare solo dalla copia conforme della sentenza, completa dell'attestazione di irrevocabilità (Cons. Stato, sez. IV, n. 4349/2018; TAR Salerno n. 1582/2024). La lettura del dispositivo è la pubblicazione; il deposito rende la sentenza conoscibile, non conosciuta.",
+   "riferimenti": [
+    "COM art. 1392, co. 1 e 3",
+    "Cons. Stato, sez. IV, 17 luglio 2018, n. 4349",
+    "TAR Campania-Salerno, sez. III, 24 luglio 2024, n. 1582"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 73"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-057",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "Il militare invia per posta elettronica ai propri superiori la sentenza penale che lo riguarda. Secondo il TAR Salerno n. 1582/2024, l'invio:",
+   "opzioni": {
+    "A": "fa decorrere i termini, perché prova la conoscenza effettiva",
+    "B": "non fa decorrere i termini, perché non equivale a una notifica",
+    "C": "fa decorrere i termini, se i superiori ne accusano ricevuta",
+    "D": "non fa decorrere i termini, perché solo la cancelleria può trasmetterla"
+   },
+   "corretta": "B",
+   "spiegazione": "Il TAR ha ritenuto irrilevante la trasmissione a mezzo email: priva dei requisiti per essere considerata una notifica, non dà una conoscenza giuridicamente certa. I termini sono stati computati dall'acquisizione della copia conforme. Ciò non significa che il militare non possa attivarsi: può acquisire copia conforme della sentenza irrevocabile e notificarla all'amministrazione (Ad. plen. n. 14/2022).",
+   "riferimenti": [
+    "TAR Campania-Salerno, sez. III, 24 luglio 2024, n. 1582",
+    "Cons. Stato, Ad. plen., 13 settembre 2022, n. 14"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-058",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "L'amministrazione ha una copia conforme della sentenza priva dell'attestazione di irrevocabilità; poi il militare consegna a mano una copia semplice che la riporta. Per Cons. Stato, sez. IV, n. 4349/2018, i termini del procedimento di stato:",
+   "opzioni": {
+    "A": "non decorrono finché non si acquisisce copia conforme con l'attestazione",
+    "B": "decorrono dalla consegna a mano, se ne è rilasciata ricevuta",
+    "C": "decorrono dalla prima copia, perché conforme all'originale",
+    "D": "decorrono dalla consegna a mano, perché le due copie si integrano a vicenda"
+   },
+   "corretta": "A",
+   "spiegazione": "Per il Consiglio di Stato né la copia conforme senza attestazione né la copia semplice che la riporta danno una conoscenza integrale: il documento deve essere completo e giuridicamente certo in ogni parte. Le due copie non si sommano. Il dies a quo è stato fissato alla successiva acquisizione della copia conforme munita dell'attestazione, e il procedimento è risultato tempestivo.",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 17 luglio 2018, n. 4349",
+    "COM art. 1392"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-059",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 3,
+   "domanda": "Un militare è assolto da un capo di imputazione con sentenza divenuta irrevocabile, mentre il processo prosegue per gli altri capi. Secondo l'Adunanza plenaria n. 14/2022, i termini per il procedimento di stato:",
+   "opzioni": {
+    "A": "decorrono dal primo giudicato parziale, anche per i fatti da giudicare",
+    "B": "decorrono, capo per capo, dalla conoscenza di ciascun giudicato parziale",
+    "C": "non decorrono, perché l'assoluzione parziale preclude l'azione disciplinare",
+    "D": "decorrono dalla conoscenza della sentenza che conclude l'intero processo"
+   },
+   "corretta": "D",
+   "spiegazione": "L'Adunanza plenaria ha stabilito che rileva la conoscenza della sentenza che conclude «definitivamente e complessivamente» il processo penale: il passaggio in giudicato di precedenti sentenze su singoli capi non ha alcun rilievo per il dies a quo. Si tutela così la completezza della valutazione disciplinare di tutti i fatti.",
+   "riferimenti": [
+    "Cons. Stato, Ad. plen., 13 settembre 2022, n. 14",
+    "COM art. 1392, co. 3",
+    "COM art. 1393, co. 4"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 73"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-060",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Il militare che non vuole attendere i tempi dell'amministrazione nell'acquisire la sentenza che lo riguarda può:",
+   "opzioni": {
+    "A": "considerare estinto il procedimento dopo novanta giorni",
+    "B": "comunicarle a voce la data di irrevocabilità della sentenza",
+    "C": "notificarle copia conforme della sentenza irrevocabile",
+    "D": "chiedere al TAR di fissare un termine per l'acquisizione"
+   },
+   "corretta": "C",
+   "spiegazione": "Il termine decadenziale tutela anche l'interesse del militare a non restare sine die in attesa. Se l'amministrazione tarda, il militare può procurarsi copia conforme della sentenza irrevocabile e notificarla: da quel momento decorrono i termini dell'art. 1392 COM (Ad. plen. n. 14/2022, che richiama Cons. Stato, sez. IV, n. 5367/2015). L'estinzione per inerzia presuppone invece un procedimento già avviato.",
+   "riferimenti": [
+    "Cons. Stato, Ad. plen., 13 settembre 2022, n. 14"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 72-73"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-061",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 2,
+   "domanda": "Entro quale termine l'amministrazione deve acquisire la copia della sentenza penale irrevocabile?",
+   "opzioni": {
+    "A": "novanta giorni dall'irrevocabilità",
+    "B": "la legge non ne prevede alcuno",
+    "C": "sessanta giorni dalla lettura del dispositivo",
+    "D": "trenta giorni dal deposito della sentenza"
+   },
+   "corretta": "B",
+   "spiegazione": "L'art. 1392 COM non individua un termine per l'acquisizione documentale, che dipende anche dai tempi delle cancellerie: i 90 e i 270 giorni decorrono solo dopo l'acquisizione (TAR Salerno n. 1582/2024). Restano i criteri di economicità ed efficacia dell'azione amministrativa (art. 1 L. 241/1990), e il militare può accelerare i tempi notificando egli stesso la sentenza.",
+   "riferimenti": [
+    "COM art. 1392",
+    "L. 241/1990 art. 1",
+    "TAR Campania-Salerno, sez. III, 24 luglio 2024, n. 1582"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 73"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-062",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Il nucleo informativo acquisisce la copia conforme della sentenza irrevocabile il 5 marzo; il comando competente a valutarla la riceve il 2 aprile. I termini per il procedimento di stato decorrono:",
+   "opzioni": {
+    "A": "dal 2 aprile, quando la sentenza è giunta al comando competente a valutarla",
+    "B": "dal giorno in cui ne è informata la Direzione generale per il personale militare",
+    "C": "dal 5 marzo, quando la sentenza è entrata nella disponibilità dell'amministrazione",
+    "D": "dal giorno in cui il comando competente ha terminato l'esame della sentenza"
+   },
+   "corretta": "C",
+   "spiegazione": "La conoscenza si riferisce all'amministrazione nel suo complesso: rileva il momento in cui un ufficio deputato a trattare tali atti acquisisce la sentenza irrevocabile, non quello in cui essa arriva all'autorità competente alla valutazione disciplinare (art. 1392 COM). I tempi interni di trasmissione non spostano la decorrenza: di qui la necessità di trattare subito l'atto.",
+   "riferimenti": [
+    "COM art. 1392, co. 1 e 3"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 231"
+   ],
+   "test_vernice": true,
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-063",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "L'amministrazione conosce già integralmente la sentenza di condanna in appello. Le perviene il dispositivo con cui la Cassazione dichiara inammissibile il ricorso. Per avviare il procedimento di stato:",
+   "opzioni": {
+    "A": "bastano la sentenza già conosciuta e il dispositivo della Cassazione",
+    "B": "occorre una nuova copia conforme della sentenza di primo grado",
+    "C": "occorre attendere il deposito della motivazione da parte della Cassazione",
+    "D": "occorre attendere che la corte d'appello rinnovi la sentenza"
+   },
+   "corretta": "A",
+   "spiegazione": "Con il dispositivo di inammissibilità, riferito a una sentenza di merito già integralmente conosciuta, si realizzano entrambe le condizioni: conoscenza integrale e irrevocabilità. Ai fini della definizione del giudizio rileva la pubblicazione del dispositivo, non quella successiva della motivazione (artt. 545, co. 1, e 648, co. 2, c.p.p.).",
+   "riferimenti": [
+    "c.p.p. art. 545, co. 1",
+    "c.p.p. art. 648, co. 2",
+    "COM art. 1392"
+   ],
+   "fonti": [
+    "Guida tecnica 9ª ed. p. 73",
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-064",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VII.1.d",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "Il monitoraggio dei procedimenti penali a carico dei dipendenti è incombenza precipua:",
+   "opzioni": {
+    "A": "dei comandanti di stazione",
+    "B": "della Direzione generale",
+    "C": "degli ufficiali inquirenti",
+    "D": "dei comandanti di corpo"
+   },
+   "corretta": "D",
+   "spiegazione": "Spetta al comandante di corpo, salve le disposizioni interne di ciascuna Forza armata, seguire gli sviluppi del procedimento penale da quando ne ha notizia. Le richieste all'autorità giudiziaria sono periodiche, riferite al numero del registro delle notizie di reato, con frequenza raccomandata almeno annuale. L'ufficiale inquirente interviene solo dopo, nell'inchiesta formale; la Direzione generale è informata degli atti d'indagine garantiti.",
+   "riferimenti": [
+    "COM art. 1392"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 35-36"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-065",
+   "argomento": "procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "normativo",
+   "difficolta": 1,
+   "domanda": "Il procedimento disciplinare di stato inizia:",
+   "opzioni": {
+    "A": "con la proposta al Ministro, che autorizza a procedere",
+    "B": "con il deferimento alla commissione, che ascolta l'inquisito",
+    "C": "con l'inchiesta formale, che comporta la contestazione degli addebiti",
+    "D": "con gli accertamenti preliminari, che ricostruiscono i fatti da contestare"
+   },
+   "corretta": "C",
+   "spiegazione": "Lo stabilisce l'art. 1376 COM. Gli accertamenti preliminari sono fuori dal procedimento: servono a decidere se aprirlo. Il deferimento alla commissione e la proposta al Ministro sono invece i possibili esiti dell'inchiesta formale (art. 1377, co. 2, COM), quindi la seguono.",
+   "riferimenti": [
+    "COM art. 1376",
+    "COM art. 1377, co. 2"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 75"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-066",
+   "argomento": "procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "nozione",
+   "difficolta": 1,
+   "domanda": "L'inchiesta formale è:",
+   "opzioni": {
+    "A": "la fase in cui la commissione di disciplina giudica se il militare meriti di conservare il grado",
+    "B": "l'insieme delle verifiche informali che precedono la contestazione degli addebiti",
+    "C": "il controllo della Direzione generale sulla legittimità della sanzione proposta",
+    "D": "il complesso degli atti diretti ad accertare un'infrazione punibile con sanzione di stato"
+   },
+   "corretta": "D",
+   "spiegazione": "È la definizione dell'art. 1377, co. 1, COM: atti diretti all'accertamento di un'infrazione per la quale il militare può essere passibile di una delle sanzioni dell'art. 1357. Le verifiche anteriori sono gli accertamenti preliminari; il giudizio sulla meritevolezza di conservare il grado spetta alla commissione di disciplina, in una fase successiva ed eventuale.",
+   "riferimenti": [
+    "COM art. 1377, co. 1"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-067",
+   "argomento": "procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "competenza",
+   "difficolta": 1,
+   "domanda": "Nel procedimento di stato l'istruttoria dell'inchiesta formale è svolta:",
+   "opzioni": {
+    "A": "dall'ufficiale inquirente, nominato dall'autorità che ha ordinato l'inchiesta",
+    "B": "dal presidente della commissione di disciplina, prima della seduta",
+    "C": "dall'autorità che ha ordinato l'inchiesta, che non può delegarla ad altri",
+    "D": "dal comandante di reparto, che trasmette gli esiti all'ufficiale inquirente"
+   },
+   "corretta": "A",
+   "spiegazione": "L'art. 1378 COM individua le autorità competenti a ordinare l'inchiesta formale: ordinare significa nominare l'ufficiale inquirente e disporre l'inchiesta. È l'inquirente che contesta gli addebiti, raccoglie gli elementi e riferisce. Chi indaga è così diverso da chi ordina e da chi punisce: ne deriva una maggiore terzietà rispetto al procedimento di corpo.",
+   "riferimenti": [
+    "COM art. 1378",
+    "COM art. 1376"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 77"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-068",
+   "argomento": "procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "All'esito dell'inchiesta formale, l'autorità che l'ha disposta ritiene che debba essere inflitta la sospensione disciplinare dall'impiego. Essa:",
+   "opzioni": {
+    "A": "rimette la decisione al comandante di corpo",
+    "B": "ne fa proposta al Ministro della difesa",
+    "C": "infligge la sanzione con proprio decreto",
+    "D": "ordina il deferimento alla commissione"
+   },
+   "corretta": "B",
+   "spiegazione": "Per le due sospensioni (art. 1357, co. 1, lett. a) e b), COM) l'autorità fa proposta al Ministro, senza passare per la commissione (art. 1377, co. 2, lett. a)). Il deferimento alla commissione è previsto per la cessazione dalla ferma o dalla rafferma e per la perdita del grado. La potestà sanzionatoria di stato resta del Ministro o dell'autorità delegata (art. 1375).",
+   "riferimenti": [
+    "COM art. 1377, co. 2, lett. a)",
+    "COM art. 1357, co. 1",
+    "COM art. 1375"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-069",
+   "argomento": "commissione-disciplina",
+   "sinossi": "VIII.4",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Dopo l'inchiesta formale, per quali sanzioni di stato l'autorità ordina il deferimento alla commissione di disciplina?",
+   "opzioni": {
+    "A": "sospensione dalle funzioni del grado e perdita del grado",
+    "B": "sospensione dall'impiego e sospensione dalle funzioni del grado",
+    "C": "cessazione dalla ferma o dalla rafferma e perdita del grado",
+    "D": "sospensione dall'impiego e cessazione dalla ferma o dalla rafferma"
+   },
+   "corretta": "C",
+   "spiegazione": "L'art. 1377, co. 2, COM divide in due coppie le sanzioni dell'art. 1357: per le lettere a) e b), le due sospensioni, si fa proposta al Ministro; per le lettere c) e d), cessazione dalla ferma o dalla rafferma e perdita del grado per rimozione, si ordina il deferimento alla commissione. Le sanzioni che chiudono il rapporto o tolgono il grado richiedono un accertamento ulteriore.",
+   "riferimenti": [
+    "COM art. 1377, co. 2, lett. b)",
+    "COM art. 1357, co. 1, lett. c)-d)"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-070",
+   "argomento": "commissione-disciplina",
+   "sinossi": "VIII.4",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "L'autorità che ha disposto l'inchiesta formale propone la sospensione disciplinare dall'impiego. Il Ministro della difesa:",
+   "opzioni": {
+    "A": "può infliggere la perdita del grado senza il giudizio della commissione",
+    "B": "è vincolato alla proposta, che può soltanto accogliere o archiviare",
+    "C": "deve restituire gli atti all'ufficiale inquirente per una nuova inchiesta",
+    "D": "può comunque disporre il deferimento del militare alla commissione di disciplina"
+   },
+   "corretta": "D",
+   "spiegazione": "L'art. 1377, co. 4, COM consente al Ministro di disporre sempre, all'esito dell'inchiesta formale, il deferimento a una commissione di disciplina. La proposta dell'autorità non lo vincola; ma la perdita del grado per rimozione passa per il giudizio della commissione.",
+   "riferimenti": [
+    "COM art. 1377, co. 2 e 4"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-071",
+   "argomento": "procedimento-stato",
+   "sinossi": "VII.2.c",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "Il potere del Ministro della difesa di ordinare direttamente un'inchiesta formale:",
+   "opzioni": {
+    "A": "sussiste solo per i fatti che costituiscono reato",
+    "B": "sussiste in ogni caso e nei confronti di qualsiasi militare",
+    "C": "sussiste solo se l'autorità competente resta inerte",
+    "D": "sussiste soltanto per gli ufficiali generali e per i colonnelli"
+   },
+   "corretta": "B",
+   "spiegazione": "Oltre ai casi di competenza diretta dell'art. 1378, co. 1, lett. a), COM, il Ministro può «in ogni caso e nei confronti di qualsiasi militare» ordinare direttamente l'inchiesta (art. 1377, co. 3): è il cosiddetto potere di avocazione. Non è quindi un potere sostitutivo, subordinato all'inerzia altrui, né dipende dal grado o dalla natura del fatto.",
+   "riferimenti": [
+    "COM art. 1377, co. 3",
+    "COM art. 1378, co. 1, lett. a)"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 240",
+    "Guida tecnica 9ª ed. p. 75"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-072",
+   "argomento": "procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "normativo",
+   "difficolta": 2,
+   "domanda": "Quale evento estingue l'azione disciplinare di stato?",
+   "opzioni": {
+    "A": "l'accettazione delle dimissioni dal grado",
+    "B": "il trasferimento ad altro ente o comando",
+    "C": "l'accoglimento della domanda di aspettativa",
+    "D": "la presentazione della domanda di congedo"
+   },
+   "corretta": "A",
+   "spiegazione": "Per l'art. 1377, co. 5, COM l'accettazione delle dimissioni dal grado estingue l'azione disciplinare. Occorre l'accettazione, non la sola domanda. Il congedo non basta, perché anche il militare in congedo è soggetto alle sanzioni di stato; il trasferimento può incidere sulla competenza, ma non sull'azione.",
+   "riferimenti": [
+    "COM art. 1377, co. 5"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-073",
+   "argomento": "procedimento-stato",
+   "sinossi": "VII.2.c",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "Chi ordina l'inchiesta formale nei confronti di un tenente colonnello dei Carabinieri in servizio nell'organizzazione territoriale?",
+   "opzioni": {
+    "A": "il comandante interregionale",
+    "B": "il Comandante generale dell'Arma",
+    "C": "il Ministro della difesa",
+    "D": "il comandante di Legione"
+   },
+   "corretta": "B",
+   "spiegazione": "L'art. 1378, co. 1, lett. e), n. 1, COM attribuisce al Comandante generale gli ufficiali dell'Arma; ma la lettera a) riserva al Ministro gli ufficiali generali e i colonnelli: per differenza, il Comandante generale è competente da sottotenente a tenente colonnello. Il comandante interregionale (generale di corpo d'armata) è competente per ispettori e sovrintendenti, il comandante di Legione, quale comandante di corpo, per appuntati e carabinieri.",
+   "riferimenti": [
+    "COM art. 1378, co. 1, lett. a), e), h), i)"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 76"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-074",
+   "argomento": "procedimento-stato",
+   "sinossi": "VII.2.c",
+   "tipo": "competenza",
+   "difficolta": 3,
+   "domanda": "Un carabiniere scelto in congedo deve essere sottoposto a inchiesta formale. La decisione spetta:",
+   "opzioni": {
+    "A": "alla Direzione generale per il personale militare",
+    "B": "al comandante territoriale di corpo del luogo del fatto",
+    "C": "al comandante di corpo del suo ultimo reparto di servizio",
+    "D": "al comandante territoriale di corpo del luogo di residenza"
+   },
+   "corretta": "D",
+   "spiegazione": "Per gli appuntati e carabinieri in servizio provvede il rispettivo comandante di corpo; «in caso diverso o in mancanza di tale dipendenza», il comandante territoriale di corpo competente in ragione del luogo di residenza (art. 1378, co. 1, lett. i), COM). Il congedo fa venir meno la dipendenza d'impiego: non contano né l'ultimo reparto né il luogo del fatto.",
+   "riferimenti": [
+    "COM art. 1378, co. 1, lett. i)"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 76"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-075",
+   "argomento": "procedimento-stato",
+   "sinossi": "VII.2.c",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Un appuntato e un carabiniere, dipendenti da due diversi comandanti di corpo, sono corresponsabili della stessa infrazione. L'inchiesta formale è ordinata:",
+   "opzioni": {
+    "A": "dal comandante di corpo del più elevato in grado o del più anziano",
+    "B": "dal Ministro della difesa, per garantire a entrambi l'unicità di trattamento",
+    "C": "dal comandante di corpo nel cui territorio è avvenuto il fatto",
+    "D": "da ciascun comandante di corpo, per il militare che ne dipende"
+   },
+   "corretta": "A",
+   "spiegazione": "L'art. 1378, co. 1, lett. i), COM risolve espressamente il caso: se più appuntati e carabinieri sono corresponsabili, provvede il comandante di corpo del più elevato in grado o del più anziano. Non è quindi sempre vero che il carabiniere sia sottoposto a inchiesta dal proprio comandante di corpo. L'unicità di trattamento è la ragione della regola; la competenza del Ministro riguarda altre ipotesi di corresponsabilità (lett. a).",
+   "riferimenti": [
+    "COM art. 1378, co. 1, lett. i)"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 241"
+   ],
+   "test_vernice": true,
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-076",
+   "argomento": "procedimento-stato",
+   "sinossi": "VII.2.c",
+   "tipo": "caso_pratico",
+   "difficolta": 3,
+   "domanda": "Due marescialli dei Carabinieri, dipendenti da due diversi comandanti interregionali, sono corresponsabili di una grave infrazione. L'inchiesta formale spetta:",
+   "opzioni": {
+    "A": "al comandante interregionale nel cui territorio è stata commessa l'infrazione",
+    "B": "a ciascun comandante interregionale, per il proprio dipendente",
+    "C": "al comandante competente per il più elevato in grado o più anziano",
+    "D": "al Ministro della difesa, perché dipendono da autorità diverse"
+   },
+   "corretta": "C",
+   "spiegazione": "Se i corresponsabili appartengono tutti alla categoria dei sottufficiali (o tutti alla truppa, graduati compresi) si applica la lett. g) dell'art. 1378, co. 1, COM: provvede il comandante competente per il più elevato in grado o più anziano. La competenza del Ministro per militari della stessa Forza armata dipendenti da autorità diverse (lett. a), n. 3) ricorre quando gli inquisiti sono tutti ufficiali o appartengono a categorie diverse.",
+   "riferimenti": [
+    "COM art. 1378, co. 1, lett. a), n. 3",
+    "COM art. 1378, co. 1, lett. g)"
+   ],
+   "fonti": [
+    "Guida tecnica 9ª ed. p. 75-76"
+   ],
+   "test_vernice": true,
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-077",
+   "argomento": "procedimento-stato",
+   "sinossi": "VII.2.c",
+   "tipo": "competenza",
+   "difficolta": 3,
+   "domanda": "Un capitano dei Carabinieri è assegnato a un ente dell'Esercito italiano. La decisione di sottoporlo a inchiesta formale spetta:",
+   "opzioni": {
+    "A": "al Ministro della difesa",
+    "B": "al comandante dell'ente di assegnazione",
+    "C": "al Comandante generale dell'Arma",
+    "D": "al Capo di stato maggiore dell'Esercito"
+   },
+   "corretta": "A",
+   "spiegazione": "In via ordinaria per un capitano dell'Arma provvede il Comandante generale. Ma l'art. 1378, co. 1, lett. a), n. 2, COM attribuisce al Ministro gli ufficiali e i sottufficiali assegnati a enti, comandi e reparti di altra Forza armata. Né il vertice della Forza armata ospitante né il comandante dell'ente acquistano per questo la competenza.",
+   "riferimenti": [
+    "COM art. 1378, co. 1, lett. a), n. 2"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 75"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-078",
+   "argomento": "procedimento-stato",
+   "sinossi": "VII.2.c",
+   "tipo": "termini",
+   "difficolta": 3,
+   "domanda": "La dipendenza per ragioni di impiego e la residenza del militare, ai fini della competenza a ordinare l'inchiesta formale, si valutano alla data:",
+   "opzioni": {
+    "A": "di commissione dell'infrazione disciplinare",
+    "B": "dell'ordine di sottoposizione a inchiesta formale",
+    "C": "di conoscenza integrale della sentenza penale",
+    "D": "di notifica all'inquisito del provvedimento finale"
+   },
+   "corretta": "B",
+   "spiegazione": "I criteri di competenza dell'art. 1378 COM (dipendenza per chi è in servizio, residenza per chi è in congedo) vanno riferiti al momento dell'apertura del procedimento, cioè alla data dell'ordine di inchiesta formale. Se il militare è stato trasferito dopo il fatto, provvede quindi l'autorità da cui dipende quando l'inchiesta è ordinata.",
+   "riferimenti": [
+    "COM art. 1378"
+   ],
+   "fonti": [
+    "Guida tecnica 9ª ed. p. 77"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-079",
+   "argomento": "sanzioni-stato",
+   "sinossi": "VIII.4",
+   "tipo": "competenza",
+   "difficolta": 2,
+   "domanda": "Per gli appuntati e carabinieri la sanzione di stato è inflitta:",
+   "opzioni": {
+    "A": "con determinazione del comandante interregionale",
+    "B": "con decreto del Direttore generale per il personale",
+    "C": "con decreto del comandante di corpo che ordina l'inchiesta",
+    "D": "con determinazione del Comando generale dell'Arma"
+   },
+   "corretta": "D",
+   "spiegazione": "La potestà sanzionatoria di stato compete al Ministro o all'autorità militare delegata (art. 1375 COM). Per la generalità dei militari provvede il Direttore generale per il personale militare; per appuntati e carabinieri il Comando generale svolge funzione di direzione generale e la sanzione è inflitta con sua determinazione (Comandante generale, che ha delegato il Vice Comandante generale). Il comandante di corpo ordina l'inchiesta, ma non punisce.",
+   "riferimenti": [
+    "COM art. 1375",
+    "COM art. 1378, co. 1, lett. i)"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 71"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-080",
+   "argomento": "procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "confronto",
+   "difficolta": 2,
+   "domanda": "Rispetto al procedimento di corpo, quello di stato garantisce maggiore terzietà perché:",
+   "opzioni": {
+    "A": "la decisione finale spetta al giudice amministrativo e non a un'autorità militare",
+    "B": "l'ufficiale inquirente decide da solo, senza superiori gerarchici",
+    "C": "chi svolge l'istruttoria è un soggetto diverso da chi infligge la sanzione",
+    "D": "la sanzione è inflitta da un'autorità di un'altra amministrazione"
+   },
+   "corretta": "C",
+   "spiegazione": "Nel procedimento di corpo lo stesso comandante contesta, valuta e punisce. In quello di stato l'autorità dell'art. 1378 COM ordina l'inchiesta, l'ufficiale inquirente istruisce, il Ministro o l'autorità delegata punisce (art. 1375), con l'eventuale giudizio della commissione di disciplina. L'inquirente non decide; il giudice interviene solo dopo, se adito.",
+   "riferimenti": [
+    "COM art. 1375",
+    "COM art. 1378"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-081",
+   "argomento": "procedimento-stato",
+   "sinossi": "VII.2.c",
+   "tipo": "procedura",
+   "difficolta": 2,
+   "domanda": "Un tenente commette una grave infrazione disciplinare. Gli atti risalgono la scala gerarchica affinché:",
+   "opzioni": {
+    "A": "il comandante di corpo nomini l'ufficiale inquirente",
+    "B": "il comandante di vertice infligga la sanzione disciplinare di stato",
+    "C": "la commissione di disciplina apra il procedimento",
+    "D": "il Comandante generale decida se ordinare l'inchiesta formale"
+   },
+   "corretta": "D",
+   "spiegazione": "Per gli ufficiali fino a tenente colonnello l'inchiesta formale è ordinata dal Comandante generale (art. 1378, co. 1, lett. e), n. 1, COM). Il comandante di corpo propone; ogni livello della scala gerarchica esprime il proprio avviso; il Comando generale predispone gli atti per la firma. La nomina dell'inquirente spetta a chi ordina l'inchiesta, e la commissione interviene solo dopo, se vi è deferimento.",
+   "riferimenti": [
+    "COM art. 1378, co. 1, lett. e), n. 1"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E001",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "competenza",
+   "difficolta": 4,
+   "trappole": [
+    "assoluti",
+    "posizione-docente",
+    "istituto-vicino"
+   ],
+   "domanda": "Può riformare la sanzione impugnata con ricorso gerarchico:",
+   "opzioni": {
+    "A": "solo chi ha inflitto la sanzione impugnata",
+    "B": "solo chi ha potestà disciplinare sul ricorrente",
+    "C": "sempre il Comandante Provinciale",
+    "D": "sempre il superiore gerarchico di chi ha inflitto la sanzione"
+   },
+   "corretta": "B",
+   "spiegazione": "Il ricorso gerarchico è deciso dal superiore gerarchico di chi ha punito, ma decidere non significa riformare: la riforma spetta solo a chi ha potestà disciplinare sul ricorrente, cioè in concreto al comandante di corpo. Il comandante provinciale, rispetto al militare della compagnia, annulla e rinvia (art. 5 D.P.R. 1199/1971). L'autorità che ha punito decide invece l'istanza di riesame, non il ricorso gerarchico.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5",
+    "COM art. 1396"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 315"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E002",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "competenza",
+   "difficolta": 4,
+   "trappole": [
+    "variante-minima",
+    "posizione-docente"
+   ],
+   "domanda": "Il Comandante Provinciale che accoglie nel merito il ricorso del carabiniere punito dal Comandante di Compagnia:",
+   "opzioni": {
+    "A": "annulla l'atto e lo rinvia",
+    "B": "riforma l'atto senza rinvio",
+    "C": "annulla l'atto senza rinvio",
+    "D": "conferma l'atto e lo rinvia"
+   },
+   "corretta": "A",
+   "spiegazione": "Non avendo potestà disciplinare sul carabiniere, il comandante provinciale non può riformare: annulla e rinvia l'affare al comandante di compagnia, che decide di nuovo (art. 5 D.P.R. 1199/1971). Confermare l'atto sarebbe respingere il ricorso, non accoglierlo; annullare senza rinvio chiuderebbe una vicenda che, accolta per ragioni di merito, va ridecisa da chi ha il potere.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 112"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E003",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "trappole": [
+    "affermazioni",
+    "variante-minima",
+    "nome-esatto"
+   ],
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Il ricorso gerarchico infondato è inammissibile",
+    "B": "Il ricorso gerarchico privo di firma è irricevibile",
+    "C": "Il ricorso gerarchico proposto da un terzo è improcedibile",
+    "D": "Il ricorso gerarchico tardivo è irricevibile"
+   },
+   "corretta": "D",
+   "spiegazione": "Ogni formula ha il suo presupposto: irricevibile il ricorso tardivo (oltre i trenta giorni); inammissibile quello che non poteva essere proposto, come quello del terzo privo di interesse; improcedibile quello non regolarizzato nel termine o divenuto privo di interesse; respinto quello infondato. La mancanza della firma è un'irregolarità sanabile.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 artt. 2 e 5"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 313-314"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E004",
+   "argomento": "autotutela",
+   "sinossi": "IX.7.a",
+   "tipo": "procedura",
+   "difficolta": 4,
+   "trappole": [
+    "nome-esatto",
+    "posizione-docente"
+   ],
+   "domanda": "Annullata in autotutela la sanzione, il ricorso gerarchico pendente è:",
+   "opzioni": {
+    "A": "inammissibile",
+    "B": "irricevibile",
+    "C": "improcedibile",
+    "D": "accolto"
+   },
+   "corretta": "C",
+   "spiegazione": "Venuto meno l'atto impugnato, viene meno l'interesse a ricorrere: la sopravvenuta carenza di interesse è causa di improcedibilità. L'inammissibilità riguarda un difetto originario, l'irricevibilità la tardività. Il ricorso non è «accolto»: l'annullamento è opera dell'autotutela (art. 1372 COM), non della decisione.",
+   "riferimenti": [
+    "COM art. 1372",
+    "D.P.R. 1199/1971 art. 5"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 314"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E005",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "trappole": [
+    "negativa",
+    "affermazioni",
+    "assoluti",
+    "posizione-docente"
+   ],
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "La decisione del ricorso gerarchico va comunicata anche a chi ha punito",
+    "B": "La decisione di rigetto deve sempre confutare ogni singola doglianza",
+    "C": "La decisione del ricorso gerarchico non può riformare in peggio",
+    "D": "La decisione del ricorso gerarchico è un provvedimento motivato"
+   },
+   "corretta": "B",
+   "spiegazione": "Si cerca l'errore: per respingere il ricorso non occorre confutare ogni doglianza; bastano l'esame dei motivi, anche accorpati per argomento, e le ragioni dell'infondatezza. Sono vere le altre: la decisione è motivata e comunicata al ricorrente e all'organo che ha emanato l'atto (art. 5, co. 2, D.P.R. 1199/1971), e la riforma è solo a favore del ricorrente.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 314-315"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E006",
+   "argomento": "potesta-sanzionatoria",
+   "sinossi": "IX.2.c",
+   "tipo": "caso_pratico",
+   "difficolta": 4,
+   "trappole": [
+    "nome-esatto",
+    "distinzione",
+    "variante-minima"
+   ],
+   "domanda": "La consegna di rigore inflitta dal Comandante di Compagnia a un suo dipendente è viziata da:",
+   "opzioni": {
+    "A": "difetto di attribuzione",
+    "B": "eccesso di potere",
+    "C": "incompetenza assoluta",
+    "D": "incompetenza relativa"
+   },
+   "corretta": "D",
+   "spiegazione": "La consegna di rigore spetta esclusivamente al comandante di corpo (art. 1396, co. 1, COM): se la infligge il comandante di compagnia, il potere si sposta lungo la linea verticale della stessa amministrazione, e il vizio è l'incompetenza relativa, che rende l'atto annullabile. L'incompetenza assoluta, o difetto assoluto di attribuzione, si ha solo con un'autorità di altra amministrazione; l'eccesso di potere riguarda il cattivo uso di un potere che si possiede.",
+   "riferimenti": [
+    "COM art. 1396, co. 1",
+    "L. 241/1990 art. 21-octies, co. 1"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E007",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "procedura",
+   "difficolta": 4,
+   "trappole": [
+    "variante-minima",
+    "distinzione"
+   ],
+   "domanda": "Accolto per incompetenza il ricorso gerarchico, l'autorità decidente:",
+   "opzioni": {
+    "A": "annulla l'atto e rimette l'affare all'organo competente",
+    "B": "annulla l'atto e rinvia l'affare all'organo che lo ha emanato",
+    "C": "riforma l'atto e rimette l'affare all'organo competente",
+    "D": "dichiara nullo l'atto e chiude il procedimento"
+   },
+   "corretta": "A",
+   "spiegazione": "Due formule vicine nello stesso articolo: accolto per incompetenza, l'affare è rimesso all'organo competente; accolto per altri motivi di legittimità o di merito, è rinviato, ove occorra, all'organo che ha emanato l'atto. Rinviare a chi era incompetente non avrebbe senso. L'incompetenza relativa rende l'atto annullabile, non nullo.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 112"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E008",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "trappole": [
+    "variante-minima",
+    "istituto-vicino"
+   ],
+   "domanda": "Il ricorso gerarchico avverso la sanzione di corpo si intende respinto:",
+   "opzioni": {
+    "A": "decorsi centoventi giorni dalla notifica della sanzione",
+    "B": "decorsi sessanta giorni dalla sua presentazione",
+    "C": "decorsi novanta giorni dalla sua presentazione",
+    "D": "decorsi novanta giorni dalla notifica della sanzione"
+   },
+   "corretta": "C",
+   "spiegazione": "Il silenzio-rigetto si forma a novanta giorni dalla presentazione del ricorso (art. 6 D.P.R. 1199/1971), non dalla notifica della sanzione, da cui decorrono invece i trenta giorni per proporre il ricorso. Sessanta e centoventi sono i termini successivi, per il TAR e per il ricorso straordinario.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 6",
+    "COM art. 1363, co. 2"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E009",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "trappole": [
+    "affermazioni",
+    "variante-minima",
+    "posizione-docente"
+   ],
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Le figure sintomatiche sono motivi di solo merito",
+    "B": "Le figure sintomatiche sono di conio giurisprudenziale",
+    "C": "Le figure sintomatiche sono tipizzate dalla L. 241/1990",
+    "D": "Le figure sintomatiche sono vizi di incompetenza"
+   },
+   "corretta": "B",
+   "spiegazione": "Illogicità, travisamento, sproporzione, contraddittorietà sono sintomi dell'eccesso di potere individuati dalla giurisprudenza: la L. 241/1990 nomina l'eccesso di potere tra le cause di annullabilità, ma non ne elenca le figure. Sono vizi di legittimità: per questo il TAR può conoscerne, pur lambendo il merito.",
+   "riferimenti": [
+    "L. 241/1990 art. 21-octies, co. 1"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E010",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "trappole": [
+    "posizione-docente",
+    "distinzione"
+   ],
+   "domanda": "Attraverso le figure sintomatiche dell'eccesso di potere il giudice amministrativo:",
+   "opzioni": {
+    "A": "può solo verificare la competenza di chi ha punito",
+    "B": "esercita un sindacato pieno di merito, esteso all'opportunità",
+    "C": "sostituisce la propria valutazione a quella del Comandante",
+    "D": "esercita un sindacato di legittimità che lambisce il merito"
+   },
+   "corretta": "D",
+   "spiegazione": "Il TAR resta giudice della legittimità, ma, controllando illogicità, travisamento e proporzionalità attraverso la motivazione, erode di fatto il merito. Non sostituisce però la propria valutazione a quella dell'amministrazione: annulla, non punisce. La competenza è solo uno dei vizi di legittimità.",
+   "riferimenti": [
+    "L. 241/1990 art. 21-octies, co. 1",
+    "COM art. 1355"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E011",
+   "argomento": "procedimento-corpo",
+   "sinossi": "VII.2.b",
+   "tipo": "competenza",
+   "difficolta": 4,
+   "trappole": [
+    "variante-minima",
+    "posizione-docente"
+   ],
+   "domanda": "Se il militare è trasferito durante il procedimento di corpo, decide sempre l'autorità da cui dipende:",
+   "opzioni": {
+    "A": "all'atto della decisione",
+    "B": "all'atto della contestazione",
+    "C": "all'atto della mancanza",
+    "D": "all'atto del rapporto"
+   },
+   "corretta": "A",
+   "spiegazione": "È il principio di sequela: ogni decisione disciplinare è devoluta all'autorità competente da cui il militare dipende «all'atto della decisione stessa» (art. 1396, co. 5, COM). Fatto, rapporto e contestazione possono essere avvenuti altrove: la pratica segue il militare.",
+   "riferimenti": [
+    "COM art. 1396, co. 5"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E012",
+   "argomento": "autotutela",
+   "sinossi": "IX.7.a",
+   "tipo": "termini",
+   "difficolta": 4,
+   "trappole": [
+    "negativa",
+    "affermazioni",
+    "assoluti"
+   ],
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "La rinnovazione può condurre alla stessa sanzione",
+    "B": "La rinnovazione riprende sempre dal primo degli atti annullati",
+    "C": "La rinnovazione è ammessa solo per le sanzioni di corpo",
+    "D": "La rinnovazione incontra un termine perentorio"
+   },
+   "corretta": "C",
+   "spiegazione": "L'art. 1373 COM disciplina la rinnovazione per il procedimento disciplinare in generale: per lo stato aggiunge solo il limite degli originari termini perentori. Sono vere le altre: si riparte dal primo atto annullato, entro sessanta giorni perentori, e il procedimento può concludersi con una sanzione identica, senza violare il ne bis in idem.",
+   "riferimenti": [
+    "COM art. 1373"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 18"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E013",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "termini",
+   "difficolta": 4,
+   "trappole": [
+    "variante-minima",
+    "istituto-vicino"
+   ],
+   "domanda": "Conosciuta integralmente la sentenza irrevocabile, gli addebiti sono contestati all'inquisito entro:",
+   "opzioni": {
+    "A": "60 giorni",
+    "B": "90 giorni",
+    "C": "270 giorni",
+    "D": "180 giorni"
+   },
+   "corretta": "B",
+   "spiegazione": "Nel procedimento a seguito di giudizio penale la contestazione va fatta entro 90 giorni dalla conoscenza integrale (art. 1392, co. 1, COM). I 60 giorni valgono per la contestazione dopo gli accertamenti preliminari su una grave infrazione; 180 sono i giorni degli accertamenti stessi; 270 il termine per concludere.",
+   "riferimenti": [
+    "COM art. 1392, co. 1"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E014",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.c",
+   "tipo": "termini",
+   "difficolta": 4,
+   "trappole": [
+    "variante-minima",
+    "istituto-vicino",
+    "qualifica"
+   ],
+   "domanda": "Chiusi gli accertamenti preliminari su una grave infrazione, gli addebiti sono contestati entro:",
+   "opzioni": {
+    "A": "60 giorni, termine ordinatorio",
+    "B": "90 giorni, termine ordinatorio",
+    "C": "90 giorni, a pena di decadenza",
+    "D": "60 giorni, a pena di decadenza"
+   },
+   "corretta": "D",
+   "spiegazione": "Il termine è di 60 giorni dalla conclusione degli accertamenti preliminari (art. 1392, co. 2, COM) ed è perentorio (Cons. Stato, sez. IV, n. 484/2020). Non perentorio è il termine di 180 giorni per gli accertamenti, che precedono il procedimento. I 90 giorni riguardano la contestazione dopo il giudizio penale.",
+   "riferimenti": [
+    "COM art. 1392, co. 2",
+    "Cons. Stato, sez. IV, 21 gennaio 2020, n. 484"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 74"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E015",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "termini",
+   "difficolta": 4,
+   "trappole": [
+    "assoluti",
+    "variante-minima",
+    "posizione-docente"
+   ],
+   "domanda": "Il termine di 270 giorni si applica al procedimento disciplinare di stato:",
+   "opzioni": {
+    "A": "solo se è disposta la commissione di disciplina",
+    "B": "solo se instaurato a seguito di infrazione disciplinare",
+    "C": "solo se instaurato a seguito di giudizio penale",
+    "D": "sempre, quale che ne sia l'origine"
+   },
+   "corretta": "C",
+   "spiegazione": "L'art. 1392, co. 3, COM riferisce i 270 giorni al procedimento «instaurato a seguito di giudizio penale». Per la grave infrazione disciplinare non è previsto un termine finale: opera soltanto l'estinzione per 90 giorni di inerzia (co. 4). Il deferimento alla commissione non incide sul termine.",
+   "riferimenti": [
+    "COM art. 1392, co. 3-4"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 74"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E016",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "trappole": [
+    "affermazioni",
+    "assoluti",
+    "istituto-vicino"
+   ],
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Il procedimento di stato si estingue sempre dopo 90 giorni di inerzia",
+    "B": "Il procedimento di corpo si estingue sempre dopo 90 giorni dalla contestazione",
+    "C": "Gli accertamenti preliminari di stato sono sempre vincolati a un termine perentorio",
+    "D": "Il procedimento di stato si conclude sempre entro 270 giorni"
+   },
+   "corretta": "A",
+   "spiegazione": "«In ogni caso» il procedimento di stato si estingue se decorrono 90 giorni dall'ultimo atto di procedura senza ulteriore attività (art. 1392, co. 4, COM): qui «sempre» è esatto. I 90 giorni del corpo sono ordinatori; i 270 valgono solo dopo il giudizio penale; i 180 degli accertamenti preliminari non sono perentori.",
+   "riferimenti": [
+    "COM art. 1392, co. 3-4",
+    "Cons. Stato, sez. IV, 21 gennaio 2020, n. 484"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E017",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.c",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "trappole": [
+    "negativa",
+    "affermazioni",
+    "posizione-docente",
+    "distinzione"
+   ],
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "L'inchiesta formale comporta la contestazione degli addebiti",
+    "B": "Il procedimento di stato inizia con l'inchiesta formale",
+    "C": "Gli accertamenti preliminari di stato hanno un termine di centottanta giorni",
+    "D": "Gli accertamenti preliminari sono la prima fase del procedimento di stato"
+   },
+   "corretta": "D",
+   "spiegazione": "Gli accertamenti preliminari sono fuori dal procedimento: è questa l'affermazione errata. Il procedimento inizia con l'inchiesta formale, che comporta la contestazione degli addebiti (art. 1376 COM). I 180 giorni degli accertamenti sono previsti dagli artt. 1040 e 1041 TUROM.",
+   "riferimenti": [
+    "COM art. 1376",
+    "TUROM art. 1040, co. 1, lett. d), n. 19"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E018",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "trappole": [
+    "variante-minima",
+    "posizione-docente",
+    "premessa-vera"
+   ],
+   "domanda": "I termini del procedimento di stato dopo il giudizio penale decorrono dalla data:",
+   "opzioni": {
+    "A": "di deposito in cancelleria della sentenza irrevocabile",
+    "B": "di acquisizione della copia conforme della sentenza irrevocabile",
+    "C": "di apposizione del visto di irrevocabilità sulla sentenza",
+    "D": "di lettura in udienza del dispositivo della sentenza"
+   },
+   "corretta": "B",
+   "spiegazione": "Conta la conoscenza integrale e certa dell'amministrazione, che si ha con l'acquisizione della copia conforme munita dell'attestazione di irrevocabilità. Il dispositivo e il deposito danno una mera conoscibilità; il visto è necessario, ma non fa decorrere nulla finché la copia non è acquisita.",
+   "riferimenti": [
+    "COM art. 1392, co. 1 e 3",
+    "Cons. Stato, sez. IV, 17 luglio 2018, n. 4349"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 73"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E019",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "trappole": [
+    "estremi",
+    "distinzione"
+   ],
+   "domanda": "Sulla conoscenza integrale della sentenza si è pronunciata in Adunanza plenaria:",
+   "opzioni": {
+    "A": "CdS 4349/2018",
+    "B": "CdS 484/2020",
+    "C": "CdS 14/2022",
+    "D": "CdS 880/2018"
+   },
+   "corretta": "C",
+   "spiegazione": "L'Adunanza plenaria 13 settembre 2022, n. 14, ha fissato il principio: conoscenza della sentenza che conclude definitivamente e complessivamente il processo, integrale e legalmente certa. Le altre sono pronunce vere della sezione IV: la n. 4349/2018 sullo stesso tema, la n. 484/2020 sugli accertamenti preliminari, la n. 880/2018 sul previo ricorso gerarchico.",
+   "riferimenti": [
+    "Cons. Stato, Ad. plen., 13 settembre 2022, n. 14",
+    "Cons. Stato, sez. IV, 17 luglio 2018, n. 4349",
+    "Cons. Stato, sez. IV, 21 gennaio 2020, n. 484",
+    "Cons. Stato, sez. IV, 12 febbraio 2018, n. 880"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 73"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E020",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "trappole": [
+    "estremi",
+    "posizione-docente"
+   ],
+   "domanda": "L'invio per e-mail della sentenza da parte del militare non equivale a notifica secondo:",
+   "opzioni": {
+    "A": "TAR Salerno 1582/2024",
+    "B": "TAR Liguria 153/2024",
+    "C": "TAR Lecce 908/2023",
+    "D": "TAR Liguria 408/2023"
+   },
+   "corretta": "A",
+   "spiegazione": "Il TAR Campania, sezione di Salerno, n. 1582/2024 ha ritenuto irrilevante la trasmissione via e-mail ai superiori: i termini decorrono dalla copia conforme acquisita dall'amministrazione. Le altre sono sentenze vere su temi diversi: TAR Liguria n. 153/2024 sull'obbligo di astensione nel ricorso gerarchico, n. 408/2023 sulla sanzione di corpo al militare in aspettativa che non comunica di essere indagato, TAR Puglia-Lecce n. 908/2023 sui termini del procedimento di corpo.",
+   "riferimenti": [
+    "TAR Campania-Salerno, sez. III, 24 luglio 2024, n. 1582",
+    "TAR Liguria, sez. I, 21 febbraio 2024, n. 153",
+    "TAR Liguria, sez. I, 6 aprile 2023, n. 408",
+    "TAR Puglia-Lecce, sez. III, 14 luglio 2023, n. 908"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E021",
+   "argomento": "notizia-accertamenti",
+   "sinossi": "VII.1.c",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "trappole": [
+    "estremi"
+   ],
+   "domanda": "Che il termine degli accertamenti preliminari di stato non sia perentorio è affermato da:",
+   "opzioni": {
+    "A": "CdS 14/2022",
+    "B": "CdS 4349/2018",
+    "C": "CdS 484/2020",
+    "D": "CdS 5457/2025"
+   },
+   "corretta": "C",
+   "spiegazione": "Cons. Stato, sez. IV, n. 484/2020: i 180 giorni non sono perentori, perché gli accertamenti non hanno indole disciplinare e manca una previsione espressa; perentori sono i 60 giorni per contestare. Le altre pronunce, vere, riguardano la conoscenza integrale della sentenza (n. 14/2022, Adunanza plenaria, e n. 4349/2018) e i motivi nuovi dopo il ricorso gerarchico (n. 5457/2025).",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 21 gennaio 2020, n. 484",
+    "Cons. Stato, Ad. plen., 13 settembre 2022, n. 14",
+    "Cons. Stato, sez. IV, 17 luglio 2018, n. 4349",
+    "Cons. Stato, sez. II, 23 giugno 2025, n. 5457"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 74"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E022",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "trappole": [
+    "affermazioni",
+    "assoluti",
+    "posizione-docente"
+   ],
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "La sentenza non irrevocabile fa decorrere i termini se conosciuta per intero",
+    "B": "La sentenza può essere notificata all'amministrazione anche dal militare",
+    "C": "La sentenza va acquisita dall'amministrazione entro novanta giorni",
+    "D": "La sentenza fa decorrere i termini solo se trasmessa d'ufficio dalla cancelleria"
+   },
+   "corretta": "B",
+   "spiegazione": "L'Adunanza plenaria n. 14/2022 riconosce che il militare può acquisire copia conforme della sentenza irrevocabile e notificarla, facendo decorrere i termini. L'amministrazione può anche incaricare proprio personale di acquisirla, non ha un termine per farlo, e la conoscenza rileva solo se la sentenza è irrevocabile.",
+   "riferimenti": [
+    "Cons. Stato, Ad. plen., 13 settembre 2022, n. 14",
+    "COM art. 1392"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 73"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E023",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "confronto",
+   "difficolta": 4,
+   "trappole": [
+    "affermazioni",
+    "assoluti",
+    "variante-minima",
+    "posizione-docente"
+   ],
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Anche l'archiviazione fa decorrere i termini del procedimento di stato",
+    "B": "Solo la sentenza dibattimentale fa decorrere i termini del procedimento di stato",
+    "C": "L'archiviazione preclude sempre il procedimento di stato",
+    "D": "Solo la sentenza di condanna fa decorrere i termini del procedimento di stato"
+   },
+   "corretta": "A",
+   "spiegazione": "Per «giudicato penale» si intende qualsiasi provvedimento che conclude il procedimento penale: l'art. 1392, co. 1 e 3, COM nomina sentenza, decreto penale e provvedimento di archiviazione. Dopo l'archiviazione i fatti vanno comunque vagliati sotto il profilo disciplinare: non vi è alcuna preclusione.",
+   "riferimenti": [
+    "COM art. 1392, co. 1 e 3"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 229"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E024",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "confronto",
+   "difficolta": 4,
+   "trappole": [
+    "rinvio",
+    "istituto-vicino",
+    "posizione-docente"
+   ],
+   "domanda": "Se si procede in pendenza del giudizio penale, il procedimento di stato segue i termini previsti:",
+   "opzioni": {
+    "A": "per il procedimento di corpo",
+    "B": "per la riapertura del procedimento disciplinare",
+    "C": "per il giudicato penale",
+    "D": "per la grave infrazione disciplinare"
+   },
+   "corretta": "D",
+   "spiegazione": "Il procedimento parallelo non attende il giudicato: seguono quindi i termini dell'infrazione disciplinare (art. 1392, co. 2, COM), cioè 60 giorni dalla conclusione degli accertamenti preliminari. I 90 e 270 giorni dal giudicato si applicano solo quando il procedimento nasce dopo la conclusione del processo; la riapertura presuppone un procedimento già chiuso.",
+   "riferimenti": [
+    "COM art. 1392, co. 2",
+    "COM art. 1393, co. 1"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 72"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E025",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VIII.1.c",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "trappole": [
+    "variante-minima",
+    "premessa-vera"
+   ],
+   "domanda": "Il giudicato penale va sempre atteso quando i fatti sono stati commessi:",
+   "opzioni": {
+    "A": "fuori dal servizio, se puniti con la reclusione",
+    "B": "in servizio, per qualunque motivo e circostanza",
+    "C": "in servizio, nell'adempimento di obblighi e doveri",
+    "D": "fuori dal servizio, con abuso della qualità di militare"
+   },
+   "corretta": "C",
+   "spiegazione": "La regola è il procedimento in pendenza del penale. Non è promosso, o è sospeso, se riguarda atti e comportamenti del militare nello svolgimento delle funzioni, in adempimento di obblighi e doveri di servizio (art. 1393, co. 1, terzo periodo, COM). Non basta che il fatto sia avvenuto in servizio, né rilevano il luogo o la pena edittale. Negli altri casi attendere è una scelta dell'autorità, ammessa per la particolare complessità dell'accertamento o per l'insufficienza degli elementi (secondo periodo).",
+   "riferimenti": [
+    "COM art. 1393, co. 1"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E026",
+   "argomento": "procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "trappole": [
+    "affermazioni",
+    "variante-minima",
+    "posizione-docente"
+   ],
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "L'inchiesta formale è svolta dalla commissione di disciplina",
+    "B": "L'inchiesta formale è svolta direttamente dall'autorità che la ordina",
+    "C": "L'inchiesta formale è ordinata dall'ufficiale inquirente",
+    "D": "L'inchiesta formale è svolta da un soggetto diverso da chi punisce"
+   },
+   "corretta": "D",
+   "spiegazione": "Chi svolge l'inchiesta (l'ufficiale inquirente) è sempre distinto da chi punisce (il Ministro o l'autorità delegata, art. 1375 COM): è la terzietà che manca nel procedimento di corpo. L'autorità dell'art. 1378 ordina l'inchiesta, cioè nomina l'inquirente, ma non la svolge; la commissione interviene solo dopo, se vi è deferimento.",
+   "riferimenti": [
+    "COM art. 1375",
+    "COM art. 1378"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E027",
+   "argomento": "procedimento-stato",
+   "sinossi": "VII.2.c",
+   "tipo": "competenza",
+   "difficolta": 4,
+   "trappole": [
+    "variante-minima",
+    "istituto-vicino",
+    "posizione-docente"
+   ],
+   "domanda": "L'inchiesta formale nei confronti di un maresciallo in servizio è ordinata:",
+   "opzioni": {
+    "A": "dal Comandante di Vertice",
+    "B": "dal Ministro della Difesa",
+    "C": "dal Comandante Generale dell'Arma",
+    "D": "dal Comandante di Corpo"
+   },
+   "corretta": "A",
+   "spiegazione": "Per ispettori e sovrintendenti provvede il comandante di vertice, generale di corpo d'armata: ad esempio il comandante interregionale (art. 1378, co. 1, lett. h), COM). Il comandante di corpo è competente per appuntati e carabinieri; il Comandante generale per gli ufficiali fino a tenente colonnello; il Ministro da colonnello in su.",
+   "riferimenti": [
+    "COM art. 1378, co. 1"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 76"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E028",
+   "argomento": "procedimento-stato",
+   "sinossi": "VII.2.c",
+   "tipo": "competenza",
+   "difficolta": 4,
+   "trappole": [
+    "variante-minima",
+    "posizione-docente"
+   ],
+   "domanda": "Il Comandante Generale è competente a ordinare l'inchiesta formale per gli ufficiali:",
+   "opzioni": {
+    "A": "da Maggiore a Colonnello",
+    "B": "da Sottotenente a Tenente Colonnello",
+    "C": "da Capitano a Tenente Colonnello",
+    "D": "da Sottotenente a Colonnello"
+   },
+   "corretta": "B",
+   "spiegazione": "L'art. 1378, co. 1, COM attribuisce al Comandante generale gli ufficiali dell'Arma (lett. e), ma riserva al Ministro colonnelli e generali (lett. a): per deduzione la competenza va da sottotenente a tenente colonnello. Spostare di un solo grado il limite superiore rende errata la risposta.",
+   "riferimenti": [
+    "COM art. 1378, co. 1, lett. a) ed e)"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 76"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E029",
+   "argomento": "procedimento-stato",
+   "sinossi": "VII.2.c",
+   "tipo": "competenza",
+   "difficolta": 4,
+   "trappole": [
+    "negativa",
+    "affermazioni",
+    "assoluti"
+   ],
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "Il colonnello è inquisito per ordine del Ministro",
+    "B": "Il Ministro può ordinare l'inchiesta formale per un appuntato",
+    "C": "L'appuntato è sempre inquisito per ordine del proprio Comandante di Corpo",
+    "D": "Il maresciallo in servizio è inquisito per ordine del Comandante di Vertice"
+   },
+   "corretta": "C",
+   "spiegazione": "Il «sempre» è falso: se l'appuntato è corresponsabile con altri, provvede il comandante di corpo del più elevato in grado o del più anziano (art. 1378, co. 1, lett. i), COM); il Ministro può ordinare l'inchiesta nei confronti di qualsiasi militare (art. 1377, co. 3), e se non provvede il comandante di corpo può farlo il Comandante generale (lett. e), n. 2).",
+   "riferimenti": [
+    "COM art. 1377, co. 3",
+    "COM art. 1378, co. 1, lett. a), e), h), i)"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 241"
+   ],
+   "test_vernice": true,
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E030",
+   "argomento": "procedimento-stato",
+   "sinossi": "VII.2.c",
+   "tipo": "competenza",
+   "difficolta": 4,
+   "trappole": [
+    "assoluti",
+    "variante-minima"
+   ],
+   "domanda": "Per il Ministro della Difesa il potere di ordinare l'inchiesta formale è esercitabile:",
+   "opzioni": {
+    "A": "in ogni caso, ma solo verso gli ufficiali",
+    "B": "verso qualsiasi militare, ma solo per reati",
+    "C": "solo in caso di inerzia delle altre autorità",
+    "D": "in ogni caso e verso qualsiasi militare"
+   },
+   "corretta": "D",
+   "spiegazione": "È il potere di avocazione dell'art. 1377, co. 3, COM: «in ogni caso e nei confronti di qualsiasi militare». Si aggiunge alla competenza diretta su colonnelli e generali e non dipende dal grado, dalla natura penale del fatto o dall'inerzia di altri.",
+   "riferimenti": [
+    "COM art. 1377, co. 3"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Guida tecnica 9ª ed. p. 75"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E031",
+   "argomento": "sanzioni-stato",
+   "sinossi": "VIII.4",
+   "tipo": "procedura",
+   "difficolta": 4,
+   "trappole": [
+    "negativa",
+    "nome-esatto",
+    "posizione-docente"
+   ],
+   "domanda": "Non richiede il passaggio dalla commissione di disciplina:",
+   "opzioni": {
+    "A": "la perdita del grado per rimozione",
+    "B": "la sospensione disciplinare dall'impiego",
+    "C": "la cessazione dalla ferma per grave mancanza",
+    "D": "la cessazione dalla rafferma"
+   },
+   "corretta": "B",
+   "spiegazione": "Dopo l'inchiesta formale, per la sospensione disciplinare dall'impiego o dalle funzioni del grado l'autorità fa proposta al Ministro; per la cessazione dalla ferma o dalla rafferma e per la perdita del grado ordina il deferimento alla commissione (art. 1377, co. 2, COM). Il Ministro può comunque disporre sempre il deferimento (co. 4), ma non è un passaggio richiesto.",
+   "riferimenti": [
+    "COM art. 1377, co. 2 e 4",
+    "COM art. 1357, co. 1"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E032",
+   "argomento": "procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "procedura",
+   "difficolta": 4,
+   "trappole": [
+    "variante-minima",
+    "istituto-vicino"
+   ],
+   "domanda": "Per la perdita del grado, l'autorità che ha disposto l'inchiesta formale:",
+   "opzioni": {
+    "A": "ordina il deferimento alla commissione di disciplina",
+    "B": "fa proposta di sanzione al Ministro della Difesa",
+    "C": "infligge la sanzione, sentito l'ufficiale inquirente",
+    "D": "propone il deferimento alla commissione di disciplina"
+   },
+   "corretta": "A",
+   "spiegazione": "Una parola distingue le due strade: per le sospensioni l'autorità «fa proposta» al Ministro; per cessazione e perdita del grado «ordina» essa stessa il deferimento alla commissione (art. 1377, co. 2, COM). Non infligge in nessun caso la sanzione: la potestà è del Ministro o dell'autorità delegata (art. 1375).",
+   "riferimenti": [
+    "COM art. 1377, co. 2",
+    "COM art. 1375"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E033",
+   "argomento": "procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "trappole": [
+    "variante-minima",
+    "nome-esatto"
+   ],
+   "domanda": "Estingue l'azione disciplinare di stato:",
+   "opzioni": {
+    "A": "l'accettazione delle dimissioni dal grado",
+    "B": "la richiesta di riapertura del procedimento",
+    "C": "la domanda di dimissioni dal grado",
+    "D": "l'accettazione della domanda di congedo"
+   },
+   "corretta": "A",
+   "spiegazione": "Serve l'accettazione, non la sola domanda, e deve riguardare le dimissioni dal grado (art. 1377, co. 5, COM): il congedo fa cessare il servizio ma conserva il grado, e il militare resta soggetto alle sanzioni di stato.",
+   "riferimenti": [
+    "COM art. 1377, co. 5"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E034",
+   "argomento": "procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "trappole": [
+    "estremi",
+    "rinvio"
+   ],
+   "domanda": "La potestà sanzionatoria di stato e l'inchiesta formale sono disciplinate:",
+   "opzioni": {
+    "A": "dal D.P.R. 90/2010",
+    "B": "dal D.P.R. 1199/1971",
+    "C": "dal D.Lgs. 66/2010",
+    "D": "dalla L. 241/1990"
+   },
+   "corretta": "C",
+   "spiegazione": "Artt. 1375-1378 del COM, cioè del D.Lgs. 15 marzo 2010, n. 66. Il D.P.R. 90/2010 (TUROM) fissa il termine di 180 giorni degli accertamenti preliminari; la L. 241/1990 è la legge generale sul procedimento; il D.P.R. 1199/1971 riguarda i ricorsi amministrativi.",
+   "riferimenti": [
+    "COM artt. 1375-1378"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E035",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.c",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "trappole": [
+    "estremi",
+    "rinvio"
+   ],
+   "domanda": "I 180 giorni per gli accertamenti preliminari di stato sono fissati:",
+   "opzioni": {
+    "A": "dal D.Lgs. 66/2010",
+    "B": "dal D.Lgs. 165/2001",
+    "C": "dalla L. 241/1990",
+    "D": "dal D.P.R. 90/2010"
+   },
+   "corretta": "D",
+   "spiegazione": "Il COM (D.Lgs. 66/2010, art. 1392, co. 2) rinvia al regolamento: la durata è negli artt. 1040 e 1041 TUROM, cioè nel D.P.R. 90/2010. Nel COM ci sono i 60, i 90 e i 270 giorni. La L. 241/1990 e il D.Lgs. 165/2001 non contengono questo termine.",
+   "riferimenti": [
+    "TUROM art. 1040, co. 1, lett. d), n. 19",
+    "TUROM art. 1041, co. 1, lett. s), n. 6",
+    "COM art. 1392, co. 2"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E036",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "trappole": [
+    "estremi",
+    "rinvio"
+   ],
+   "domanda": "Le formule con cui si decide il ricorso gerarchico si trovano:",
+   "opzioni": {
+    "A": "nel D.Lgs. 104/2010",
+    "B": "nel D.P.R. 1199/1971",
+    "C": "nel D.P.R. 90/2010",
+    "D": "nel D.Lgs. 66/2010"
+   },
+   "corretta": "B",
+   "spiegazione": "Inammissibile, improcedibile, respinto, accolto con annullamento, riforma o rinvio: sono nell'art. 5 del D.P.R. 24 novembre 1971, n. 1199. Il COM (D.Lgs. 66/2010) regola l'organo, l'obbligatorietà e l'inoltro; il D.P.R. 90/2010 il termine per decidere; il D.Lgs. 104/2010 è il codice del processo amministrativo.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5",
+    "COM artt. 1363 e 1366"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E037",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "caso_pratico",
+   "difficolta": 4,
+   "trappole": [
+    "variante-minima",
+    "posizione-docente"
+   ],
+   "domanda": "La sentenza irrevocabile perviene prima al nucleo informativo, poi al Comando competente. I termini decorrono:",
+   "opzioni": {
+    "A": "dalla ricezione da parte del Comando competente",
+    "B": "dalla ricezione da parte del nucleo informativo",
+    "C": "dall'esame da parte del Comando competente",
+    "D": "dalla trasmissione tra i due uffici"
+   },
+   "corretta": "B",
+   "spiegazione": "La conoscenza è dell'amministrazione complessivamente intesa: rileva l'ingresso dell'atto nella sua sfera di disponibilità, non l'arrivo presso l'autorità competente alla valutazione disciplinare. I passaggi interni non spostano il dies a quo dell'art. 1392 COM.",
+   "riferimenti": [
+    "COM art. 1392, co. 1 e 3"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 231"
+   ],
+   "test_vernice": true,
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E038",
+   "argomento": "rapporti-penale-disciplinare",
+   "sinossi": "VII.1.d",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "trappole": [
+    "rinvio",
+    "posizione-docente"
+   ],
+   "domanda": "Se la Cassazione rigetta il ricorso, la sentenza penale è irrevocabile:",
+   "opzioni": {
+    "A": "dal deposito della motivazione",
+    "B": "dal visto della cancelleria",
+    "C": "dal giorno della pronuncia",
+    "D": "dalla notifica all'imputato"
+   },
+   "corretta": "C",
+   "spiegazione": "L'art. 648, co. 2, c.p.p. fissa l'irrevocabilità al giorno in cui è pronunciata l'ordinanza o la sentenza che dichiara inammissibile o rigetta il ricorso: non vi sono altri rimedi ordinari da attendere. Il visto attesta soltanto l'irrevocabilità. Diverso il caso dell'annullamento con rinvio.",
+   "riferimenti": [
+    "c.p.p. art. 648, co. 2"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E039",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "trappole": [
+    "variante-minima",
+    "istituto-vicino"
+   ],
+   "domanda": "Chi si è già espresso sul merito della vicenda, decidendo poi il ricorso gerarchico, viola:",
+   "opzioni": {
+    "A": "l'obbligo di astensione, anche se si era espresso in favore del militare",
+    "B": "il divieto di nova, anche se i motivi del ricorso sono gli stessi",
+    "C": "il ne bis in idem, perché la vicenda è giudicata due volte",
+    "D": "l'obbligo di astensione, ma solo se si era espresso contro il militare"
+   },
+   "corretta": "A",
+   "spiegazione": "TAR Liguria, sez. I, n. 153/2024: l'imparzialità (art. 97 Cost.) impone l'astensione di chi ha già valutato la vicenda in una fase precedente, qualunque fosse il segno del giudizio. Il divieto di nova riguarda i motivi del ricorrente; il ne bis in idem la doppia punizione per lo stesso fatto.",
+   "riferimenti": [
+    "TAR Liguria, sez. I, 21 febbraio 2024, n. 153",
+    "Cost. art. 97"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "lezione 15 (3.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E040",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "trappole": [
+    "posizione-docente",
+    "assoluti",
+    "variante-minima"
+   ],
+   "domanda": "Accolto nel merito il ricorso dal Comandante Provinciale, il Comandante di Compagnia:",
+   "opzioni": {
+    "A": "è obbligato a uniformarsi, ma solo sull'entità della sanzione",
+    "B": "è sempre obbligato a uniformarsi",
+    "C": "è obbligato a uniformarsi, salvo nuovi elementi",
+    "D": "non è mai giuridicamente obbligato a uniformarsi"
+   },
+   "corretta": "D",
+   "spiegazione": "Secondo l'impostazione della lezione la potestà disciplinare resta al comandante di compagnia, che decide in scienza e coscienza: quella della scala gerarchica è moral suasion, non un vincolo. Diverso è il vizio di rito, che va sanato.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5",
+    "COM art. 1396"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E041",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.b",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "trappole": [
+    "affermazioni",
+    "assoluti",
+    "variante-minima",
+    "posizione-docente"
+   ],
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "La sanzione inflitta dal Comandante di Corpo non è soggetta a ricorso gerarchico",
+    "B": "La sanzione di stato è soggetta a ricorso gerarchico al Comandante Generale",
+    "C": "La sanzione inflitta dal Capo di SMD è soggetta a ricorso gerarchico al Ministro",
+    "D": "La sanzione inflitta dal Capo di SMD non è mai soggetta a ricorso gerarchico"
+   },
+   "corretta": "D",
+   "spiegazione": "Sopra il Capo di stato maggiore della difesa vi è solo il Ministro, organo di vertice politico-amministrativo: la sanzione è un provvedimento definitivo. La sanzione del comandante di corpo, invece, ha sempre sopra di sé un superiore gerarchico; quelle di stato sono atti definitivi, impugnabili solo davanti al TAR o con ricorso straordinario.",
+   "riferimenti": [
+    "COM art. 25, co. 2",
+    "D.P.R. 1199/1971 art. 1",
+    "D.Lgs. 165/2001 art. 16, co. 4"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E042",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "normativo",
+   "difficolta": 4,
+   "trappole": [
+    "negativa",
+    "affermazioni",
+    "estremi",
+    "variante-minima"
+   ],
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "Il D.P.R. 1199/1971 fissa i termini del procedimento di stato",
+    "B": "Il D.P.R. 1199/1971 fissa il termine per il ricorso gerarchico",
+    "C": "Il D.Lgs. 66/2010 fissa il termine per contestare gli addebiti di stato",
+    "D": "Il D.P.R. 90/2010 fissa la durata degli accertamenti preliminari di stato"
+   },
+   "corretta": "A",
+   "spiegazione": "Il D.P.R. 24 novembre 1971, n. 1199, riguarda i ricorsi amministrativi: trenta giorni per il gerarchico, novanta per il silenzio. I termini del procedimento di stato (60, 90, 270 giorni) sono nell'art. 1392 COM, cioè nel D.Lgs. 66/2010; i 180 giorni degli accertamenti preliminari nel TUROM, cioè nel D.P.R. 90/2010 (artt. 1040 e 1041).",
+   "riferimenti": [
+    "COM art. 1392",
+    "TUROM artt. 1040 e 1041",
+    "D.P.R. 1199/1971 art. 2"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E043",
+   "argomento": "termini-procedimento-stato",
+   "sinossi": "VII.1.d",
+   "tipo": "giurisprudenza",
+   "difficolta": 4,
+   "trappole": [
+    "affermazioni",
+    "estremi",
+    "variante-minima"
+   ],
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "CdS 14/2022 fa decorrere i termini da ogni giudicato parziale",
+    "B": "CdS 484/2020 qualifica perentori i 180 giorni degli accertamenti preliminari",
+    "C": "CdS 4349/2018 esige la copia conforme con attestazione di irrevocabilità",
+    "D": "CdS 880/2018 esige la copia conforme con attestazione di irrevocabilità"
+   },
+   "corretta": "C",
+   "spiegazione": "Cons. Stato, sez. IV, n. 4349/2018: una copia non conforme, o conforme ma priva dell'attestazione, non dà la conoscenza integrale. La n. 880/2018, dello stesso anno e della stessa sezione, riguarda il previo ricorso gerarchico; la n. 484/2020 nega la perentorietà dei 180 giorni; l'Adunanza plenaria n. 14/2022 esclude ogni rilievo dei giudicati parziali.",
+   "riferimenti": [
+    "Cons. Stato, sez. IV, 17 luglio 2018, n. 4349",
+    "Cons. Stato, sez. IV, 21 gennaio 2020, n. 484",
+    "Cons. Stato, Ad. plen., 13 settembre 2022, n. 14",
+    "Cons. Stato, sez. IV, 12 febbraio 2018, n. 880"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E044",
+   "argomento": "ricorsi",
+   "sinossi": "IX.2.c",
+   "tipo": "nozione",
+   "difficolta": 4,
+   "trappole": [
+    "affermazioni",
+    "assoluti",
+    "variante-minima",
+    "posizione-docente"
+   ],
+   "domanda": "Quale delle seguenti affermazioni è corretta?",
+   "opzioni": {
+    "A": "Il Comandante Provinciale può ridurre, mai aggravare, la sanzione impugnata del carabiniere",
+    "B": "Il Comandante di Corpo può ridurre, mai aggravare, la sanzione impugnata",
+    "C": "Il TAR può ridurre, mai aggravare, la sanzione impugnata",
+    "D": "Il Comandante di Corpo può ridurre o aggravare la sanzione impugnata"
+   },
+   "corretta": "B",
+   "spiegazione": "Solo il comandante di corpo ha potestà sanzionatoria sul ricorrente e può riformare, ma esclusivamente in melius, perché la riforma accoglie il ricorso (art. 5 D.P.R. 1199/1971). Il comandante provinciale non ha quel potere sul carabiniere della compagnia e deve rinviare; il TAR, giudice di legittimità, annulla la sanzione ma non la ridetermina.",
+   "riferimenti": [
+    "D.P.R. 1199/1971 art. 5",
+    "COM art. 1371"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)",
+    "Sinossi p. 315"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
+  },
+  {
+   "id": "DD-L17-E045",
+   "argomento": "procedimento-stato",
+   "sinossi": "VIII.4",
+   "tipo": "procedura",
+   "difficolta": 4,
+   "trappole": [
+    "negativa",
+    "affermazioni",
+    "distinzione"
+   ],
+   "domanda": "Quale fra le seguenti affermazioni non è corretta?",
+   "opzioni": {
+    "A": "La perdita del grado comporta il deferimento alla commissione di disciplina",
+    "B": "La sospensione disciplinare dall'impiego è proposta al Ministro dopo l'inchiesta formale",
+    "C": "La sospensione disciplinare dall'impiego è inflitta dall'ufficiale inquirente",
+    "D": "La sospensione disciplinare dall'impiego dura da uno a dodici mesi"
+   },
+   "corretta": "C",
+   "spiegazione": "L'ufficiale inquirente svolge l'istruttoria e contesta gli addebiti, ma non punisce: la potestà sanzionatoria di stato è del Ministro o dell'autorità militare delegata (art. 1375 COM). Sono corrette le altre: proposta al Ministro per le sospensioni, deferimento alla commissione per la perdita del grado (art. 1377, co. 2), durata da uno a dodici mesi (art. 1357, co. 1, lett. a)).",
+   "riferimenti": [
+    "COM art. 1375",
+    "COM art. 1377, co. 2",
+    "COM art. 1357, co. 1"
+   ],
+   "fonti": [
+    "lezione 17 (11.12.2026)"
+   ],
+   "lezione": 17,
+   "data_lezione": "2026-12-11"
   }
  ]
 }
